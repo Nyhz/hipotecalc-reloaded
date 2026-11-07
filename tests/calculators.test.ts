@@ -143,8 +143,8 @@ test('ING includes each published term and keeps discounted APRs even when highe
     'Hipoteca Naranja Fija', 'Hipoteca Naranja Variable 1', 'Hipoteca Naranja Variable 3',
     'Hipoteca Naranja Mixta 5', 'Hipoteca Naranja Mixta 10', 'Hipoteca Naranja Mixta 15', 'Hipoteca Naranja Mixta 20',
   ])
-  assert.equal(ing[0].tin, '3,80% / 4,30%')
-  assert.equal(ing[0].tae, '4,53% / 4,41%')
+  assert.equal(ing[0].tin, '4,10% / 4,60%')
+  assert.equal(ing[0].tae, '4,83% / 4,72%')
   assert.ok(ing.every(o => o.urlFuente.endsWith('.pdf')))
 })
 
