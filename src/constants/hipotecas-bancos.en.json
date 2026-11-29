@@ -120,10 +120,9 @@
   "60% (sobre el menor valor de compra o tasación)": "60% (of the lower of purchase price or valuation)",
   "Apertura: 0% bonificada / 0,75% sin bonificar. Cuenta: 18 €/trimestre si no se cumplen las condiciones de exención. Reembolso: hasta 2% los primeros 10 años y 1,5% después, limitado a la pérdida financiera.": "Arrangement fee: 0% discounted / 0.75% standard. Account: €18/quarter unless fee-waiver conditions are met. Early repayment: up to 2% in the first 10 years and 1.5% afterwards, capped at the lender’s financial loss.",
   "20 años": "20 years",
-  "Tramo fijo: 5 años. Resto: E+0,65% / E+1,65%.": "Fixed period: 5 years. Then E+0.65% / E+1.65%.",
   "Apertura: 0% bonificada / 0,75% sin bonificar. Cuenta: 18 €/trimestre si no se cumplen las condiciones de exención. Reembolso durante el tramo fijo: hasta 2%, limitado a la pérdida financiera.": "Arrangement fee: 0% discounted / 0.75% standard. Account: €18/quarter unless fee-waiver conditions are met. Early repayment during the fixed period: up to 2%, capped at the lender’s financial loss.",
   "Compra de vivienda habitual. Ejemplo: 150.000 € a 25 años. Bonificaciones y tipo variable con revisión anual.": "Main-home purchase. Example: €150,000 over 25 years. Annual review of discounts and the variable rate.",
-  "Tramo fijo: 10 años. Resto: E+0,65% / E+1,65%.": "Fixed period: 10 years. Then E+0.65% / E+1.65%.",
+  "Tramo fijo: 10 años. Resto: E+0,60% / E+1,60%.": "Fixed period: 10 years. Then E+0.60% / E+1.60%.",
   "Ingresos ≥1.000 €/mes (0,25 puntos), seguro de vida por el total del préstamo (0,40), seguro de hogar (0,25) y 5 recibos domiciliados (0,10). Máximo: 1 punto.": "Income ≥€1,000/month (0.25 points), life insurance for the full loan (0.40), home insurance (0.25) and 5 direct debits (0.10). Maximum: 1 point.",
   "Ejemplo: 150.000 € a 25 años para compra de primera o segunda vivienda. La TAE usa euríbor del 2,855%.": "Example: €150,000 over 25 years for a first or second home. APR assumes Euribor of 2.855%.",
   "Tramo fijo: 3 años. Resto: E+0,69% / E+1,69%.": "Fixed period: 3 years. Then E+0.69% / E+1.69%.",
@@ -142,6 +141,5 @@
   "Vivienda habitual, segunda residencia, inversión o refinanciación. Edad al vencimiento ≤80 años. Ejemplo: 150.000 € a 25 años. Solicitudes hasta el 30/11/2026.": "Main home, second home, investment or refinancing. Age at maturity ≤80. Example: €150,000 over 25 years. Applications until 30 November 2026.",
   "Tramo fijo: 5 años. Resto: E+0,70% / E+1,50%.": "Fixed period: 5 years. Thereafter: Euribor +0.70% / +1.50%.",
   "Plazo de 25 o 30 años; endeudamiento ≤35%; préstamo superior a 60.000 €. Ejemplo: 120.000 € a 30 años.": "Term of 25 or 30 years; debt payments ≤35% of income; loan above €60,000. Example: €120,000 over 30 years.",
-  "Plazo 25–30 años; endeudamiento ≤35%; préstamo superior a 60.000 €. Ejemplo: 120.000 € a 30 años.": "Term 25–30 years; debt payments ≤35% of income; loan above €60,000. Example: €120,000 over 30 years.",
-  "Comparadores Rankia (30/10/2026) y HelpMyCash (2/11/2026)": "Rankia (30 October 2026) and HelpMyCash (2 November 2026) comparison sites"
+  "Plazo 25–30 años; endeudamiento ≤35%; préstamo superior a 60.000 €. Ejemplo: 120.000 € a 30 años.": "Term 25–30 years; debt payments ≤35% of income; loan above €60,000. Example: €120,000 over 30 years."
 }
