@@ -24,8 +24,8 @@ export interface OfertaHipoteca {
   taeAnterior?: string
 }
 
-export const FECHA_DATOS_ISO = '2026-11-29'
-export const FECHA_DATOS = '29 de noviembre de 2026'
+export const FECHA_DATOS_ISO = '2026-12-06'
+export const FECHA_DATOS = '6 de diciembre de 2026'
 export const fechaDatos = new Date(`${FECHA_DATOS_ISO}T00:00:00Z`)
 export function fechaOferta(iso: string, lang: 'es' | 'en'): string {
   return new Date(`${iso}T00:00:00Z`).toLocaleDateString(lang === 'en' ? 'en-GB' : 'es-ES', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
@@ -47,7 +47,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Ejemplo: 150.000 € a 30 años.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.caixabank.es/particular/hipotecas.html",
-    "fechaRevision": "2026-11-29",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada"
   },
   {
@@ -62,10 +62,10 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "diferencial": "2,96% los primeros 6 meses en ambos casos; después se aplica la pareja de tipos indicada.",
     "vinculaciones": "Ejemplo de bonificación máxima de 1 punto: nómina ≥1.000 €/mes y Bizum o 6 usos de tarjeta de crédito en 3 meses (0,50 puntos), seguro de hogar (0,20) y protección del préstamo (0,30), con primas anuales superiores a 300 € por póliza.",
     "comisiones": "Apertura 0%. Reembolso: hasta 2% los primeros 10 años y 1,5% después, limitado a la pérdida financiera.",
-    "requisitos": "Ejemplo: 150.000 € a 30 años. Oferta online válida hasta el 15/12/2026. Segunda vivienda: hasta 25 años.",
+    "requisitos": "Ejemplo: 150.000 € a 30 años. Oferta online válida hasta el 15/01/2027. Segunda vivienda: hasta 25 años.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.bancosantander.es/particulares/hipotecas/hipoteca-fija",
-    "fechaRevision": "2026-11-29",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada"
   },
   {
@@ -74,17 +74,18 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Mixta Santander",
     "tipo": "Mixta",
     "tin": "2,34% / 3,34% (tramo fijo)",
-    "tae": "3,97% / 4,46%",
+    "tae": "4,01% / 4,50%",
     "plazoMax": "30 años",
     "financiacionMax": "80%",
     "diferencial": "2,34% los primeros 6 meses; después 5 años al tipo fijo indicado. Resto: E+0,74% / E+1,74%.",
     "vinculaciones": "Ejemplo de bonificación máxima de 1 punto: nómina ≥1.000 €/mes y Bizum o 6 usos de tarjeta de crédito en 3 meses (0,50 puntos), seguro de hogar (0,20) y protección del préstamo (0,30), con primas anuales superiores a 300 € por póliza.",
     "comisiones": "Apertura 0%. Reembolso anticipado durante el tramo fijo: hasta 2%, limitado a la pérdida financiera.",
-    "requisitos": "Ejemplo: 150.000 € a 25 años. Tramo fijo total de 5 años y 6 meses. Oferta online hasta el 15/12/2026.",
+    "requisitos": "Ejemplo: 150.000 € a 25 años. Tramo fijo total de 5 años y 6 meses. Oferta online hasta el 15/01/2027.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.bancosantander.es/particulares/hipotecas/hipoteca-mixta",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "3,97% / 4,46%"
   },
   {
     "banco": "Banco Santander",
@@ -92,7 +93,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Santander Variable",
     "tipo": "Variable",
     "tin": "2,34% (primeros 6 meses)",
-    "tae": "4,72% / 5,23%",
+    "tae": "4,79% / 5,30%",
     "plazoMax": "30 años",
     "financiacionMax": "80% (70% segunda vivienda; sobre tasación)",
     "diferencial": "Desde el mes 7: E+0,84% / E+1,84%.",
@@ -101,8 +102,9 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Ejemplo: 150.000 € a 25 años.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.bancosantander.es/particulares/hipotecas/hipoteca-variable",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "4,72% / 5,23%"
   },
   {
     "banco": "BBVA",
@@ -155,7 +157,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Ejemplo: 150.000 € a 30 años.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.bancsabadell.com/bsnacional/es/particulares/hipotecas/hipoteca-fija/",
-    "fechaRevision": "2026-11-29",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada"
   },
   {
@@ -164,7 +166,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Variable Sabadell",
     "tipo": "Variable",
     "tin": "1,50% / 2,50% (primer año)",
-    "tae": "4,45% / 5,05%",
+    "tae": "4,52% / 5,11%",
     "plazoMax": "30 años",
     "financiacionMax": "80% (70% segunda vivienda; sobre el menor valor de compra o tasación)",
     "diferencial": "Desde el segundo año: E+0,50% / E+1,50%.",
@@ -173,8 +175,9 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Ejemplo: 150.000 € a 30 años.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.bancsabadell.com/bsnacional/es/particulares/hipotecas/hipoteca-variable/",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "4,45% / 5,05%"
   },
   {
     "banco": "Banco Sabadell",
@@ -182,7 +185,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Mixta Sabadell 3",
     "tipo": "Mixta",
     "tin": "1,80% / 2,70%",
-    "tae": "4,02% / 4,82%",
+    "tae": "4,08% / 4,88%",
     "plazoMax": "30 años",
     "financiacionMax": "80% (70% segunda vivienda; sobre el menor valor de compra o tasación)",
     "diferencial": "Tramo fijo: 3 años. Resto: E+0,70% / E+1,60%.",
@@ -191,8 +194,9 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Ejemplo: 150.000 € a 30 años.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.bancsabadell.com/bsnacional/es/particulares/hipotecas/hipoteca-mixta/",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "4,02% / 4,82%"
   },
   {
     "banco": "Banco Sabadell",
@@ -200,7 +204,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Mixta Sabadell 5",
     "tipo": "Mixta",
     "tin": "2,10% / 3,00%",
-    "tae": "4,04% / 4,84%",
+    "tae": "4,09% / 4,89%",
     "plazoMax": "30 años",
     "financiacionMax": "80% (70% segunda vivienda; sobre el menor valor de compra o tasación)",
     "diferencial": "Tramo fijo: 5 años. Resto: E+1,00% / E+1,90%.",
@@ -209,8 +213,9 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Ejemplo: 150.000 € a 30 años.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.bancsabadell.com/bsnacional/es/particulares/hipotecas/hipoteca-mixta/",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "4,04% / 4,84%"
   },
   {
     "banco": "Banco Sabadell",
@@ -218,7 +223,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Mixta Sabadell 7",
     "tipo": "Mixta",
     "tin": "2,45% / 3,35%",
-    "tae": "4,12% / 4,91%",
+    "tae": "4,16% / 4,95%",
     "plazoMax": "30 años",
     "financiacionMax": "80% (70% segunda vivienda; sobre el menor valor de compra o tasación)",
     "diferencial": "Tramo fijo: 7 años. Resto: E+1,30% / E+2,20%.",
@@ -227,8 +232,9 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Ejemplo: 150.000 € a 30 años.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.bancsabadell.com/bsnacional/es/particulares/hipotecas/hipoteca-mixta/",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "4,12% / 4,91%"
   },
   {
     "banco": "Bankinter",
@@ -335,7 +341,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Condiciones para nómina desde 2.000 € netos/mes. Ejemplo: 150.000 € a 25 años; otros ingresos tienen precios diferentes.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.unicajabanco.es/es/particulares/hipotecas-y-prestamos/hipotecas/hipoteca-tipo-fijo",
-    "fechaRevision": "2026-11-29",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada"
   },
   {
@@ -344,7 +350,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Variable Unicaja (nómina +2.000 €)",
     "tipo": "Variable",
     "tin": "2,00% (primer año)",
-    "tae": "4,60% / 4,72%",
+    "tae": "4,67% / 4,79%",
     "plazoMax": "30 años",
     "financiacionMax": "80% (70% segunda vivienda; sobre el menor valor de compra o tasación)",
     "diferencial": "Desde el segundo año: E+0,55% / E+1,55%.",
@@ -353,8 +359,9 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Condiciones para nómina desde 2.000 € netos/mes. Ejemplo: 150.000 € a 25 años; otros ingresos tienen precios diferentes.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.unicajabanco.es/es/particulares/hipotecas-y-prestamos/hipotecas/hipoteca-tipo-variable",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "4,60% / 4,72%"
   },
   {
     "banco": "Unicaja Banco",
@@ -362,7 +369,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Mixta Unicaja",
     "tipo": "Mixta",
     "tin": "2,30% / 3,30%",
-    "tae": "4,19% / 4,39%",
+    "tae": "4,23% / 4,44%",
     "plazoMax": "30 años",
     "financiacionMax": "80% (70% segunda vivienda; sobre el menor valor de compra o tasación)",
     "diferencial": "Tramo fijo: 5 años. Resto: E+0,60% / E+1,60%.",
@@ -371,8 +378,9 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Condiciones para nómina desde 2.000 € netos/mes. Ejemplo: 150.000 € a 25 años; otros ingresos tienen precios diferentes.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.unicajabanco.es/es/particulares/hipotecas-y-prestamos/hipotecas/hipoteca-mixta",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "4,19% / 4,39%"
   },
   {
     "banco": "Abanca",
@@ -387,9 +395,9 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "vinculaciones": "Nómina y seguros de hogar y vida.",
     "comisiones": "Apertura 0%.",
     "requisitos": "Precios del ejemplo a 15 años; cambian con el plazo. La TAE bonificada supera a la no bonificada.",
-    "fuente": "FIPRE de Abanca de noviembre de 2026",
-    "urlFuente": "https://www.abanca.com/files/documents/es-fipre-hipoteca-maricarmen-fija-4e23d8f0.pdf",
-    "fechaRevision": "2026-11-29",
+    "fuente": "FIPRE de Abanca de diciembre de 2026",
+    "urlFuente": "https://www.abanca.com/files/documents/es-fipre-hipoteca-maricarmen-fija-74665f89.pdf",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada"
   },
   {
@@ -398,17 +406,18 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Mari Carmen Variable",
     "tipo": "Variable",
     "tin": "2,60% / 3,60% (primer año)",
-    "tae": "5,97% / 5,33%",
+    "tae": "6,04% / 5,40%",
     "plazoMax": "30 años",
     "financiacionMax": "80%",
     "diferencial": "Desde el segundo año: E+0,60% / E+1,60%.",
     "vinculaciones": "Nómina y seguros de hogar y vida.",
     "comisiones": "Apertura 0%.",
     "requisitos": "Valora el coste de los productos: en este ejemplo, la TAE bonificada es superior a la no bonificada.",
-    "fuente": "FIPRE de Abanca de noviembre de 2026",
-    "urlFuente": "https://www.abanca.com/files/documents/es-fipre-hipoteca-maricarmen-variable-fa509dc0.pdf",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada"
+    "fuente": "FIPRE de Abanca de diciembre de 2026",
+    "urlFuente": "https://www.abanca.com/files/documents/es-fipre-hipoteca-maricarmen-variable-913c6352.pdf",
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "5,97% / 5,33%"
   },
   {
     "banco": "Abanca",
@@ -416,17 +425,18 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Mari Carmen Mixta",
     "tipo": "Mixta",
     "tin": "2,05% / 3,05%",
-    "tae": "5,35% / 4,69%",
+    "tae": "5,39% / 4,73%",
     "plazoMax": "30 años",
     "financiacionMax": "80%",
     "diferencial": "Tramo fijo: 5 años. Resto: E+0,60% / E+1,60%.",
     "vinculaciones": "Nómina y seguros de hogar y vida.",
     "comisiones": "Apertura 0%.",
     "requisitos": "Valora el coste de los productos: en este ejemplo, la TAE bonificada es superior a la no bonificada.",
-    "fuente": "FIPRE de Abanca de noviembre de 2026",
-    "urlFuente": "https://www.abanca.com/files/documents/fipre-hipoteca-mixta-a1ddfc4a.pdf",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada"
+    "fuente": "FIPRE de Abanca de diciembre de 2026",
+    "urlFuente": "https://www.abanca.com/files/documents/fipre-hipoteca-mixta-112ba618.pdf",
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "5,35% / 4,69%"
   },
   {
     "banco": "Ibercaja Banco",
@@ -472,19 +482,18 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Mixta 5 Vamos",
     "tipo": "Mixta",
     "tin": "2,40% / 3,40%",
-    "tae": "4,18% / 4,51%",
+    "tae": "4,22% / 4,55%",
     "plazoMax": "25 años",
     "financiacionMax": "80%",
     "diferencial": "Primer año: 2,40% en ambos casos; siguientes 4 años, el tipo indicado. Resto: E+0,60% / E+1,60%.",
     "vinculaciones": "Nómina ≥2.500 €/mes, 12 operaciones de tarjeta por semestre, 3 recibos, seguros de hogar y vida y 75 €/mes a fondos.",
     "comisiones": "Apertura 0%; reembolso en el tramo fijo: hasta 2%, limitado a la pérdida financiera.",
-    "requisitos": "Desde 100.000 €; vivienda habitual. Ejemplo: 150.000 € a 25 años. Solicitudes hasta el 30/11/2026.",
+    "requisitos": "Desde 100.000 €; vivienda habitual. Ejemplo: 150.000 € a 25 años. Solicitudes hasta el 31/12/2026.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.ibercaja.es/particulares/hipotecas-prestamos/hipotecas/hipoteca-vamos-mixta-5/",
-    "fechaRevision": "2026-11-22",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada",
-    "tinAnterior": "2,00% / 3,00%",
-    "taeAnterior": "4,02% / 4,34%"
+    "taeAnterior": "4,18% / 4,51%"
   },
   {
     "banco": "Ibercaja Banco",
@@ -492,7 +501,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Mixta 10 Vamos",
     "tipo": "Mixta",
     "tin": "2,40% / 3,40%",
-    "tae": "3,78% / 4,10%",
+    "tae": "3,81% / 4,12%",
     "plazoMax": "25 años",
     "financiacionMax": "80%",
     "diferencial": "Primer año: 2,40% en ambos casos; siguientes 9 años, el tipo indicado. Resto: E+0,60% / E+1,60%.",
@@ -501,10 +510,9 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Desde 100.000 €; vivienda habitual. Ejemplo: 150.000 € a 25 años.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.ibercaja.es/particulares/hipotecas-prestamos/hipotecas/hipoteca-vamos-mixta-10/",
-    "fechaRevision": "2026-11-22",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada",
-    "tinAnterior": "2,10% / 3,10%",
-    "taeAnterior": "3,59% / 3,89%"
+    "taeAnterior": "3,78% / 4,10%"
   },
   {
     "banco": "Kutxabank",
@@ -539,7 +547,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Ejemplo: 150.000 € a 30 años.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.openbank.es/hipoteca-fija",
-    "fechaRevision": "2026-11-29",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada"
   },
   {
@@ -557,7 +565,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Ejemplo: 150.000 € a 25 años.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.openbank.es/hipoteca-mixta",
-    "fechaRevision": "2026-11-29",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada"
   },
   {
@@ -575,7 +583,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Ejemplo: 150.000 € a 25 años.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.openbank.es/hipoteca-variable",
-    "fechaRevision": "2026-11-29",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada"
   },
   {
@@ -602,17 +610,18 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Naranja Variable 1",
     "tipo": "Variable",
     "tin": "2,10% / 2,60%",
-    "tae": "4,41% / 4,29%",
+    "tae": "4,47% / 4,35%",
     "plazoMax": "40 años",
     "financiacionMax": "80% (segunda vivienda: 75% para clientes y 65% para nuevos clientes)",
     "diferencial": "Tramo inicial: 1 año. Después: E+0,60% / E+1,10%.",
     "vinculaciones": "Nómina o pensión, ingresos externos ≥600 €/mes o saldo diario ≥2.000 €, más seguros de hogar y vida. Bonificación total: 0,50 puntos. Cuenta de pago gratuita.",
     "comisiones": "Apertura y amortización parcial: 0%. Cancelación total: hasta 2% durante el tramo fijo inicial; en el tramo variable, hasta 0,15% si ocurre en los primeros 5 años. Compensaciones limitadas a la pérdida financiera.",
     "requisitos": "Ejemplo de vivienda habitual: 150.000 € a 25 años. Edad al vencimiento ≤75 años. La TAE bonificada incluye los seguros.",
-    "fuente": "FIPRE de ING de octubre de 2026",
+    "fuente": "FIPRE de ING de diciembre de 2026",
     "urlFuente": "https://www.ing.es/sobre-ing/pdf/InfPrecontractualFIPRE.pdf",
-    "fechaRevision": "2026-11-22",
-    "estado": "publicada"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "4,41% / 4,29%"
   },
   {
     "banco": "ING",
@@ -620,17 +629,18 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Naranja Variable 3",
     "tipo": "Variable",
     "tin": "3,55% / 4,05%",
-    "tae": "4,74% / 4,64%",
+    "tae": "4,80% / 4,69%",
     "plazoMax": "40 años",
     "financiacionMax": "80% (segunda vivienda: 75% para clientes y 65% para nuevos clientes)",
     "diferencial": "Tramo inicial: 3 años. Después: E+0,94% / E+1,44%.",
     "vinculaciones": "Nómina o pensión, ingresos externos ≥600 €/mes o saldo diario ≥2.000 €, más seguros de hogar y vida. Bonificación total: 0,50 puntos. Cuenta de pago gratuita.",
     "comisiones": "Apertura y amortización parcial: 0%. Cancelación total: hasta 2% durante el tramo fijo inicial; en el tramo variable, hasta 0,15% si ocurre en los primeros 5 años. Compensaciones limitadas a la pérdida financiera.",
     "requisitos": "Ejemplo de vivienda habitual: 150.000 € a 25 años. Edad al vencimiento ≤75 años. La TAE bonificada incluye los seguros.",
-    "fuente": "FIPRE de ING de octubre de 2026",
+    "fuente": "FIPRE de ING de diciembre de 2026",
     "urlFuente": "https://www.ing.es/sobre-ing/pdf/InfPrecontractualFIPRE.pdf",
-    "fechaRevision": "2026-11-22",
-    "estado": "publicada"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "4,74% / 4,64%"
   },
   {
     "banco": "ING",
@@ -638,17 +648,18 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Naranja Mixta 5",
     "tipo": "Mixta",
     "tin": "3,80% / 4,30%",
-    "tae": "4,78% / 4,68%",
+    "tae": "4,82% / 4,72%",
     "plazoMax": "40 años (mínimo 9)",
     "financiacionMax": "80% (segunda vivienda: 75% para clientes y 65% para nuevos clientes)",
     "diferencial": "Tramo fijo: 5 años. Resto: E+0,99% / E+1,49%.",
     "vinculaciones": "Nómina o pensión, ingresos externos ≥600 €/mes o saldo diario ≥2.000 €, más seguros de hogar y vida. Bonificación total: 0,50 puntos. Cuenta de pago gratuita.",
     "comisiones": "Apertura y amortización parcial: 0%. Cancelación total en el tramo fijo: hasta 2% los primeros 10 años y 1,5% después, limitado a la pérdida financiera; 0% en el tramo variable.",
     "requisitos": "Ejemplo de vivienda habitual: 150.000 € a 25 años. Edad al vencimiento ≤75 años. La TAE bonificada incluye los seguros.",
-    "fuente": "FIPRE de ING de octubre de 2026",
+    "fuente": "FIPRE de ING de diciembre de 2026",
     "urlFuente": "https://www.ing.es/sobre-ing/pdf/InfPrecontractualFIPRE-Mixta.pdf",
-    "fechaRevision": "2026-11-22",
-    "estado": "publicada"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "4,78% / 4,68%"
   },
   {
     "banco": "ING",
@@ -656,17 +667,18 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Naranja Mixta 10",
     "tipo": "Mixta",
     "tin": "3,65% / 4,15%",
-    "tae": "4,58% / 4,47%",
+    "tae": "4,61% / 4,50%",
     "plazoMax": "40 años (mínimo 11)",
     "financiacionMax": "80% (segunda vivienda: 75% para clientes y 65% para nuevos clientes)",
     "diferencial": "Tramo fijo: 10 años. Resto: E+1,09% / E+1,59%.",
     "vinculaciones": "Nómina o pensión, ingresos externos ≥600 €/mes o saldo diario ≥2.000 €, más seguros de hogar y vida. Bonificación total: 0,50 puntos. Cuenta de pago gratuita.",
     "comisiones": "Apertura y amortización parcial: 0%. Cancelación total en el tramo fijo: hasta 2% los primeros 10 años y 1,5% después, limitado a la pérdida financiera; 0% en el tramo variable.",
     "requisitos": "Ejemplo de vivienda habitual: 150.000 € a 25 años. Edad al vencimiento ≤75 años. La TAE bonificada incluye los seguros.",
-    "fuente": "FIPRE de ING de octubre de 2026",
+    "fuente": "FIPRE de ING de diciembre de 2026",
     "urlFuente": "https://www.ing.es/sobre-ing/pdf/InfPrecontractualFIPRE-Mixta.pdf",
-    "fechaRevision": "2026-11-22",
-    "estado": "publicada"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "4,58% / 4,47%"
   },
   {
     "banco": "ING",
@@ -674,17 +686,18 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Naranja Mixta 15",
     "tipo": "Mixta",
     "tin": "3,85% / 4,35%",
-    "tae": "4,66% / 4,55%",
+    "tae": "4,67% / 4,56%",
     "plazoMax": "40 años (mínimo 16)",
     "financiacionMax": "80% (segunda vivienda: 75% para clientes y 65% para nuevos clientes)",
     "diferencial": "Tramo fijo: 15 años. Resto: E+1,24% / E+1,74%.",
     "vinculaciones": "Nómina o pensión, ingresos externos ≥600 €/mes o saldo diario ≥2.000 €, más seguros de hogar y vida. Bonificación total: 0,50 puntos. Cuenta de pago gratuita.",
     "comisiones": "Apertura y amortización parcial: 0%. Cancelación total en el tramo fijo: hasta 2% los primeros 10 años y 1,5% después, limitado a la pérdida financiera; 0% en el tramo variable.",
     "requisitos": "Ejemplo de vivienda habitual: 150.000 € a 25 años. Edad al vencimiento ≤75 años. La TAE bonificada incluye los seguros.",
-    "fuente": "FIPRE de ING de octubre de 2026",
+    "fuente": "FIPRE de ING de diciembre de 2026",
     "urlFuente": "https://www.ing.es/sobre-ing/pdf/InfPrecontractualFIPRE-Mixta.pdf",
-    "fechaRevision": "2026-11-22",
-    "estado": "publicada"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "4,66% / 4,55%"
   },
   {
     "banco": "ING",
@@ -692,17 +705,18 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Naranja Mixta 20",
     "tipo": "Mixta",
     "tin": "4,00% / 4,50%",
-    "tae": "4,74% / 4,63%",
+    "tae": "4,75% / 4,64%",
     "plazoMax": "40 años (mínimo 21)",
     "financiacionMax": "80% (segunda vivienda: 75% para clientes y 65% para nuevos clientes)",
     "diferencial": "Tramo fijo: 20 años. Resto: E+1,24% / E+1,74%.",
     "vinculaciones": "Nómina o pensión, ingresos externos ≥600 €/mes o saldo diario ≥2.000 €, más seguros de hogar y vida. Bonificación total: 0,50 puntos. Cuenta de pago gratuita.",
     "comisiones": "Apertura y amortización parcial: 0%. Cancelación total en el tramo fijo: hasta 2% los primeros 10 años y 1,5% después, limitado a la pérdida financiera; 0% en el tramo variable.",
     "requisitos": "Ejemplo de vivienda habitual: 150.000 € a 25 años. Edad al vencimiento ≤75 años. La TAE bonificada incluye los seguros.",
-    "fuente": "FIPRE de ING de octubre de 2026",
+    "fuente": "FIPRE de ING de diciembre de 2026",
     "urlFuente": "https://www.ing.es/sobre-ing/pdf/InfPrecontractualFIPRE-Mixta.pdf",
-    "fechaRevision": "2026-11-22",
-    "estado": "publicada"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "4,74% / 4,63%"
   },
   {
     "banco": "COINC (Bankinter)",
@@ -746,7 +760,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Pibank Mixta",
     "tipo": "Mixta",
     "tin": "2,70%",
-    "tae": "3,81%",
+    "tae": "3,86%",
     "plazoMax": "35 años",
     "financiacionMax": "90% de compra (máximo 80% de tasación)",
     "diferencial": "Tramo fijo: 4 años. Resto: E+0,65%.",
@@ -755,8 +769,9 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Al menos un titular funcionario o con contrato indefinido; ejemplo de 150.000 € a 25 años.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.pibank.es/hipotecas/",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada",
+    "taeAnterior": "3,81%"
   },
   {
     "banco": "MyInvestor",
@@ -773,7 +788,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Ejemplo de nueva compra: 150.000 € a 30 años, sin comisión de apertura. Ingresos netos conjuntos mínimos: 4.000 €/mes.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://myinvestor.es/hipotecas/hipoteca-fija/",
-    "fechaRevision": "2026-11-29",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada"
   },
   {
@@ -809,7 +824,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Nuevos clientes residentes; ingresos familiares ≥4.000 €/mes. Mínimo 200.000 € en compra o 150.000 € en subrogación. Ejemplo: 300.000 € a 30 años.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://avantio.bancamarch.es/es/financiacion/hipoteca-fija/",
-    "fechaRevision": "2026-11-29",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada"
   },
   {
@@ -827,7 +842,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Nuevos clientes residentes; ingresos familiares ≥4.000 €/mes. Ejemplo: 300.000 € a 30 años.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://avantio.bancamarch.es/es/financiacion/hipoteca-mixta/",
-    "fechaRevision": "2026-11-29",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada"
   },
   {
@@ -845,7 +860,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Nuevos clientes residentes; ingresos familiares ≥4.000 €/mes. Mínimo 200.000 € en compra o 150.000 € en subrogación. Ejemplo: 300.000 € a 30 años.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://avantio.bancamarch.es/es/financiacion/hipoteca-variable/",
-    "fechaRevision": "2026-11-29",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada"
   },
   {
@@ -881,7 +896,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Préstamo concedido por CaixaBank. Ejemplo: 150.000 € a 25 años. Contratación desde la app.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.imagin.com/hipoteca/hipoteca-fija",
-    "fechaRevision": "2026-11-29",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada"
   },
   {
@@ -938,10 +953,8 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Compra de vivienda habitual. Ejemplo: 150.000 €; las TAE corresponden al plazo y porcentaje de financiación de cada fila.",
     "fuente": "FIPRE de Caja de Ingenieros de noviembre de 2026",
     "urlFuente": "https://www.caixaenginyers.com/documents/20143/1543075/FIPRE_ES.pdf",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada",
-    "tinAnterior": "2,75% / 3,75%",
-    "taeAnterior": "3,626% / 4,434%"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada"
   },
   {
     "banco": "Caja de Ingenieros",
@@ -958,10 +971,8 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Compra de vivienda habitual. Ejemplo: 150.000 €; las TAE corresponden al plazo y porcentaje de financiación de cada fila.",
     "fuente": "FIPRE de Caja de Ingenieros de noviembre de 2026",
     "urlFuente": "https://www.caixaenginyers.com/documents/20143/1543075/FIPRE_ES.pdf",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada",
-    "tinAnterior": "2,80% / 3,80%",
-    "taeAnterior": "3,606% / 4,430%"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada"
   },
   {
     "banco": "Caja de Ingenieros",
@@ -978,10 +989,8 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Compra de vivienda habitual. Ejemplo: 150.000 € a 25 años.",
     "fuente": "FIPRE de Caja de Ingenieros de noviembre de 2026",
     "urlFuente": "https://www.caixaenginyers.com/documents/20143/1543075/FIPRE_ES.pdf",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada",
-    "tinAnterior": "2,85% / 3,85%",
-    "taeAnterior": "3,606% / 4,441%"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada"
   },
   {
     "banco": "Caja de Ingenieros",
@@ -998,10 +1007,8 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Compra de vivienda habitual. Ejemplo: 150.000 €; las TAE corresponden al plazo y porcentaje de financiación de cada fila.",
     "fuente": "FIPRE de Caja de Ingenieros de noviembre de 2026",
     "urlFuente": "https://www.caixaenginyers.com/documents/20143/1543075/FIPRE_ES.pdf",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada",
-    "tinAnterior": "2,85% / 3,85%",
-    "taeAnterior": "3,728% / 4,537%"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada"
   },
   {
     "banco": "Caja de Ingenieros",
@@ -1018,10 +1025,8 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Compra de vivienda habitual. Ejemplo: 150.000 €; las TAE corresponden al plazo y porcentaje de financiación de cada fila.",
     "fuente": "FIPRE de Caja de Ingenieros de noviembre de 2026",
     "urlFuente": "https://www.caixaenginyers.com/documents/20143/1543075/FIPRE_ES.pdf",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada",
-    "tinAnterior": "2,90% / 3,90%",
-    "taeAnterior": "3,707% / 4,532%"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada"
   },
   {
     "banco": "Caja de Ingenieros",
@@ -1038,10 +1043,8 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Compra de vivienda habitual. Ejemplo: 150.000 € a 25 años.",
     "fuente": "FIPRE de Caja de Ingenieros de noviembre de 2026",
     "urlFuente": "https://www.caixaenginyers.com/documents/20143/1543075/FIPRE_ES.pdf",
-    "fechaRevision": "2026-11-29",
-    "estado": "publicada",
-    "tinAnterior": "2,95% / 3,95%",
-    "taeAnterior": "3,707% / 4,543%"
+    "fechaRevision": "2026-12-06",
+    "estado": "publicada"
   },
   {
     "banco": "Caja de Ingenieros",
@@ -1049,19 +1052,18 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Mixta 5",
     "tipo": "Mixta",
     "tin": "3,05% / 4,05%",
-    "tae": "4,277% / 5,115%",
+    "tae": "4,321% / 5,159%",
     "plazoMax": "30 años",
     "financiacionMax": "80% (sobre el menor valor de compra o tasación)",
     "diferencial": "Tramo fijo: 5 años. Resto: E+0,60% / E+1,60%.",
     "vinculaciones": "Nómina, 3 recibos y tarjeta de crédito (0,25 puntos); protección de pagos de prima única para 5 años (0,15); vida (0,40) y hogar (0,20). Tarjeta gratuita con gasto ≥1.000 €/año.",
     "comisiones": "Apertura: 0% bonificada / 0,75% sin bonificar. Cuenta: 18 €/trimestre si no se cumplen las condiciones de exención. Reembolso durante el tramo fijo: hasta 2%, limitado a la pérdida financiera.",
     "requisitos": "Compra de vivienda habitual. Ejemplo: 150.000 € a 25 años. Bonificaciones y tipo variable con revisión anual.",
-    "fuente": "FIPRE de Caja de Ingenieros de noviembre de 2026",
-    "urlFuente": "https://www.caixaenginyers.com/documents/20143/1543075/FIPRE_ES.pdf",
-    "fechaRevision": "2026-11-29",
+    "fuente": "Web oficial de la entidad",
+    "urlFuente": "https://www.caixaenginyers.com/es/hipoteca-mixta",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada",
-    "tinAnterior": "2,85% / 3,85%",
-    "taeAnterior": "4,224% / 5,058%"
+    "taeAnterior": "4,277% / 5,115%"
   },
   {
     "banco": "Caja de Ingenieros",
@@ -1069,19 +1071,18 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "producto": "Hipoteca Mixta 10",
     "tipo": "Mixta",
     "tin": "3,15% / 4,15%",
-    "tae": "4,122% / 4,959%",
+    "tae": "4,145% / 4,982%",
     "plazoMax": "30 años",
     "financiacionMax": "80% (sobre el menor valor de compra o tasación)",
     "diferencial": "Tramo fijo: 10 años. Resto: E+0,60% / E+1,60%.",
     "vinculaciones": "Nómina, 3 recibos y tarjeta de crédito (0,25 puntos); protección de pagos de prima única para 5 años (0,15); vida (0,40) y hogar (0,20). Tarjeta gratuita con gasto ≥1.000 €/año.",
     "comisiones": "Apertura: 0% bonificada / 0,75% sin bonificar. Cuenta: 18 €/trimestre si no se cumplen las condiciones de exención. Reembolso durante el tramo fijo: hasta 2%, limitado a la pérdida financiera.",
     "requisitos": "Compra de vivienda habitual. Ejemplo: 150.000 € a 25 años. Bonificaciones y tipo variable con revisión anual.",
-    "fuente": "FIPRE de Caja de Ingenieros de noviembre de 2026",
-    "urlFuente": "https://www.caixaenginyers.com/documents/20143/1543075/FIPRE_ES.pdf",
-    "fechaRevision": "2026-11-29",
+    "fuente": "Web oficial de la entidad",
+    "urlFuente": "https://www.caixaenginyers.com/es/hipoteca-mixta",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada",
-    "tinAnterior": "2,95% / 3,95%",
-    "taeAnterior": "3,999% / 4,831%"
+    "taeAnterior": "4,122% / 4,959%"
   },
   {
     "banco": "Arquia Banca",
@@ -1098,7 +1099,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Ejemplo: 150.000 € a 25 años para compra de primera o segunda vivienda. La TAE usa euríbor del 2,855%.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.arquia.com/particulares/hipotecas/hipoteca-mixta/",
-    "fechaRevision": "2026-11-29",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada"
   },
   {
@@ -1116,7 +1117,7 @@ export const OFERTAS_HIPOTECAS: OfertaHipoteca[] = [
     "requisitos": "Ejemplo: 150.000 € a 25 años para compra de primera o segunda vivienda. La TAE usa euríbor del 2,855%.",
     "fuente": "Web oficial de la entidad",
     "urlFuente": "https://www.arquia.com/particulares/hipotecas/hipoteca-variable/",
-    "fechaRevision": "2026-11-29",
+    "fechaRevision": "2026-12-06",
     "estado": "publicada"
   },
   {
