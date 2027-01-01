@@ -1,11 +1,11 @@
 ---
 title: "ICO guarantee and young buyer mortgages: how to buy a home with less than 20% saved"
 description: "How the ICO guarantee for young people and families with dependent children works, which banks offer it, what the requirements are, and what regional alternatives and young buyer mortgages exist."
-updatedDate: 2026-07-18
+updatedDate: 2027-01-01
 calculadora: prestamo
 faq:
   - question: "What is the ICO guarantee for buying a home?"
-    answer: "A State-backed guarantee line, managed by the Instituto de Crédito Oficial (Spain's official credit institute), that guarantees part of the mortgage to the bank (as a general rule up to 20% of the price, extendable to 25% for homes with high energy efficiency). It allows you to finance up to 100% without having the down payment saved."
+    answer: "A State-backed guarantee line, managed by the Instituto de Crédito Oficial (Spain's official credit institute), that guarantees part of the mortgage to the bank (as a general rule up to 20% of the loan, extendable to 25% if the home has an energy rating of D or better). It allows you to finance up to 100% without having the down payment saved."
   - question: "Who can apply for the ICO guarantee?"
     answer: "Young people up to age 35 and families with dependent children, for their first primary residence in Spain, subject to income limits by province (from €37,800 up to €63,000 per year per borrower since June 2026, plus more per child), a €150,000 wealth cap and a price cap by region. The exact conditions and validity period should be checked with the ICO and with the lender."
   - question: "Is the ICO guarantee money the State gives me?"
@@ -23,8 +23,8 @@ precisely to get over that wall.
 
 The State, through the **Instituto de Crédito Oficial** (Spain's official credit
 institute), guarantees part of the mortgage to your bank — as a general rule
-**up to 20% of the price** (extendable to 25% if the home has a high energy
-efficiency rating). With that guarantee, the bank can lend you **up to 100%** of
+**up to 20% of the loan** (extendable to 25% if the home has an energy rating
+of D or better). With that guarantee, the bank can lend you **up to 100%** of
 the value of the home: the guarantee plays the role of the down payment you
 don't have.
 
@@ -42,10 +42,9 @@ Key points of the programme:
 - **It is not a subsidy:** you still owe the whole loan. If something goes
   wrong, the State pays the bank the guaranteed portion… and then claims it
   back from you.
-- **Validity and participating banks:** the application window has been
-  extended repeatedly since 2024; confirm the current validity and the
-  participating lenders on the official ICO website before planning your
-  purchase.
+- **Validity:** guaranteed mortgages can be signed until **31 December 2027**
+  (or until the €2.5 billion line runs out), at the banks that have joined the
+  ICO agreement. The guarantee is free of charge.
 
 ## What the guarantee doesn't fix
 
@@ -67,11 +66,20 @@ payment**:
 ## Young buyer mortgages and regional guarantees
 
 Beyond the ICO, several autonomous communities maintain **their own guarantee
-programmes** for people under 35-40 (Madrid, Galicia, Murcia or La Rioja, among
-others), which can be combined with or used instead of the national one
-depending on the case. And almost every bank markets some kind of **young buyer
+programmes** for people under 35-40 (Madrid, Galicia or La Rioja, among
+others). They are alternatives to the national one: a mortgage with the ICO
+guarantee cannot be combined with another public guarantee. And almost every bank markets some kind of **young buyer
 mortgage** with more financing or sharper rates — you'll find them identified in
 our [mortgage comparison](/en/mortgage-comparison).
+
+Since October 2026 there is also **TU CASA** (art. 19 of Real Decreto-ley
+29/2026): a State loan channelled through the ICO, **at 0% and with no fees**,
+that complements the mortgage on a first primary residence with the lower of
+**20% of the home's value or €50,000**. It has no age limit, is repaid over up
+to ten years after a grace period equal to the mortgage term, and the home is
+permanently subject to a maximum resale price (the purchase price updated by
+CPI). Its beneficiaries, limits and the size of the line are set by a Council of
+Ministers agreement.
 
 The national programme's conditions change with every extension — we keep the
 current state (deadlines, income limits by province and the wealth cap) up to

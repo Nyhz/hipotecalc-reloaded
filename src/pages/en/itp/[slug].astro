@@ -60,7 +60,7 @@ const articleSchema = JSON.stringify({
 });
 
 const nombre = guia.id === 'ceuta-melilla' ? 'Ceuta and Melilla' : regionNameEn(guia.data.comunidad);
-const altMapa = `ITP comparison for a €200,000 resale main home in 2026, with ${nombre} highlighted; calculations use the example conditions stated on the map`;
+const altMapa = `ITP comparison for a €200,000 resale main home in 2027, with ${nombre} highlighted; calculations use the example conditions stated on the map`;
 
 const esForal = ['Navarra', 'País Vasco'].includes(guia.data.comunidad);
 const tipoEnFrase = guia.data.tipoGeneral.charAt(0).toLowerCase() + guia.data.tipoGeneral.slice(1);
@@ -70,7 +70,7 @@ const impuestoObraNueva =
     ? 'No. The first sale of a new home in the Canary Islands pays neither ITP nor VAT: it is subject to the IGIC (the Canary Islands indirect tax). The ITP only applies to resale homes.'
     : guia.id === 'ceuta-melilla'
       ? 'No. New homes in Ceuta and Melilla pay neither ITP nor VAT: they are subject to the IPSI (the local indirect tax). The ITP only applies to resale homes.'
-      : `No. A new home bought from the developer is subject to 10% VAT (4% for special-regime/public-promotion VPO supplied by the developer) plus stamp duty (AJD). The ITP only applies to resale homes in ${nombre}.`;
+      : `No. A new home bought from the developer is subject to 10% VAT (4% for special-regime/public-promotion VPO or protected housing with permanent classification supplied by the developer) plus stamp duty (AJD). The ITP only applies to resale homes in ${nombre}.`;
 
 // Filing deadline: each territory has a single deadline, the same one the
 // body of each guide documents with its official source (Cantabria: the
@@ -102,7 +102,7 @@ const plazoFrase = PLAZOS[guia.id]
 
 const faqItems = [
   {
-    question: `How much ITP is paid in ${nombre} in 2026?`,
+    question: `How much ITP is paid in ${nombre} in 2027?`,
     answer: `The current general rate is ${tipoEnFrase}. There are also reduced rates and reliefs: ${guia.data.resumen}. Every relief has detailed requirements, explained in this guide with its legal citation.`,
   },
   {
@@ -169,7 +169,7 @@ const faqItems = [
 
     <div class="pl-card p-5 mb-10 border-l-4 border-lime">
       <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 mb-2">
-        <span class="font-data text-[11px] uppercase tracking-widest text-ink-soft">General rate 2026</span>
+        <span class="font-data text-[11px] uppercase tracking-widest text-ink-soft">General rate 2027</span>
         <span class="font-heading text-2xl font-bold text-ink">{guia.data.tipoGeneral}</span>
       </div>
       <p class="text-sm text-ink-soft leading-relaxed">

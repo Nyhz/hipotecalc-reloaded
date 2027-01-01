@@ -1,19 +1,19 @@
 ---
-title: "ITP en Canarias 2026: tipos, reducciones y bonificaciones"
-description: "Cuánto ITP se paga al comprar vivienda usada en Canarias en 2026: tipo general del 6,5 %, tipo del 5 % y del 1 % y bonificación del 20 % para jóvenes."
+title: "ITP en Canarias 2027: tipos, reducciones y bonificaciones"
+description: "Cuánto ITP se paga al comprar vivienda usada en Canarias en 2027: tipo general del 6,5 %, tipo del 5 % y del 1 % y bonificación del 20 % para jóvenes."
 comunidad: "Canarias"
 tipoGeneral: "6,5 %"
 resumen: "5 % vivienda habitual ≤200.000 €; 1 % familia numerosa, monoparental o discapacidad; bonificación 20 % ≤40 años; 0 % vivienda protegida"
-updatedDate: 2026-08-23
+updatedDate: 2027-01-01
 ---
 
 Al comprar una vivienda de segunda mano en Canarias, el comprador paga el Impuesto sobre Transmisiones Patrimoniales Onerosas (ITP-TPO), gestionado por la Agencia Tributaria Canaria. El tipo general es del **6,5 %**, uno de los más bajos del régimen común, y baja al **5 %** para la vivienda habitual de hasta 200.000 € de base imponible, umbral elevado por la Ley 9/2025, de 23 de diciembre (con efectos desde el 1-1-2025), que también actualizó a 46.455 € los límites de renta de los tipos del 1 % para familias numerosas, personas con discapacidad y familias monoparentales.
 
-Además, Canarias es de las pocas comunidades con una **bonificación de cuota** para compradores jóvenes: un 20 % de descuento adicional sobre la cuota del tipo del 5 % en la primera vivienda habitual (tipo efectivo del 4 %). Para 2026 la comunidad no ha aprobado medidas nuevas, según el Capítulo II del libro «Tributación Autonómica. Medidas 2026» del Ministerio de Hacienda (a 29-4-2026). Todas las cifras están contrastadas con el texto consolidado del Decreto Legislativo 1/2009 en el BOE (actualizado a 29-12-2025, que ya incorpora la Ley 9/2025) y con la sede electrónica del Gobierno de Canarias.
+Además, Canarias es de las pocas comunidades con una **bonificación de cuota** para compradores jóvenes: un 20 % de descuento adicional sobre la cuota del tipo del 5 % en la primera vivienda habitual (tipo efectivo del 4 %). La Ley 11/2026, de Presupuestos Generales de Canarias para 2027 (BOC núm. 262, de 30-12-2026), no modifica los tipos del ITP y del AJD de la vivienda ni el IGIC de la vivienda nueva. Todas las cifras están contrastadas con el texto consolidado del Decreto Legislativo 1/2009 en el BOE (que incorpora la Ley 9/2025) y con la sede electrónica del Gobierno de Canarias.
 
 ## Lo esencial en un vistazo
 
-| Concepto | Dato 2026 | Norma |
+| Concepto | Dato 2027 | Norma |
 |---|---|---|
 | Tipo general (inmuebles) | 6,5 % | Art. 31.1.a) TR (D.Leg. 1/2009) |
 | Vivienda habitual con base imponible ≤ 200.000 € | 5 % | Art. 31.1.a) TR |
@@ -38,7 +38,7 @@ La base imponible es el **valor de referencia** de Catastro a la fecha de deveng
 
 La transmisión de inmuebles y la constitución y cesión de derechos reales sobre ellos (salvo garantía) tributa al 6,5 % (art. 31.1.a TR aprobado por D.Leg. 1/2009, redacción de la DF undécima de la Ley 9/2025). En las transmisiones por subasta judicial, administrativa o notarial el tipo general es el 7 % (art. 31.1.f TR).
 
-## Tipos reducidos vigentes en 2026
+## Tipos reducidos vigentes en 2027
 
 Reglas comunes (art. 38 TR): quien pida un tipo reducido o bonificación debe aportar certificación acreditativa de los requisitos; los límites de renta se refieren a las bases imponibles del IRPF (parte general) del **año natural anterior** al devengo; y la vivienda habitual es la del art. 41 bis del Reglamento del IRPF.
 
@@ -67,7 +67,7 @@ Requisitos (art. 33-bis TR): condición de familia monoparental conforme al art.
 ### Vivienda protegida: 0 %
 La transmisión de una vivienda protegida (de promoción pública o privada) que vaya a ser la **primera** vivienda habitual del comprador tributa al 0 % (art. 34 TR).
 
-Siguen vigentes tipos del 0 % ligados a la erupción volcánica de La Palma: transmisiones que cumplan los requisitos del Decreto ley 12/2021, con devengo anterior al 31-12-2026, y compras de parcelas en La Palma para reconstruir la vivienda habitual (art. 2 Decreto ley 2/2022). Canarias **no** tiene tipo especial para la compra de viviendas por inmobiliarias para reventa.
+Siguen vigentes tipos del 0 % ligados a la erupción volcánica de La Palma: transmisiones que cumplan los requisitos del Decreto ley 12/2021 con devengo hasta el 31-12-2027 (plazo ampliado por el Decreto ley 13/2026, de 22 de diciembre, BOC núm. 260, de 29-12-2026), y compras de parcelas en La Palma para reconstruir la vivienda habitual (art. 2 Decreto ley 2/2022). Canarias **no** tiene tipo especial para la compra de viviendas por inmobiliarias para reventa.
 
 ## Bonificaciones y deducciones de la cuota
 
@@ -83,4 +83,4 @@ La autoliquidación se presenta con el **modelo 600** de la Agencia Tributaria C
 - Decreto Legislativo 1/2009, texto refundido de tributos cedidos de Canarias, consolidado: https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008
 - Texto Refundido de la Ley del ITPAJD (RDLeg. 1/1993): https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
 - Presentación del modelo 600, sede electrónica del Gobierno de Canarias (Agencia Tributaria Canaria): https://sede.gobiernodecanarias.org/sede/tramites/4026
-- Capítulo IV de «Tributación Autonómica. Medidas 2026» (Ministerio de Hacienda): https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf
+- Decreto ley 13/2026, de 22 de diciembre (prórroga de las medidas fiscales para la recuperación de La Palma), BOC núm. 260: https://www.gobiernodecanarias.org/boc/2026/260/4601.html

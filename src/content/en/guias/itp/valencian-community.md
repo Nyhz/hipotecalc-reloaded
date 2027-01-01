@@ -1,19 +1,19 @@
 ---
-title: "ITP in the Valencian Community 2026: rates, reductions and rebates"
-description: "How much ITP you pay when buying a resale home in the Valencian Community in 2026: new 9% general rate, reduced 6% and 3% rates and the DANA rebate."
+title: "ITP in the Valencian Community 2027: rates, reductions and rebates"
+description: "How much ITP you pay when buying a resale home in the Valencian Community in 2027: 9% general rate, 11% above €1M and reduced 6% and 3% rates."
 comunidad: "Comunidad Valenciana"
 tipoGeneral: "9% (11% above €1M)"
-resumen: "9% general from June 2026; 6/8% young buyers <35; 3/4% large and single-parent families, disability, victims and special-regime VPO; 100% DANA rebate"
-updatedDate: 2026-08-23
+resumen: "9% general (11% above €1M); 6/8% young buyers <35; 3/4% large and single-parent families, disability, victims and special-regime VPO"
+updatedDate: 2027-01-01
 ---
 
 Anyone buying a second-hand home in the Valencian Community pays the ITP-TPO (Impuesto sobre Transmisiones Patrimoniales Onerosas, the property transfer tax). It is a tax borne by the buyer, self-assessed using modelo 600 and administered through the Agència Tributària Valenciana (ATV, the Valencian tax agency). The regional rates are set out in Ley 13/1997, de 23 de diciembre, de la Generalitat Valenciana.
 
-There is an important change this year: **since 1 June 2026 the general rate has dropped from 10% to 9%** (art. 33 de la Ley 5/2025, de 30 de mayo, de medidas fiscales, which amended art. 13.Uno de la Ley 13/1997). The 11% rate for properties above one million euros remains. In addition, the region maintains a battery of reduced rates of 8%, 6%, 4% and 3% for the first primary residence of young buyers, the primary residence of large and single-parent families, of people with disabilities and of women who are victims of gender-based violence, and for protected housing, with the €180,000 threshold as the dividing line between the different rates.
+The general rate has been **9% since 1 June 2026** (previously 10%) (art. 33 de la Ley 5/2025, de 30 de mayo, de medidas fiscales, which amended art. 13.Uno de la Ley 13/1997). The 11% rate for properties above one million euros remains. In addition, the region maintains a battery of reduced rates of 8%, 6%, 4% and 3% for the first primary residence of young buyers, the primary residence of large and single-parent families, of people with disabilities and of women who are victims of gender-based violence, and for protected housing, with the €180,000 threshold as the dividing line between the different rates.
 
 ## The essentials at a glance
 
-| Item | Regime in force in 2026 (from 1-6-2026) |
+| Item | Regime in force in 2027 |
 |---|---|
 | General rate | 9%; if the value exceeds €1,000,000, 11% on the full value (art. 13.Uno Ley 13/1997) |
 | Buyers <35, first primary residence | 6% if value ≤€180,000; 8% if >€180,000 (with an income cap) |
@@ -37,9 +37,9 @@ The taxable base is the property's cadastral **reference value** on the accrual 
 - **9%** for real estate and rights in rem over it, except security rights (art. 13.Uno Ley 13/1997, wording in force since 1-6-2026 under art. 33 de la Ley 5/2025; until 31-5-2026 it was 10%).
 - **11%** when the value of the property or right exceeds one million euros; in that case the 11% applies to the entire value, not just the excess (same article; in force since 2023 under Ley 8/2022).
 
-On the ATV's modelo 600, resale homes are declared under code TU1 and properties or rights above one million euros under code TUM (11%). Practical warning: as of this update, the table of codes published on the ATV website still showed the previous 10% for TU1; the statutory rate applicable to accruals from 1-6-2026 is 9%.
+On the ATV's modelo 600, resale homes are declared under code TU1 and properties or rights above one million euros under code TUM (11%).
 
-## Reduced rates in force in 2026
+## Reduced rates in force in 2027
 
 The income caps cited refer to art. 4.Cuatro de la Ley 13/1997: **the sum of the general net taxable base and the savings net taxable base for IRPF must not exceed €30,000 in individual filing or €47,000 in joint filing** (first paragraph); for **special-category** large or single-parent families, €35,000 and €58,000 respectively (second paragraph).
 
@@ -69,13 +69,13 @@ There are also 8% and 4% rates for business acquisitions (economic units, young 
 
 For an ordinary purchase of a resale home by a private individual **there are no general rebates on the tax due**; the benefit is delivered through the reduced rates above. Specific rebates do exist:
 
-- **Areas affected by the DANA storm of October 2024: 100%** of the tax, until 31-12-2026, on the acquisition of properties (or rights of use and enjoyment) replacing others located within the scope of Decreto Ley 12/2024 that were left unusable, in ruins or awaiting demolition; the damaged property must be identified in the deed and only one acquisition per damaged property is allowed (art. 9 Decreto Ley 12/2024).
-- **Those affected by the Campanar fire (València, 22-2-2024): 100%** of the tax on the purchase of the replacement home, extended into 2026 by Decreto-ley 4/2026 (DA 18.ª Ley 13/1997); it includes up to two garages and one storage room and excludes large holders.
 - **Real estate companies buying to resell or rent out** (under the sector's adapted PGC accounting rules): a **50%** rebate — or **70%** if they also rent the property out after energy-efficiency, sanitation or accessibility works — when the home is acquired as payment for the delivery of another new home to the transferor, with resale or rental within 3 years and the other requirements of art. 14 bis.Tres.
 - **Municipalities at risk of depopulation: 50%** on the purchase of properties for immediate renovation and use as housing, with proof of completion of works within 3 years (art. 14 bis.Cinco).
 - **Collaborative housing of social interest: 99%** on its various transactions (art. 14 bis.Séptimo).
 
 The Valencian Community has no specific increased rate for large holders: the only heavier scale is the 11% for values above one million euros, applicable to any buyer.
+
+The 100% rebates for people replacing a home destroyed by the October 2024 DANA storm (art. 9 of Decreto Ley 12/2024) or by the February 2024 Campanar fire (DA 18.ª Ley 13/1997) applied to purchases accruing until 31-12-2026 and have not been extended into 2027.
 
 ## How to pay: form and deadline
 
@@ -86,4 +86,4 @@ Self-assessed using **modelo 600** (prepared and filed online at the ATV's elect
 - Ley 13/1997, de 23 de diciembre, de la Generalitat Valenciana (BOE consolidated text, which already incorporates the 9% applicable from 1-6-2026): https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202
 - TRLITPAJD (state, consolidated): https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
 - Transmisiones Patrimoniales and AJD at the Agència Tributària Valenciana (rates, modelo 600 codes and deadlines): https://atv.gva.es/es/transmisiones-patrimoniales-y-actos-juridicos-documentados
-- Capítulo IV "Tributación Autonómica. Medidas 2026" (Ministerio de Hacienda): https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf
+- Ley 5/2026, de 31 de julio, de medidas fiscales, de gestión administrativa y financiera (main-home definition for ITP and the 0.1% AJD): https://www.boe.es/buscar/doc.php?id=BOE-A-2026-19331

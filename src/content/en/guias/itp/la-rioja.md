@@ -1,10 +1,10 @@
 ---
-title: "ITP in La Rioja 2026: rates, reductions and rebates"
-description: "How much ITP you pay when buying a resale home in La Rioja in 2026: 7% general rate and reduced rates of 3% to 5% for young buyers, families and disability."
+title: "ITP in La Rioja 2027: rates, reductions and rebates"
+description: "How much ITP you pay when buying a resale home in La Rioja in 2027: 7% general rate and reduced rates of 3% to 5% for young buyers, families and disability."
 comunidad: "La Rioja"
 tipoGeneral: "7%"
 resumen: "4% under-40s (3% in small municipalities); 5%/3% large families; 5% VPO and disability ≥33%"
-updatedDate: 2026-08-23
+updatedDate: 2027-01-01
 ---
 
 If you buy a second-hand (resale) home in La Rioja, as the buyer you will pay the ITP (Impuesto sobre Transmisiones Patrimoniales Onerosas, the property transfer tax; ITP-TPO) at the general rate of 7%. The region also maintains a range of reduced rates for main residences: buyers under 40 (4%, and 3% in small municipalities), large families (5%, or 3% subject to additional requirements), people with disabilities (5%) and VPO (vivienda de protección oficial, subsidised housing) (5%).
@@ -13,7 +13,7 @@ The regional rules are in Ley 10/2017, de 27 de octubre, which consolidates La R
 
 ## The essentials at a glance
 
-| Item | 2026 figure | Rule |
+| Item | 2027 figure | Rule |
 |---|---|---|
 | General rate (resale housing) | 7% | Art. 44.1 Ley 10/2017 |
 | Under-40s (first main residence) | 4% | Art. 45.3 Ley 10/2017 (redacción Ley 1/2025) |
@@ -37,7 +37,7 @@ Under art. 10 of the state consolidated text of the tax (RDLeg 1/1993, as worded
 
 Transfers of real estate, and the creation and assignment of rights in rem over such property (except security rights), are taxed at **7%** (art. 44.1 Ley 10/2017, a rate in force since 2002). Example: taxable base of €150,000 → tax due of €10,500.
 
-## Reduced rates in force in 2026
+## Reduced rates in force in 2027
 
 Common rule: anyone claiming a reduced rate must provide documentary evidence of their situation (art. 45.5 Ley 10/2017). For the VPO, young-buyer and disability rates (apartados 2 a 4 of art. 45), if there are several buyers the reduced rate applies only to the proportional share of the base of the one who meets the requirements and, in purchases for the marital community property (sociedad de gananciales) where only one spouse meets them, to 50% of the net taxable base.
 
@@ -82,4 +82,3 @@ The tax is self-assessed using **modelo 600** (tax form 600) with the Dirección
 - TRLITPAJD (state law), consolidated: https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
 - ITPAJD implementing regulation (RD 828/1995; deadline in art. 102), consolidated: https://www.boe.es/buscar/act.php?id=BOE-A-1995-15071
 - Transmisiones Patrimoniales Onerosas page of the La Rioja tax authority: https://www.larioja.org/tributos/es/tributos-cedidos/impuesto-transmisiones-patrimoniales-actos-juridicos-docume/informacion/transmisiones-patrimoniales-onerosas
-- Chapter IV, "Tributación Autonómica. Medidas 2026" (Ministerio de Hacienda, the Spanish Ministry of Finance): https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf

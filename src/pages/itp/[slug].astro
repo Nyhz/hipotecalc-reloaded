@@ -60,7 +60,7 @@ const articleSchema = JSON.stringify({
 
 // Nombre corto para encabezados de sección
 const nombreCorto = guia.id === 'ceuta-melilla' ? 'Ceuta y Melilla' : guia.data.comunidad;
-const altMapa = `Comparativa del ITP para una vivienda usada habitual de 200.000 € en 2026, con ${nombreCorto} resaltada; cálculo según las condiciones del ejemplo indicadas en el mapa`;
+const altMapa = `Comparativa del ITP para una vivienda usada habitual de 200.000 € en 2027, con ${nombreCorto} resaltada; cálculo según las condiciones del ejemplo indicadas en el mapa`;
 
 // FAQ con marcado FAQPage (bloques "Otras preguntas" de Google). Respuestas
 // construidas desde los datos verificados del frontmatter, con las
@@ -73,9 +73,9 @@ const tipoEnFrase = guia.data.tipoGeneral.charAt(0).toLowerCase() + guia.data.ti
 // lista sin revisar los resultados del experimento. Cifras tomadas del
 // frontmatter/datos verificados de cada guía.
 const TITULOS_CON_DATO: Record<string, string> = {
-  'castilla-y-leon': 'ITP en Castilla y León 2026: 8 % general y reducido del 4 % | Hipotecalc',
-  'comunidad-valenciana': 'ITP en la Comunitat Valenciana 2026: 9 % general y reducido del 6 % | Hipotecalc',
-  'pais-vasco': 'ITP en el País Vasco 2026: 4 % vivienda (7 % general) y reducido del 2,5 % | Hipotecalc',
+  'castilla-y-leon': 'ITP en Castilla y León 2027: 8 % general y reducido del 3,75 % | Hipotecalc',
+  'comunidad-valenciana': 'ITP en la Comunitat Valenciana 2027: 9 % general y reducido del 6 % | Hipotecalc',
+  'pais-vasco': 'ITP en el País Vasco 2027: 4 % vivienda, 2,5 % habitual y 1,75 % para menores de 36 | Hipotecalc',
 };
 // Experimento SEO (ago-2026): <title> con promesa de cálculo en 6 páginas.
 // Grupos: TRATAMIENTO (estas 6) · CONTROL intacto (cantabria, extremadura,
@@ -83,12 +83,12 @@ const TITULOS_CON_DATO: Record<string, string> = {
 // (castilla-y-leon, comunidad-valenciana, pais-vasco) sigue tal cual ·
 // las 5 de más volumen reciben el cambio de description, no de título.
 const TITULOS_CALCULO: Record<string, string> = {
-  'galicia': 'ITP en Galicia 2026: calcula lo que pagarás por tu vivienda | Hipotecalc',
-  'aragon': 'ITP en Aragón 2026: calcula lo que pagarás por tu vivienda | Hipotecalc',
-  'murcia': 'ITP en Murcia 2026: calcula lo que pagarás por tu vivienda | Hipotecalc',
-  'canarias': 'ITP en Canarias 2026: calcula lo que pagarás por tu vivienda | Hipotecalc',
-  'castilla-la-mancha': 'ITP en Castilla-La Mancha 2026: calcula lo que pagarás por tu vivienda | Hipotecalc',
-  'asturias': 'ITP en Asturias 2026: calcula lo que pagarás por tu vivienda | Hipotecalc',
+  'galicia': 'ITP en Galicia 2027: calcula lo que pagarás por tu vivienda | Hipotecalc',
+  'aragon': 'ITP en Aragón 2027: calcula lo que pagarás por tu vivienda | Hipotecalc',
+  'murcia': 'ITP en Murcia 2027: calcula lo que pagarás por tu vivienda | Hipotecalc',
+  'canarias': 'ITP en Canarias 2027: calcula lo que pagarás por tu vivienda | Hipotecalc',
+  'castilla-la-mancha': 'ITP en Castilla-La Mancha 2027: calcula lo que pagarás por tu vivienda | Hipotecalc',
+  'asturias': 'ITP en Asturias 2027: calcula lo que pagarás por tu vivienda | Hipotecalc',
 };
 const tituloPagina = TITULOS_CON_DATO[guia.id] ?? TITULOS_CALCULO[guia.id] ?? `${guia.data.title} | Hipotecalc`;
 
@@ -105,14 +105,14 @@ const matizResumen =
     : guia.data.resumen;
 const articuloNombre =
   guia.id === 'pais-vasco' ? 'el ' : guia.id === 'comunidad-valenciana' ? 'la ' : '';
-const parrafoRespuesta = `En ${articuloNombre}${nombreCorto}, el ITP por la compra de una vivienda de segunda mano en 2026 es ${tipoParaRespuesta}, con estos tipos reducidos y bonificaciones principales: ${matizResumen}.`;
+const parrafoRespuesta = `En ${articuloNombre}${nombreCorto}, el ITP por la compra de una vivienda de segunda mano en 2027 es ${tipoParaRespuesta}, con estos tipos reducidos y bonificaciones principales: ${matizResumen}.`;
 
 const impuestoObraNueva =
   guia.id === 'canarias'
     ? 'No. La primera transmisión de una vivienda nueva en Canarias no paga ITP ni IVA: tributa por el IGIC (Impuesto General Indirecto Canario). El ITP solo grava las viviendas de segunda mano.'
     : guia.id === 'ceuta-melilla'
       ? 'No. La vivienda nueva en Ceuta y Melilla no paga ITP ni IVA: tributa por el IPSI (Impuesto sobre la Producción, los Servicios y la Importación). El ITP solo grava las viviendas de segunda mano.'
-      : `No. La vivienda nueva comprada al promotor tributa por IVA al 10 % (4 % para VPO de régimen especial o promoción pública entregada por el promotor) más Actos Jurídicos Documentados. El ITP solo grava las viviendas de segunda mano en ${nombreCorto}.`;
+      : `No. La vivienda nueva comprada al promotor tributa por IVA al 10 % (4 % para VPO de régimen especial o de promoción pública, o vivienda protegida con calificación permanente, entregada por el promotor) más Actos Jurídicos Documentados. El ITP solo grava las viviendas de segunda mano en ${nombreCorto}.`;
 
 // Plazo de autoliquidación: cada territorio tiene un plazo único, el mismo
 // que documenta el cuerpo de cada guía con su fuente oficial (Cantabria:
@@ -144,7 +144,7 @@ const plazoFrase = PLAZOS[guia.id]
 
 const faqItems = [
   {
-    question: `¿Cuánto ITP se paga en ${nombreCorto} en 2026?`,
+    question: `¿Cuánto ITP se paga en ${nombreCorto} en 2027?`,
     answer: `El tipo general vigente es ${tipoEnFrase}. Además existen tipos reducidos y bonificaciones: ${guia.data.resumen}. Cada beneficio tiene requisitos detallados que se explican en esta guía con su cita legal.`,
   },
   {
@@ -212,7 +212,7 @@ const faqItems = [
 
     <div class="pl-card p-5 mb-10 border-l-4 border-lime">
       <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 mb-2">
-        <span class="font-data text-[11px] uppercase tracking-widest text-ink-soft">Tipo general 2026</span>
+        <span class="font-data text-[11px] uppercase tracking-widest text-ink-soft">Tipo general 2027</span>
         <span class="font-heading text-2xl font-bold text-ink">{guia.data.tipoGeneral}</span>
       </div>
       <a href="#calculadora" class="inline-block mt-1 text-sm font-medium text-brand-blue underline">

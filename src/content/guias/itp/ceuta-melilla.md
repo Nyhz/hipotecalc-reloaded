@@ -1,10 +1,10 @@
 ---
-title: "ITP en Ceuta y Melilla 2026: bonificación del 50 % y tipo efectivo del 3 %"
-description: "Cuánto ITP se paga al comprar vivienda usada en Ceuta y Melilla en 2026: tipo estatal del 6 % con bonificación del 50 %, un 3 % efectivo."
+title: "ITP en Ceuta y Melilla 2027: bonificación del 50 % y tipo efectivo del 3 %"
+description: "Cuánto ITP se paga al comprar vivienda usada en Ceuta y Melilla en 2027: tipo estatal del 6 % con bonificación del 50 %, un 3 % efectivo."
 comunidad: "Ceuta"
 tipoGeneral: "6 % con bonificación del 50 % → 3 % efectivo"
 resumen: "Bonificación del 50 % de la cuota (art. 57 bis TRLITPAJD); tipo estatal del 6 % gestionado ante la AEAT"
-updatedDate: 2026-09-06
+updatedDate: 2027-01-01
 ---
 
 Ceuta y Melilla no son comunidades autónomas, sino **ciudades con Estatuto de Autonomía**, y esa diferencia tiene una consecuencia fiscal directa: **no tienen capacidad para aprobar sus propios tipos** en el Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados (ITPyAJD). Al comprar una **vivienda usada** en cualquiera de las dos ciudades se aplica íntegramente la **normativa estatal**: el Texto Refundido aprobado por el Real Decreto Legislativo 1/1993, de 24 de septiembre (TRLITPAJD).
@@ -15,7 +15,7 @@ Como en el resto del país, el ITP-TPO lo paga el **comprador**, y solo se aplic
 
 ## Lo esencial en un vistazo
 
-| Concepto | Regla en Ceuta y Melilla (2026) |
+| Concepto | Regla en Ceuta y Melilla (2027) |
 |---|---|
 | Normativa | Estatal: RDLeg 1/1993 (TRLITPAJD) y su Reglamento (RD 828/1995) |
 | Tipo de gravamen de inmuebles | **6 %** (art. 11.1.a TRLITPAJD, tipo supletorio estatal) |
@@ -39,7 +39,7 @@ Al regir la normativa estatal, se aplica la regla del **valor de referencia** (a
 
 El valor de referencia solo puede impugnarse recurriendo la liquidación o solicitando la rectificación de la autoliquidación; en ese procedimiento, el Catastro emite informe preceptivo y vinculante (art. 10, apartados 3 y 4, TRLITPAJD).
 
-## Tipos de gravamen vigentes en 2026
+## Tipos de gravamen vigentes en 2027
 
 El art. 11.1.a) del TRLITPAJD establece que las transmisiones de inmuebles tributan al tipo aprobado por la comunidad autónoma y, **en su defecto, al 6 %**. Ceuta y Melilla no son comunidades autónomas y no existe tipo autonómico aplicable, de modo que la compra de vivienda usada tributa al **6 %** sobre la base imponible.
 

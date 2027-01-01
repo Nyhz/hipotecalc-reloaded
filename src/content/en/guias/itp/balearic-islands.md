@@ -1,19 +1,19 @@
 ---
-title: "ITP in the Balearic Islands 2026: rate scale, reductions and rebates"
-description: "How much ITP you pay when buying a resale home in the Balearic Islands in 2026: 8–13% scale, 4% and 2% rates and a 100% rebate for young buyers."
+title: "ITP in the Balearic Islands 2027: rate scale, reductions and rebates"
+description: "How much ITP you pay when buying a resale home in the Balearic Islands in 2027: 8–13% scale, 4% and 2% rates and a 100% rebate for young buyers."
 comunidad: "Baleares"
 tipoGeneral: "8–13% scale"
 resumen: "4% main residence (threshold by island); 2% under-36s, disability and large families; 100% rebate <30s or disability"
-updatedDate: 2026-09-06
+updatedDate: 2027-01-01
 ---
 
 In the Balearic Islands, the purchase of a resale (second-hand) home is taxed under the Impuesto sobre Transmisiones Patrimoniales Onerosas (ITP-TPO, the Spanish property transfer tax), which is paid by the buyer and administered by the Agència Tributària de les Illes Balears (ATIB, the Balearic tax agency). The regional rules are contained in the consolidated text of devolved taxes approved by Decreto Legislativo 1/2014, de 6 de junio.
 
-The Balearic Islands combine one of the most progressive rate scales in Spain (from 8% to 13%) with very powerful benefits for a main residence: a 4% rate, a 2% rate for buyers under 36, large and single-parent families or people with disabilities, and a **100% rebate** on the legally eligible portion for under-30s and people with disabilities buying their first home. These benefits depend on value thresholds that have moved twice in 2026: Orden 5/2026 set higher amounts by island with effect from 1 March, and Ley 4/2026, de 11 de junio (BOIB núm. 74, de 13-6-2026, in force since 14-6-2026) has adjusted the system again, raising the floor of those amounts to €331,859.70 and changing the cap for large families. Legislation reviewed on 6 September 2026. The ATIB correction dated 23 June fixes the Eivissa/Formentera ceiling at €378,211.68; it must not be rounded upwards.
+The Balearic Islands combine one of the most progressive rate scales in Spain (from 8% to 13%) with very powerful benefits for a main residence: a 4% rate, a 2% rate for buyers under 36, large and single-parent families or people with disabilities, and a **100% rebate** on the legally eligible portion for under-30s and people with disabilities buying their first home. These benefits depend on value thresholds that have moved twice in 2026: Orden 5/2026 set higher amounts by island with effect from 1 March, and Ley 4/2026, de 11 de junio (BOIB núm. 74, de 13-6-2026, in force since 14-6-2026) has adjusted the system again, raising the floor of those amounts to €331,859.70 and changing the cap for large families. Legislation reviewed on 1 January 2027. The ATIB correction dated 23 June fixes the Eivissa/Formentera ceiling at €378,211.68; it must not be rounded upwards.
 
 ## The essentials at a glance
 
-| Item | Regime in force in 2026 |
+| Item | Regime in force in 2027 |
 |---|---|
 | General rate | Bracketed scale: 8% - 9% - 10% - 12% - 13% (art. 10.a TR) |
 | Main residence (any buyer) | 4% if the value does not exceed the threshold for its island (art. 10.c TR) |
@@ -54,7 +54,7 @@ The main-residence benefits start from a base amount of **€270,151.20**. The f
 
 Common rule (DA quinta.2 TR): where the value of the home exceeds €270,151.20 but fits within the threshold for its island, the reduced rate (4% or 2%) applies only to the **first €270,151.20** and the excess is taxed at **8%**; the 100% rebate likewise applies only to the first €270,151.20.
 
-## Reduced rates in force in 2026
+## Reduced rates in force in 2027
 
 ### Main residence (any buyer): 4%
 Requirements (art. 10.c TR, as worded by Ley 12/2023):
@@ -94,7 +94,7 @@ There is also a 100% deduction for excess inheritance allotments compensated wit
 
 The tax is self-assessed using **modelo 600** (form 600). The deadline for paying and filing the self-assessment, together with the document giving rise to the taxable event, is **one month from the date on which the act or contract is executed** (source: ATIB, modelo 600 fact sheet). Filing can be done online or at ATIB offices by appointment.
 
-A developer’s first supply of special-regime/public-promotion VPO can qualify for 4% IVA; not every VPO does. Purchase AJD has separate reliefs: from 14/06/2026, art. 19 quater offers a 100% rebate on the eligible portion when all its requirements are met, and art. 19 quinquies a 50% VPL rebate. The national VPO exemption requires definitive classification and, where relevant, equivalent national parameters. This is separate from mortgage-loan AJD, which is paid by the lender.
+A developer’s first supply of special-regime/public-promotion VPO, or of protected housing with permanent or indefinite classification, can qualify for 4% IVA; not every VPO does. Purchase AJD has separate reliefs: from 14/06/2026, art. 19 quater offers a 100% rebate on the eligible portion when all its requirements are met, and art. 19 quinquies a 50% VPL rebate. The national VPO exemption requires definitive classification and, where relevant, equivalent national parameters. This is separate from mortgage-loan AJD, which is paid by the lender.
 
 ## Applicable legislation (official links)
 
@@ -108,4 +108,3 @@ A developer’s first supply of special-regime/public-promotion VPO can qualify 
 - ITPAJD tax rates (TPO on real estate) at the ATIB: https://www.atib.es/TA/contenido.aspx?Id=16198&lang=es
 - Modelo 600 (ATIB, deadline and filing): https://www.atib.es/TA/Modelos/Modelo.aspx?m=600
 - TRLITPAJD (state law, consolidated): https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
-- Chapter IV of "Tributación Autonómica. Medidas 2026" (Ministry of Finance): https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf

@@ -1,12 +1,12 @@
 ---
 title: "Non-resident property taxes in Spain: what you pay every year after buying"
 description: "The annual taxes for non-resident property owners in Spain: IBI, the imputed non-resident income tax (IRNR), rental income rules, and what happens when you sell."
-updatedDate: 2026-07-15
+updatedDate: 2027-01-01
 faq:
   - question: "What taxes does a non-resident pay for owning a home in Spain?"
     answer: "Two recurring ones: the municipal IBI (paid by every owner), and the non-resident income tax (IRNR) — either on an imputed income if the home is for your own use, or on the rental income if you let it. Depending on total Spanish assets, wealth tax may also apply."
   - question: "How is the imputed income tax calculated for an empty or own-use home?"
-    answer: "You declare 1.1% of the cadastral value (2% if the value hasn't been revised in roughly the last decade) as deemed income, and pay the IRNR rate on it: 19% for EU/EEA residents, 24% for everyone else. It's filed with form 210."
+    answer: "From 2027 the deemed income is a sliding scale on the total cadastral value of your non-rented Spanish homes: 1.1% up to €100,000, 1.5% from €100,000 to €500,000, 2% from €500,000 to €1 million and 3% above. You pay the IRNR rate on it — 19% for EU/EEA residents, 24% for everyone else — on form 210. For 2026 (filed during 2027) it is still 1.1%, or 2% if the municipality's cadastral values were last revised before 2012."
   - question: "How is rental income taxed for non-residents?"
     answer: "At 19% for EU/EEA residents, who can deduct proportionate expenses (community fees, IBI, insurance, mortgage interest, depreciation), and at 24% on gross income — no deductions — for non-EU residents, including UK residents since Brexit."
   - question: "What happens tax-wise when a non-resident sells?"
@@ -33,16 +33,23 @@ If the home is for your own use (or empty), Spain deems that you obtain a
 benefit from it and taxes a **notional income** through the non-resident
 income tax (**IRNR**, filed on **form 210**):
 
-- **Deemed income:** 1.1% of the cadastral value — or **2%** if the
-  municipality's cadastral values haven't been revised recently (roughly the
-  last ten years).
+- **Deemed income from 2027:** a sliding scale applied to the **total
+  cadastral value** of your own-use or empty Spanish properties (art. 85
+  LIRPF, as reworded by RDL 29/2026, which non-residents follow through art.
+  24.5 of the IRNR law): **1.1%** on the first €100,000, **1.5%** from
+  €100,000 to €500,000, **2%** from €500,000 to €1 million and **3%** above
+  that, prorated by the days you own the property in the year.
+- **Deemed income for 2026** (filed during 2027): 1.1% of the cadastral
+  value, or **2%** if the municipality's cadastral values were last revised
+  before 1 January 2012.
 - **Tax rate:** **19%** if you're resident in the EU/EEA; **24%** otherwise
   (that includes UK residents post-Brexit).
 
-Worked example: cadastral value €80,000, revised, non-EU owner:
-80,000 × 1.1% = €880 deemed income × 24% = **€211 per year**. Annoying rather
-than ruinous — but it must be filed every year, and the tax agency does chase
-it when the property eventually sells.
+Worked example: one home with a cadastral value of €80,000, non-EU owner:
+80,000 × 1.1% = €880 deemed income × 24% = **€211 per year**. A second home
+pushing the total to €180,000 would add 80,000 × 1.5% = €1,200 of deemed
+income. Annoying rather than ruinous — but it must be filed every year, and
+the tax agency does chase it when the property eventually sells.
 
 ## 3. If you rent it out
 
@@ -55,6 +62,15 @@ EU/non-EU split:
 - **Non-EU residents: 24% on gross income, no deductions.** This changes the
   arithmetic of a rental investment dramatically — run the numbers in the
   [rental calculator](/en/rental-calculator) with your after-tax figures.
+
+Holiday lets carry an extra layer since **1 December 2026**: renting a
+furnished home for **30 nights or fewer** to the same guest — when it is not
+the owner's own home — is no longer exempt from IVA and is charged at
+**10%** (arts. 20.Uno.23.º and 91.Uno.2.2.º of the IVA law, as amended by RDL
+29/2026). That means registering for IVA and filing returns on top of the
+IRNR. Councils in stressed housing markets may also add an **IBI surcharge
+on homes used for tourist lets** of up to 50% of the bill (100% for owners of
+two or more such homes, 150% for four or more).
 
 ## 4. Wealth tax, briefly
 

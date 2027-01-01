@@ -1,21 +1,21 @@
 ---
-title: "ITP en Cantabria 2026: tipos, reducciones y bonificaciones"
-description: "Cuánto ITP se paga al comprar vivienda usada en Cantabria en 2026: tipo general del 9 %, el nuevo 7 % de vivienda habitual y tipos del 4 % y el 3 %."
+title: "ITP en Cantabria 2027: tipos, reducciones y bonificaciones"
+description: "Cuánto ITP se paga al comprar vivienda usada en Cantabria en 2027: tipo general del 9 %, el nuevo 7 % de vivienda habitual y tipos del 4 % y el 3 %."
 comunidad: "Cantabria"
 tipoGeneral: "9 %"
 resumen: "7 % vivienda habitual hasta 300.000 € (reforma de mayo de 2026); 4 % <40 años, familias numerosas y monoparentales, discapacidad, VPO y despoblación; 3 % discapacidad ≥65 %"
-updatedDate: 2026-08-23
+updatedDate: 2027-01-01
 ---
 
 Quien compra una vivienda de segunda mano en Cantabria paga el Impuesto sobre Transmisiones Patrimoniales Onerosas (ITP, modalidad TPO). Lo abona el comprador y se calcula sobre el valor de la vivienda. El tipo general es del 9 %, pero casi ningún comprador de vivienda habitual lo paga entero: existe un tipo del 7 % para la vivienda habitual y tipos del 4 % y del 3 % para colectivos concretos.
 
-Muy importante: Cantabria acaba de reformar el impuesto. La Ley de Cantabria 5/2026, de 28 de abril, de Medidas Fiscales y Administrativas para 2026 (en vigor desde el 1 de mayo de 2026) ha introducido dos mejoras para el comprador de vivienda habitual: el 7 % pasa a aplicarse a los primeros 300.000 euros de valor (antes solo si la vivienda valía menos de 200.000 euros, y al superarlo se pagaba el 9 % por todo, el llamado "error de salto"), y el tipo del 4 % para jóvenes amplía la edad de menos de 36 a **menos de 40 años**.
+La última reforma del impuesto en Cantabria es la Ley de Cantabria 5/2026, de 28 de abril, de Medidas Fiscales y Administrativas para 2026 (en vigor desde el 1 de mayo de 2026), que introdujo dos mejoras para el comprador de vivienda habitual: el 7 % pasa a aplicarse a los primeros 300.000 euros de valor (antes solo si la vivienda valía menos de 200.000 euros, y al superarlo se pagaba el 9 % por todo, el llamado "error de salto"), y el tipo del 4 % para jóvenes amplía la edad de menos de 36 a **menos de 40 años**.
 
-Las guías publicadas antes de mayo de 2026 estarán desactualizadas en esos dos puntos. Este artículo recoge el régimen vigente hoy, contrastado con el texto consolidado del Decreto Legislativo 62/2008 en el BOE.
+El Parlamento de Cantabria rechazó en diciembre de 2026 los presupuestos y la ley de medidas fiscales para 2027, así que en 2027 sigue vigente ese mismo régimen. Este artículo lo recoge contrastado con el texto consolidado del Decreto Legislativo 62/2008 en el BOE.
 
 ## Lo esencial en un vistazo
 
-| Concepto | Regla vigente en 2026 (desde 1-5-2026) |
+| Concepto | Regla vigente en 2027 |
 |---|---|
 | Tipo general (inmuebles) | 9 % (art. 9.1 TR, D. Leg. 62/2008) |
 | Vivienda habitual | 7 % hasta 300.000 € de valor; 9 % al exceso (art. 9.2, redacción Ley 5/2026) |
@@ -38,7 +38,7 @@ Desde 2022 la base imponible es el **valor de referencia** de Catastro en la fec
 
 El tipo general para la transmisión de inmuebles es del **9 %** (art. 9.1 del Texto Refundido aprobado por D. Leg. 62/2008, redacción de la Ley 3/2023, en vigor desde 2024). Se aplica a segundas residencias, garajes independientes y, en general, a toda compra que no encaje en un tipo reducido.
 
-## Tipos reducidos vigentes en 2026
+## Tipos reducidos vigentes en 2027
 
 Reglas comunes (arts. 9.7, 9.9 y 14 TR): los tipos reducidos —salvo el del art. 9.5— **solo se aplican a los primeros 300.000 € del valor del inmueble**; el exceso tributa al 9 %. Deben **solicitarse expresamente** en la escritura (o en subsanación dentro de los 3 meses siguientes al fin del plazo de autoliquidación), acreditando la situación con certificación. Si luego se incumplen los requisitos, hay que regularizar en un mes con intereses de demora. Las parejas de hecho inscritas se asimilan a los cónyuges (disposición adicional segunda TR).
 
@@ -92,4 +92,3 @@ En Cantabria el ITPAJD se autoliquida con el **modelo 601** (no con el 600 de ot
 - Texto Refundido de la Ley de Medidas Fiscales en materia de tributos cedidos de Cantabria (D. Leg. 62/2008), consolidado: https://www.boe.es/buscar/act.php?id=BOCT-c-2008-90028 (arts. 9 y 14; reformado por la Ley de Cantabria 5/2026, de 28 de abril, BOE-A-2026-10431)
 - TRLITPAJD estatal (base imponible y reglas generales): https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
 - ACAT — Transmisiones patrimoniales (modelo 601, plazo, documentación): https://www.agenciacantabratributaria.es/tributos/transmisiones-patrimoniales-y-actos-juridicos-documentados/transmisiones-patrimoniales
-- Ministerio de Hacienda, «Tributación Autonómica. Medidas 2026», Capítulo IV: https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf

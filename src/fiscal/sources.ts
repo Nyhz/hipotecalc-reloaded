@@ -1,6 +1,6 @@
 import type { Source } from "./types";
 
-export const REVIEWED = "2026-09-06";
+export const REVIEWED = "2027-01-01";
 export const COVERAGE_FROM = "2026-01-01";
 export const REGIONS = [
   ["andalucia", "Andalucía", "BOE-A-2021-17915"],

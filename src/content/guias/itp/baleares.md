@@ -1,19 +1,19 @@
 ---
-title: "ITP en Illes Balears 2026: tarifa, reducciones y bonificaciones"
+title: "ITP en Illes Balears 2027: tarifa, reducciones y bonificaciones"
 description: "Calcula tu ITP exacto en Baleares: pon el precio y te decimos lo que pagas, con la tarifa del 8 al 13 % y los tipos reducidos ya aplicados."
 comunidad: "Baleares"
 tipoGeneral: "Tarifa 8–13 %"
 resumen: "4 % vivienda habitual (umbral por isla); 2 % menores de 36, discapacidad y familia numerosa; bonificación del 100 % <30 años o discapacidad"
-updatedDate: 2026-09-06
+updatedDate: 2027-01-01
 ---
 
 En las Illes Balears, la compra de una vivienda de segunda mano tributa por el Impuesto sobre Transmisiones Patrimoniales Onerosas (ITP-TPO), que paga el comprador y gestiona la Agència Tributària de les Illes Balears (ATIB). La normativa autonómica está en el Texto Refundido de tributos cedidos aprobado por el Decreto Legislativo 1/2014, de 6 de junio.
 
-Baleares combina una de las tarifas más progresivas de España (del 8 % al 13 %) con beneficios muy potentes para la vivienda habitual: un tipo del 4 %, un tipo del 2 % para menores de 36 años, familias numerosas y monoparentales o discapacidad, y una **bonificación del 100 %** sobre la parte legalmente bonificada para menores de 30 años y personas con discapacidad que compran su primera vivienda. Estos beneficios dependen de umbrales de valor que se han movido dos veces en 2026: la Orden 5/2026 fijó desde el 1 de marzo cuantías más altas por islas, y la Ley 4/2026, de 11 de junio (BOIB núm. 74, de 13-6-2026, en vigor desde el 14-6-2026), ha vuelto a retocar el sistema, elevando el suelo de esas cuantías a 331.859,70 € y cambiando el tope de las familias numerosas. Revisión normativa: 6 de septiembre de 2026. La corrección de la ATIB de 23 de junio fija Eivissa y Formentera en 378.211,68 €: no puede redondearse el límite al alza.
+Baleares combina una de las tarifas más progresivas de España (del 8 % al 13 %) con beneficios muy potentes para la vivienda habitual: un tipo del 4 %, un tipo del 2 % para menores de 36 años, familias numerosas y monoparentales o discapacidad, y una **bonificación del 100 %** sobre la parte legalmente bonificada para menores de 30 años y personas con discapacidad que compran su primera vivienda. Estos beneficios dependen de umbrales de valor que se han movido dos veces en 2026: la Orden 5/2026 fijó desde el 1 de marzo cuantías más altas por islas, y la Ley 4/2026, de 11 de junio (BOIB núm. 74, de 13-6-2026, en vigor desde el 14-6-2026), ha vuelto a retocar el sistema, elevando el suelo de esas cuantías a 331.859,70 € y cambiando el tope de las familias numerosas. Revisión normativa: 1 de enero de 2027. La corrección de la ATIB de 23 de junio fija Eivissa y Formentera en 378.211,68 €: no puede redondearse el límite al alza.
 
 ## Lo esencial en un vistazo
 
-| Concepto | Régimen vigente en 2026 |
+| Concepto | Régimen vigente en 2027 |
 |---|---|
 | Tipo general | Tarifa por tramos: 8 % - 9 % - 10 % - 12 % - 13 % (art. 10.a TR) |
 | Vivienda habitual (cualquier comprador) | 4 % si el valor no supera el umbral de su isla (art. 10.c TR) |
@@ -54,7 +54,7 @@ Los beneficios de vivienda habitual parten de una cuantía base de **270.151,20 
 
 Regla común (DA quinta.2 TR): cuando el valor de la vivienda supera 270.151,20 € pero cabe en el umbral de su isla, el tipo reducido (4 % o 2 %) se aplica solo a los **primeros 270.151,20 €** y el exceso tributa al **8 %**; la bonificación del 100 % también se aplica solo a los primeros 270.151,20 €.
 
-## Tipos reducidos vigentes en 2026
+## Tipos reducidos vigentes en 2027
 
 ### Vivienda habitual (cualquier comprador): 4 %
 Requisitos (art. 10.c TR, redacción de la Ley 12/2023):
@@ -94,7 +94,7 @@ También existen una deducción del 100 % para excesos de adjudicación heredita
 
 Se autoliquida con el **modelo 600**. El plazo para pagar y presentar la autoliquidación, junto con el documento que origina el hecho imponible, es de **un mes contado desde la fecha en que se formalice el acto o contrato** (fuente: ATIB, ficha del modelo 600). La presentación puede hacerse telemáticamente o en las oficinas de la ATIB con cita previa.
 
-La primera entrega de VPO especial o de promoción pública por el promotor puede tributar al 4 % de IVA, no cualquier VPO. El AJD de adquisición tiene sus propios beneficios: desde el 14/06/2026, bonificación del 100 % del art. 19 quater sobre la parte beneficiada si se cumplen sus requisitos, y del 50 % para VPL (art. 19 quinquies). La exención estatal VPO exige la calificación definitiva y, si corresponde, equivalencia de parámetros con la norma estatal. No es el AJD del préstamo, que corresponde al prestamista.
+La primera entrega por el promotor de VPO de régimen especial o de promoción pública, o de vivienda protegida con calificación permanente o indefinida, puede tributar al 4 % de IVA, no cualquier VPO. El AJD de adquisición tiene sus propios beneficios: desde el 14/06/2026, bonificación del 100 % del art. 19 quater sobre la parte beneficiada si se cumplen sus requisitos, y del 50 % para VPL (art. 19 quinquies). La exención estatal VPO exige la calificación definitiva y, si corresponde, equivalencia de parámetros con la norma estatal. No es el AJD del préstamo, que corresponde al prestamista.
 
 ## Normativa aplicable (enlaces oficiales)
 
@@ -108,4 +108,3 @@ La primera entrega de VPO especial o de promoción pública por el promotor pued
 - Tipos de gravamen del ITPAJD (TPO inmuebles) en la ATIB: https://www.atib.es/TA/contenido.aspx?Id=16198&lang=es
 - Modelo 600 (ATIB, plazo y presentación): https://www.atib.es/TA/Modelos/Modelo.aspx?m=600
 - TRLITPAJD (estatal, consolidado): https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
-- Capítulo IV "Tributación Autonómica. Medidas 2026" (Ministerio de Hacienda): https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf

@@ -1,10 +1,10 @@
 ---
-title: "ITP en La Rioja 2026: tipos, reducciones y bonificaciones"
-description: "Cuánto ITP se paga al comprar vivienda usada en La Rioja en 2026: tipo general del 7 % y reducidos del 3 al 5 % para jóvenes, familias y discapacidad."
+title: "ITP en La Rioja 2027: tipos, reducciones y bonificaciones"
+description: "Cuánto ITP se paga al comprar vivienda usada en La Rioja en 2027: tipo general del 7 % y reducidos del 3 al 5 % para jóvenes, familias y discapacidad."
 comunidad: "La Rioja"
 tipoGeneral: "7 %"
 resumen: "4 % jóvenes <40 años (3 % en municipios pequeños); 5/3 % familia numerosa; 5 % VPO y discapacidad ≥33 %"
-updatedDate: 2026-08-23
+updatedDate: 2027-01-01
 ---
 
 Si compras una vivienda de segunda mano en La Rioja, pagarás como comprador el Impuesto sobre Transmisiones Patrimoniales Onerosas (ITP-TPO) al tipo general del 7 %. La comunidad mantiene, además, una batería de tipos reducidos para vivienda habitual: jóvenes menores de 40 años (4 %, y 3 % en pequeños municipios), familias numerosas (5 %, o 3 % con requisitos adicionales), personas con discapacidad (5 %) y viviendas de protección oficial (5 %).
@@ -13,7 +13,7 @@ La regulación autonómica está en la Ley 10/2017, de 27 de octubre, por la que
 
 ## Lo esencial en un vistazo
 
-| Concepto | Dato 2026 | Norma |
+| Concepto | Dato 2027 | Norma |
 |---|---|---|
 | Tipo general (vivienda usada) | 7 % | Art. 44.1 Ley 10/2017 |
 | Jóvenes < 40 años (primera vivienda habitual) | 4 % | Art. 45.3 Ley 10/2017 (redacción Ley 1/2025) |
@@ -37,7 +37,7 @@ Conforme al artículo 10 del Texto Refundido estatal del impuesto (RDLeg 1/1993,
 
 En las transmisiones de bienes inmuebles, y en la constitución y cesión de derechos reales sobre ellos (excepto los de garantía), se aplica el **7 %** (art. 44.1 Ley 10/2017, tipo vigente desde 2002). Ejemplo: base imponible de 150.000 € → cuota de 10.500 €.
 
-## Tipos reducidos vigentes en 2026
+## Tipos reducidos vigentes en 2027
 
 Regla común: quien pida un tipo reducido debe aportar acreditación documental de su situación (art. 45.5 Ley 10/2017). En los tipos para VPO, jóvenes y personas con discapacidad (apartados 2 a 4 del art. 45), si hay varios compradores el tipo reducido solo se aplica a la parte proporcional de la base del que cumple los requisitos y, en las compras para la sociedad de gananciales en las que solo un cónyuge los cumple, al 50 % de la base liquidable.
 
@@ -82,4 +82,3 @@ El impuesto se autoliquida con el **modelo 600** ante la Dirección General de T
 - TRLITPAJD (estatal), consolidado: https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
 - Reglamento del ITPAJD (RD 828/1995; plazo del art. 102), consolidado: https://www.boe.es/buscar/act.php?id=BOE-A-1995-15071
 - Página de Transmisiones Patrimoniales Onerosas de Tributos de La Rioja: https://www.larioja.org/tributos/es/tributos-cedidos/impuesto-transmisiones-patrimoniales-actos-juridicos-docume/informacion/transmisiones-patrimoniales-onerosas
-- Capítulo IV, "Tributación Autonómica. Medidas 2026" (Ministerio de Hacienda): https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf

@@ -28,3 +28,6 @@ dev.md
 # Superpowers brainstorm sessions
 .superpowers/
 scripts/itp-map/ne10m/
+
+# Python bytecode
+__pycache__/

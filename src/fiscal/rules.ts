@@ -1,6 +1,6 @@
 import type { Context, Requirement, Tariff, Tax, TaxRule } from "./types";
 import { COVERAGE_FROM, REGIONS, source } from "./sources";
-import { bands, flat, partial, quota } from "./tariffs";
+import { bands, flat, partial, quota, smoothBands } from "./tariffs";
 import {
   age,
   all,
@@ -57,7 +57,7 @@ function add(
   });
 }
 const general: Record<string, { itp: Tariff; ajd: Tariff; article: string }> = {
-  andalucia: { itp: flat(7), ajd: flat(1.2), article: "arts. 43 y 49–50" },
+  andalucia: { itp: flat(7), ajd: flat(1.2), article: "arts. 41 y 49" },
   aragon: {
     itp: bands("progressive", [
       [400000, 8],
@@ -136,12 +136,13 @@ const general: Record<string, { itp: Tariff; ajd: Tariff; article: string }> = {
   galicia: { itp: flat(8), ajd: flat(1.5), article: "arts. 14 y 15" },
   madrid: {
     itp: flat(6),
-    ajd: bands("whole-value", [
+    // Art. 37: the bill may not jump by more than the base at 120.000/180.000 €.
+    ajd: smoothBands([
       [120000, 0.4],
       [180000, 0.5],
       [null, 0.75],
     ]),
-    article: "arts. 28 y 32",
+    article: "arts. 28, 32 y 37",
   },
   murcia: {
     itp: flat(7.75),
@@ -240,72 +241,121 @@ const group = (id: string, ...rs: Requirement[]) =>
   );
 const resident = [habitual, occupancy];
 
-// Andalucía: the €150,000 concession is a whole-home eligibility ceiling, not a general band.
-for (const tax of ["ITP", "AJD"] as const) {
+// Andalucía: the value limits are whole-home eligibility ceilings, not general bands.
+// Ley 5/2026 (Presupuesto 2027, DF 5.ª) lowers the general rate and raises the limits
+// for devengos from 01/01/2027.
+const andSource2027 = "https://www.juntadeandalucia.es/boja/2026/525/1";
+{
+  const general2026 = RULES.find((r) => r.id === "andalucia-itp-general");
+  if (general2026) general2026.effectiveTo = "2026-12-31";
   add(
     "andalucia",
-    tax,
-    "habitual",
-    "Vivienda habitual hasta 150.000 €",
-    "Main residence up to €150,000",
-    flat(tax === "ITP" ? 6 : 1),
-    [...resident, cap(150000)],
-    10,
-    "arts. 43.1.b y 50.1.a",
+    "ITP",
+    "general-2027",
+    "Tarifa general de vivienda usada",
+    "General resale-home tariff",
+    flat(6.75),
+    [],
+    0,
+    "art. 41; Ley 5/2026, DF 5.ª",
+    "2027-01-01",
+    undefined,
+    andSource2027,
   );
-  add(
-    "andalucia",
-    tax,
-    "joven-victimas-rural",
-    "Jóvenes, víctimas o municipio rural acreditado",
-    "Young buyers, victims or officially eligible rural location",
-    flat(tax === "ITP" ? 3.5 : 0.3),
-    [
-      ...resident,
-      cap(150000),
-      group("colectivo-andaluz", age(35), violence, terrorism, rural),
-    ],
-    20,
-    "arts. 43.1.c y 50.1.b",
-  );
-  const disabledFamily = all(
-    "discapacidad-nucleo",
-    text(
-      "Discapacidad del núcleo familiar legalmente computable",
-      "Qualifying disability within the statutory family unit",
-    ),
-    numberTest(
-      "gradoDiscapacidadFamiliar",
-      "Discapacidad familiar reconocida ≥33 %",
-      "Family member certified disability ≥33%",
-      (n) => n >= 33 && n <= 100,
-    ),
-    yes(
-      "nucleoFamiliarAcreditado",
-      "Miembro del núcleo familiar según art. 3 y vivienda habitual de la persona con discapacidad",
-      "Family member under art. 3; the home is also the disabled person’s main residence",
-    ),
-  );
-  add(
-    "andalucia",
-    tax,
-    "familia-discapacidad",
-    "Familia numerosa o discapacidad del comprador/núcleo familiar",
-    "Large family or qualifying buyer/family disability",
-    flat(tax === "ITP" ? 3.5 : 0.1),
-    [
-      ...resident,
-      cap(250000),
-      group(
-        "familia-o-discapacidad",
-        family("numerosa"),
-        degree(33),
-        disabledFamily,
+}
+const andDomesticViolence = yes(
+  "violenciaAcreditada",
+  "Víctima de violencia doméstica acreditada (art. 6)",
+  "Certified victim of domestic violence (art. 6)",
+);
+for (const [from, to, limit, largeLimit, override] of [
+  [COVERAGE_FROM, "2026-12-31", 150000, 250000, undefined],
+  ["2027-01-01", undefined, 200000, 300000, andSource2027],
+] as const) {
+  const suffix = from === COVERAGE_FROM ? "" : "-2027";
+  const es = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+  const en = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  for (const tax of ["ITP", "AJD"] as const) {
+    add(
+      "andalucia",
+      tax,
+      `habitual${suffix}`,
+      `Vivienda habitual hasta ${es(limit)} €`,
+      `Main residence up to €${en(limit)}`,
+      flat(tax === "ITP" ? 6 : 1),
+      [...resident, cap(limit)],
+      10,
+      "arts. 43.1.a y 50.1.a",
+      from,
+      to,
+      override,
+    );
+    add(
+      "andalucia",
+      tax,
+      `joven-victimas-rural${suffix}`,
+      "Jóvenes, víctimas o municipio rural acreditado",
+      "Young buyers, victims or officially eligible rural location",
+      flat(tax === "ITP" ? 3.5 : 0.3),
+      [
+        ...resident,
+        cap(limit),
+        group(
+          "colectivo-andaluz",
+          age(35),
+          andDomesticViolence,
+          terrorism,
+          rural,
+        ),
+      ],
+      20,
+      "arts. 43.1.b, e, f, g y 50.1.b, e, f, g",
+      from,
+      to,
+      override,
+    );
+    const disabledFamily = all(
+      "discapacidad-nucleo",
+      text(
+        "Discapacidad del núcleo familiar legalmente computable",
+        "Qualifying disability within the statutory family unit",
       ),
-    ],
-    30,
-    "arts. 3, 43.1.d–e y 50.1.c–d",
-  );
+      numberTest(
+        "gradoDiscapacidadFamiliar",
+        "Discapacidad familiar reconocida ≥33 %",
+        "Family member certified disability ≥33%",
+        (n) => n >= 33 && n <= 100,
+      ),
+      yes(
+        "nucleoFamiliarAcreditado",
+        "Miembro del núcleo familiar según art. 3 y vivienda habitual de la persona con discapacidad",
+        "Family member under art. 3; the home is also the disabled person’s main residence",
+      ),
+    );
+    add(
+      "andalucia",
+      tax,
+      `familia-discapacidad${suffix}`,
+      "Familia numerosa o discapacidad del comprador/núcleo familiar",
+      "Large family or qualifying buyer/family disability",
+      flat(tax === "ITP" ? 3.5 : 0.1),
+      [
+        ...resident,
+        cap(largeLimit),
+        group(
+          "familia-o-discapacidad",
+          family("numerosa"),
+          degree(33),
+          disabledFamily,
+        ),
+      ],
+      30,
+      "arts. 3, 43.1.c–d y 50.1.c–d",
+      from,
+      to,
+      override,
+    );
+  }
 }
 
 // Cantabria: both the basic main-home rate and personal relief stop at the statutory cap.
@@ -375,6 +425,19 @@ for (const [from, to, limit, years] of [
   }
 }
 
+// Art. 13.5: the 0,1 % AJD on non-exempt protected housing does not require a main home.
+add(
+  "cantabria",
+  "AJD",
+  "vpo-no-exenta",
+  "Vivienda de protección pública no exenta",
+  "Non-exempt publicly protected housing",
+  partial(300000, 0.1, 1.5),
+  [protectedHome],
+  15,
+  "art. 13.5 y 9",
+);
+
 // Castilla-La Mancha: mortgage funding must be STRICTLY more than half the value.
 const mortgageCLM = requirement(
   "hipoteca-clm",
@@ -401,36 +464,12 @@ const mortgageCLM = requirement(
 const valuationCLM = requirement(
   "valoracion-clm",
   text(
-    "Declarado ≥ referencia; sin referencia, declarado ≥ tasación. Antes del 31/03/2026: además, valor ≥ tasación e hipoteca ≤ declarado",
-    "Declared value ≥ reference; without a reference, declared value ≥ appraisal. Before 31/03/2026: also value ≥ appraisal and mortgage ≤ declared value",
+    "Valor declarado ≥ valor de referencia; sin referencia, valor declarado ≥ tasación",
+    "Declared value ≥ reference value; without a reference, declared value ≥ appraisal",
   ),
-  [
-    "valorDeclarado",
-    "referenciaExiste",
-    "valorReferencia",
-    "tasacion",
-    "hipoteca",
-  ],
+  ["valorDeclarado", "referenciaExiste", "valorReferencia", "tasacion"],
   (c) => {
     const declared = c.input.valorDeclarado ?? c.input.precio;
-    if (c.input.fecha < "2026-03-31") {
-      if (
-        !known(c.input.hipoteca) ||
-        !known(c.input.tasacion) ||
-        c.input.referenciaExiste === undefined
-      )
-        return "unknown";
-      if (
-        cents(c.input.hipoteca) > cents(declared) ||
-        cents(c.valor) < cents(c.input.tasacion)
-      )
-        return false;
-      if (c.input.referenciaExiste)
-        return known(c.input.valorReferencia)
-          ? cents(declared) >= cents(c.input.valorReferencia)
-          : "unknown";
-      return true;
-    }
     if (c.input.referenciaExiste === undefined) return "unknown";
     const comparison = c.input.referenciaExiste
       ? c.input.valorReferencia
@@ -439,52 +478,50 @@ const valuationCLM = requirement(
   },
 );
 const clmSource = "https://www.boe.es/ccaa/docm/2026/061/q10660-10683.pdf";
-for (const [from, to, limit, youngRate] of [
-  ["2026-01-01", "2026-03-30", 180000, 5],
-  ["2026-03-31", undefined, 240000, 3],
-] as const) {
+// Ley 10/2026 (DA única) extends the Ley 1/2026 regime to every devengo from 01/01/2026.
+{
   const basics = [
     ...resident,
     first,
-    cap(limit),
+    cap(240000),
     mortgageCLM,
     valuationCLM,
     deed,
   ];
   for (const tax of ["ITP", "AJD"] as const) {
-    const suffix = from.slice(5);
     add(
       "castilla-la-mancha",
       tax,
-      `primera-${suffix}`,
+      "primera",
       "Primera vivienda habitual con financiación y valor acreditados",
       "First main home meeting funding and valuation requirements",
       flat(tax === "ITP" ? 6 : 0.75),
       basics,
       10,
-      "arts. 19, 21 y 22; reforma Ley 1/2026",
-      from,
-      to,
+      "arts. 19, 21 y 22; Ley 1/2026, art. 18; Ley 10/2026, DA única",
+      COVERAGE_FROM,
+      undefined,
       clmSource,
     );
+    // The 3% under-36 rate is never worse than a rural zone rate, so it outranks them.
     add(
       "castilla-la-mancha",
       tax,
-      `joven-${suffix}`,
+      "joven",
       "Menor de 36 años: primera vivienda habitual",
       "Under 36: first main residence",
-      flat(tax === "ITP" ? youngRate : from === "2026-01-01" ? 0.5 : 0.25),
+      flat(tax === "ITP" ? 3 : 0.25),
       [...basics, age(36)],
-      40,
-      "arts. 19, 21 y 22",
-      from,
-      to,
+      45,
+      "arts. 19.9, 21 y 22; Ley 10/2026, DA única",
+      COVERAGE_FROM,
+      undefined,
       clmSource,
     );
     add(
       "castilla-la-mancha",
       tax,
-      `familias-discapacidad-${suffix}`,
+      "familias-discapacidad",
       "Familias numerosas/monoparentales o discapacidad ≥65 %",
       "Large/single-parent families or disability ≥65%",
       flat(tax === "ITP" ? 5 : 0.5),
@@ -499,8 +536,8 @@ for (const [from, to, limit, youngRate] of [
       ],
       20,
       "arts. 19, 21 y 22",
-      from,
-      to,
+      COVERAGE_FROM,
+      undefined,
       clmSource,
     );
     for (const [zone, itp, ajd, priority] of [
@@ -511,7 +548,7 @@ for (const [from, to, limit, youngRate] of [
       add(
         "castilla-la-mancha",
         tax,
-        `rural-${zone}-${suffix}`,
+        `rural-${zone}`,
         `Zona oficial de despoblación: ${zone}`,
         `Official depopulation zone: ${zone}`,
         flat(tax === "ITP" ? itp : ajd),
@@ -530,8 +567,8 @@ for (const [from, to, limit, youngRate] of [
         ],
         priority,
         "arts. 19, 21 y 22; Ley 2/2021",
-        from,
-        to,
+        COVERAGE_FROM,
+        undefined,
         clmSource,
       );
     }
@@ -698,14 +735,7 @@ const extDisabled = group(
     "Certified third-party assistance, reduced mobility or court-appointed support under art. 41",
   ),
 );
-add(
-  "extremadura",
-  "ITP",
-  "colectivos",
-  "Joven, familia o discapacidad con requisitos acreditados",
-  "Qualifying young buyer, family or disability",
-  flat(4),
-  [
+const extGroups = [
     ...extBounds,
     group(
       "colectivo-ext",
@@ -734,10 +764,33 @@ add(
       ),
       extDisabled,
     ),
+  ];
+// Ley 3/2026 (Presupuestos 2027, DF 2.ª) lowers art. 41 from 4 % to 3,5 % from 01/01/2027,
+// below the rural and protected-home 4 %, so the 2027 rule outranks them.
+for (const [from, to, rate, priority, override] of [
+  [COVERAGE_FROM, "2026-12-31", 4, 20, undefined],
+  [
+    "2027-01-01",
+    undefined,
+    3.5,
+    25,
+    "https://doe.juntaex.es/pdfs/doe/2026/2500o/26010003.pdf",
   ],
-  20,
-  "arts. 40–41",
-);
+] as const)
+  add(
+    "extremadura",
+    "ITP",
+    from === COVERAGE_FROM ? "colectivos" : "colectivos-2027",
+    "Joven, familia o discapacidad con requisitos acreditados",
+    "Qualifying young buyer, family or disability",
+    flat(rate),
+    [...extGroups],
+    priority,
+    from === COVERAGE_FROM ? "arts. 40–41" : "arts. 40–41; Ley 3/2026, DF 2.ª",
+    from,
+    to,
+    override,
+  );
 for (const [from, to, limit, individual, joint] of [
   ["2026-01-01", "2026-08-04", 180000, 19000, 24000],
   ["2026-08-05", undefined, 200000, 30000, 55000],
@@ -992,6 +1045,66 @@ add(
   "art. 14",
 );
 
+// Lei 8/2026 de medidas fiscais (DOG 31/12/2026): AJD general 1,2 %, except 1,5 % when the
+// price exceeds €350.000 or the buyer holds another home; 100 % deduction for protected homes.
+const galSource2027 =
+  "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioC3B0-231226-0002_gl.pdf";
+add(
+  "galicia",
+  "AJD",
+  "general12-2027",
+  "Tipo general del 1,2 %: precio ≤350.000 € y sin otra vivienda",
+  "1.2% general rate: price ≤€350,000 and no other home",
+  flat(1.2),
+  [
+    requirement(
+      "precio-350000-gal",
+      text("Precio de adquisición ≤350.000 €", "Purchase price ≤€350,000"),
+      [],
+      (c) => cents(c.input.precio) <= cents(350000),
+    ),
+    any(
+      "sin-otra-vivienda-gal",
+      text(
+        "Sin pleno dominio ni derecho de uso sobre otra vivienda (salvo alquilada, cuota heredada o no disponible), o venta de la anterior en dos años",
+        "No full ownership or use right over another home (unless let, an inherited share or unavailable), or previous home sold within two years",
+      ),
+      noOther,
+      yes(
+        "ventaAnterior",
+        "Venta de la otra vivienda en los dos años siguientes, destinando el importe a esta compra",
+        "Other home sold within two years, with the proceeds used for this purchase",
+      ),
+    ),
+  ],
+  1,
+  "art. 15.Un; Lei 8/2026, art. 6",
+  "2027-01-01",
+  undefined,
+  galSource2027,
+);
+add(
+  "galicia",
+  "AJD",
+  "vpo-deduccion-2027",
+  "Deducción del 100 % en la primera transmisión de vivienda protegida no exenta",
+  "100% deduction on the first transfer of non-exempt protected housing",
+  quota(flat(1.5), 100, "deduccion"),
+  [
+    protectedHome,
+    yes(
+      "entregaPromotor",
+      "Primera transmisión tras la calificación definitiva, a precio no superior al máximo autonómico",
+      "First transfer after definitive classification, at no more than the regional maximum price",
+    ),
+  ],
+  60,
+  "art. 17.Dezaseis; Lei 8/2026, art. 8",
+  "2027-01-01",
+  undefined,
+  galSource2027,
+);
+
 // Asturias: ordinary and reduced bands select a rate for the WHOLE value.
 add(
   "asturias",
@@ -1021,6 +1134,8 @@ add(
   ],
   20,
   "art. 32 bis; Decreto 83/2025; Ley 5/2025",
+  COVERAGE_FROM,
+  "2026-12-31",
 );
 add(
   "asturias",
@@ -1069,6 +1184,8 @@ add(
   ],
   900,
   "art. 31 bis; Ley 3/2025",
+  COVERAGE_FROM,
+  "2026-12-31",
 );
 add(
   "asturias",
@@ -1089,6 +1206,242 @@ add(
   20,
   "art. 35",
 );
+
+// Ley 10/2026 de Presupuestos 2027 (art. 37): 0 % on the first €150.000 of a first main home
+// worth ≤€300.000, surcharges for buyers who end up with several homes, 25/30 % for tourist
+// buildings and statutory threshold smoothing.
+const astSource2027 = "https://www.asturias.es/bopa/2026/12/31/2026-10969.pdf";
+{
+  const general2026 = RULES.find((r) => r.id === "asturias-itp-general");
+  if (general2026) general2026.effectiveTo = "2026-12-31";
+  add(
+    "asturias",
+    "ITP",
+    "general-2027",
+    "Tarifa general de vivienda usada",
+    "General resale-home tariff",
+    smoothBands([
+      [300000, 8],
+      [500000, 9],
+      [null, 10],
+    ]),
+    [],
+    0,
+    "art. 26.1; Ley 10/2026, art. 37",
+    "2027-01-01",
+    undefined,
+    astSource2027,
+  );
+}
+const astOccupancy = yes(
+  "ocupacionMantenimiento",
+  "Ocupación en seis meses y residencia tres años; excepciones del art. 32 bis.2",
+  "Occupation within six months and residence for three years; art. 32 bis.2 exceptions",
+);
+const astGroups = group(
+  "colectivos-asturias",
+  age(36),
+  family("numerosa"),
+  family("monoparental"),
+  violence,
+  rural,
+);
+add(
+  "asturias",
+  "ITP",
+  "habitual-colectivos-2027",
+  "Vivienda habitual de colectivo o concejo rural elegible",
+  "Main residence for a qualifying group or designated rural council",
+  smoothBands([
+    [150000, 4],
+    [null, 6],
+  ]),
+  [habitual, astOccupancy, astGroups],
+  20,
+  "art. 32 bis; Ley 10/2026, art. 37",
+  "2027-01-01",
+  undefined,
+  astSource2027,
+);
+const astFirst = [
+  habitual,
+  astOccupancy,
+  first,
+  numberTest(
+    "porcentaje",
+    "Pleno dominio o cuota indivisa de al menos el 50 %",
+    "Full ownership or an undivided share of at least 50%",
+    (n) => n >= 50,
+  ),
+  cap(300000),
+];
+for (const [id, title, en, excess, extra, priority] of [
+  [
+    "primera-2027",
+    "Primera vivienda habitual ≤300.000 €: 0 % en los primeros 150.000 €",
+    "First main home ≤€300,000: 0% on the first €150,000",
+    8,
+    [],
+    25,
+  ],
+  [
+    "primera-colectivos-2027",
+    "Primera vivienda habitual de colectivo: 0 % hasta 150.000 € y 6 % el exceso",
+    "First main home for a qualifying group: 0% up to €150,000 and 6% above",
+    6,
+    [astGroups],
+    35,
+  ],
+  [
+    "primera-protegida-2027",
+    "Primera vivienda habitual protegida: 0 % hasta 150.000 € y 3 % el exceso",
+    "First protected main home: 0% up to €150,000 and 3% above",
+    3,
+    [protectedHome, noOther],
+    36,
+  ],
+] as const)
+  add(
+    "asturias",
+    "ITP",
+    id,
+    title,
+    en,
+    bands("progressive", [
+      [150000, 0],
+      [null, excess],
+    ]),
+    [...astFirst, ...extra],
+    priority,
+    "arts. 20 y 32 octies; Ley 10/2026, art. 37",
+    "2027-01-01",
+    undefined,
+    astSource2027,
+  );
+add(
+  "asturias",
+  "AJD",
+  "primera-2027",
+  "Primera vivienda habitual ≤300.000 €: 0 % en los primeros 150.000 €",
+  "First main home ≤€300,000: 0% on the first €150,000",
+  bands("progressive", [
+    [150000, 0],
+    [null, 1.2],
+  ]),
+  astFirst,
+  25,
+  "art. 34 ter; Ley 10/2026, art. 37",
+  "2027-01-01",
+  undefined,
+  astSource2027,
+);
+const astHomes = (min: number, max: number | null) =>
+  numberTest(
+    "viviendasTrasCompra",
+    max === null
+      ? `Titular de ${min} o más viviendas tras la compra (sin contar la habitual anterior vendida en dos años)`
+      : `Titular de ${min} viviendas tras la compra (sin contar la habitual anterior vendida en dos años)`,
+    max === null
+      ? `Owner of ${min} or more homes after the purchase (excluding a previous main home sold within two years)`
+      : `Owner of ${min} homes after the purchase (excluding a previous main home sold within two years)`,
+    (n) => n >= min && (max === null || n < max),
+  );
+for (const [tax, min, max, rate] of [
+  ["ITP", 2, 3, 10],
+  ["ITP", 3, 4, 12],
+  ["ITP", 4, null, 14],
+  ["AJD", 2, 3, 1.5],
+  ["AJD", 3, null, 2],
+] as const)
+  add(
+    "asturias",
+    tax,
+    `varias-viviendas-${min}-2027`,
+    max === null
+      ? `Comprador con ${min} o más viviendas`
+      : `Comprador con ${min} viviendas`,
+    max === null
+      ? `Buyer with ${min} or more homes`
+      : `Buyer with ${min} homes`,
+    flat(rate),
+    [astHomes(min, max)],
+    900 + min,
+    tax === "ITP" ? "art. 26.2–4; Ley 10/2026" : "art. 34.2–4; Ley 10/2026",
+    "2027-01-01",
+    undefined,
+    astSource2027,
+  );
+const astNoExclusion = requirement(
+  "no-exclusion",
+  text(
+    "No concurre una exclusión legal del tipo agravado",
+    "No statutory exclusion from the surcharge applies",
+  ),
+  ["exclusionGranTenedor"],
+  (c) =>
+    c.input.exclusionGranTenedor === undefined
+      ? "unknown"
+      : !c.input.exclusionGranTenedor,
+);
+add(
+  "asturias",
+  "ITP",
+  "gran-tenedor-2027",
+  "Tipo agravado: gran tenedor",
+  "Surcharge: statutory large holder",
+  flat(20),
+  [
+    yes(
+      "granTenedor",
+      "Gran tenedor conforme al art. 31 bis (incluida la adquisición)",
+      "Large holder under art. 31 bis (including this acquisition)",
+    ),
+    astNoExclusion,
+  ],
+  910,
+  "art. 31 bis; Ley 3/2025",
+  "2027-01-01",
+  undefined,
+  astSource2027,
+);
+for (const [tense, rate, priority] of [
+  [false, 25, 920],
+  [true, 30, 921],
+] as const)
+  add(
+    "asturias",
+    "ITP",
+    tense ? "edificio-turistico-tensionada-2027" : "edificio-turistico-2027",
+    tense
+      ? "Edificio de viviendas con destino turístico en zona tensionada"
+      : "Edificio de viviendas con destino turístico",
+    tense
+      ? "Residential building for tourist use in a stressed zone"
+      : "Residential building for tourist use",
+    flat(rate),
+    [
+      yes(
+        "edificioTuristico",
+        "Edificio (3 o más viviendas) con destino turístico en el supuesto del art. 31 bis.5",
+        "Building (3 or more homes) for tourist use under art. 31 bis.5",
+      ),
+      ...(tense
+        ? [
+            yes(
+              "zonaTensionada",
+              "Municipio declarado zona de mercado residencial tensionado",
+              "Municipality declared a stressed residential market",
+            ),
+          ]
+        : []),
+      astNoExclusion,
+    ],
+    priority,
+    "art. 31 bis.5; Ley 10/2026, art. 37",
+    "2027-01-01",
+    undefined,
+    astSource2027,
+  );
 
 // Illes Balears: never round an eligibility ceiling up. DA 5 caps the subsidised part.
 export const BALEAR_BENEFIT_BASE = 270151.2;
@@ -1419,9 +1772,76 @@ add(
       (n) => n > 0 && n <= 90,
     ),
   ],
-  10,
+  16,
   "art. 32.1",
 );
+// Ley 12/2026 (Presupuestos 2027, DF 2.ª): 4 % ITP / 0,4 % AJD for buyers under 40,
+// habitual home ≤450.000 €, incompatible with the other habitual-home reliefs.
+const madSource2027 =
+  "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/29/BOCM-20261229-1.PDF";
+for (const tax of ["ITP", "AJD"] as const)
+  add(
+    "madrid",
+    tax,
+    "joven40-2027",
+    "Menor de 40 años: vivienda habitual hasta 450.000 €",
+    "Under 40: main home up to €450,000",
+    tax === "ITP"
+      ? flat(4)
+      : // Below €120.000 the 10 % relief of art. 38 bis (0,36 %) is the better option.
+        (c) =>
+          cents(c.valor) <= cents(120000)
+            ? quota(general.madrid.ajd, 10)
+            : flat(0.4),
+    [...resident, cap(450000), age(40), soldOrNone],
+    15,
+    tax === "ITP" ? "art. 29 bis" : "art. 32.3",
+    "2027-01-01",
+    undefined,
+    madSource2027,
+  );
+// DT 9.ª: replacement of property made unusable by the 2026 Sierra Oeste fires.
+const sierraOeste = requirement(
+  "sierra-oeste-2026",
+  text(
+    "Sustitución de un inmueble inutilizado por los incendios de la Sierra Oeste de 2026, en uno de los 17 municipios afectados",
+    "Replacement of a property made unusable by the 2026 Sierra Oeste fires, in one of the 17 affected municipalities",
+  ),
+  ["emergencia"],
+  (c) =>
+    c.input.emergencia === undefined
+      ? "unknown"
+      : c.input.emergencia === "sierra-oeste-2026",
+);
+for (const tax of ["ITP", "AJD"] as const)
+  add(
+    "madrid",
+    tax,
+    "sierra-oeste-2026",
+    "Sustitución de inmueble dañado por los incendios de la Sierra Oeste",
+    "Replacement of property damaged by the Sierra Oeste fires",
+    quota(tax === "ITP" ? flat(6) : general.madrid.ajd, 100),
+    [
+      sierraOeste,
+      cap(300000),
+      yes(
+        "emergenciaAcreditada",
+        "Inmueble sustituido destruido, declarado en ruina o pendiente de demolición; ambos en el ámbito de la DT 9.ª",
+        "Replaced property destroyed, declared ruinous or awaiting demolition; both within the DT 9.ª area",
+      ),
+      yes(
+        "viviendaSustituida",
+        "Inmueble sustituido identificado en escritura; un solo uso por inmueble, en proporción a la titularidad",
+        "Replaced property identified in the deed; one use per property, pro rata to ownership",
+      ),
+      deed,
+    ],
+    50,
+    "DT 9.ª; Ley 12/2026, DF 2.ª",
+    "2026-07-23",
+    "2029-07-23",
+    madSource2027,
+  );
 
 // Aragón explicitly permits stacking the three 12.5% quota rebates.
 const aragonCohorts = [age(35), degree(65), violence];
@@ -1507,54 +1927,154 @@ const familyAdjusted = (base: number, increment: number, strict = false) =>
         : cents(c.input.rentaFamiliar) <= cents(limit);
     },
   );
-for (const tax of ["ITP", "AJD"] as const)
+// Ley 1/2026 de Presupuestos 2027 (art. 67): AJD 1,45 % for individuals, new AJD 50 %
+// relief up to €225,000 and relaxed large-family requirements from 01/01/2027.
+const aragonSource2027 =
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1481483200404";
+const aragonAJD2027 = flat(1.45);
+{
+  const ajd2026 = RULES.find((r) => r.id === "aragon-ajd-general");
+  if (ajd2026) ajd2026.effectiveTo = "2026-12-31";
   add(
     "aragon",
-    tax,
-    "numerosa",
-    "Familia numerosa: bonificación de cuota",
-    "Large family: tax-bill relief",
-    quota(
-      general.aragon[tax === "ITP" ? "itp" : "ajd"],
-      tax === "ITP" ? 50 : 60,
-    ),
-    [
-      ...resident,
-      family("numerosa"),
-      replacementLarger,
-      familyAdjusted(35000, 6000),
-      deed,
-    ],
-    20,
-    "arts. 121-5 / 122-3",
+    "AJD",
+    "general-2027",
+    "AJD de la escritura de adquisición (comprador persona física)",
+    "AJD on the purchase deed (individual buyer)",
+    aragonAJD2027,
+    [],
+    0,
+    "art. 122-1.1; Ley 1/2026, art. 67",
+    "2027-01-01",
+    undefined,
+    aragonSource2027,
   );
-for (const tax of ["ITP", "AJD"] as const)
-  add(
-    "aragon",
-    tax,
-    "numerosa-rural",
-    "Familia numerosa: bonificación rural acreditada",
-    "Large family: evidenced rural tax-bill relief",
+}
+add(
+  "aragon",
+  "AJD",
+  "colectivos-acumulables",
+  "Bonificaciones compatibles del 30 %",
+  "Compatible 30% tax-bill rebates",
+  (c) =>
     quota(
-      general.aragon[tax === "ITP" ? "itp" : "ajd"],
-      tax === "ITP" ? 60 : 70,
+      general.aragon.ajd,
+      30 * aragonCohorts.filter((r) => r.check(c) === true).length,
     ),
-    [
-      ...resident,
-      family("numerosa"),
-      replacementLarger,
-      familyAdjusted(35000, 6000),
-      deed,
-      rural,
-      yes(
-        "residenciaRuralPlazos",
-        "Asentamiento de rangos VIII–X con ISDT <100; residencia año del devengo y cuatro siguientes, o traslado y permanencia cuatro años (art. 160-1)",
-        "Settlement in ranges VIII–X with ISDT <100; residence during purchase year plus four years, or relocation and four-year retention (art. 160-1)",
+  [...resident, cap(100000), group("colectivos-aragon", ...aragonCohorts)],
+  10,
+  "art. 122-10, redacción vigente hasta 31/12/2026",
+  COVERAGE_FROM,
+  "2026-12-31",
+);
+add(
+  "aragon",
+  "AJD",
+  "colectivos-2027",
+  "Bonificación del 50 %: joven con primera vivienda, discapacidad o violencia de género",
+  "50% relief: young first-time buyer, disability or gender violence",
+  quota(aragonAJD2027, 50),
+  [
+    ...resident,
+    cap(225000),
+    group(
+      "colectivos-aragon-2027",
+      all(
+        "joven-primera-aragon",
+        text(
+          "Menor de 36 años y primera vivienda habitual",
+          "Under 36 and first main home",
+        ),
+        age(36),
+        first,
       ),
-    ],
-    30,
-    "arts. 160-1 y 160-3",
-  );
+      degree(65),
+      violence,
+    ),
+  ],
+  15,
+  "art. 122-10; Ley 1/2026, art. 67",
+  "2027-01-01",
+  undefined,
+  aragonSource2027,
+);
+const replacement2027 = any(
+  "primera-o-transmision",
+  text(
+    "Primera vivienda habitual, o transmisión de la anterior entre los 2 años anteriores y los 2 posteriores (o agrupación contigua)",
+    "First main home, or previous home transferred between 2 years before and 2 years after (or adjoining merger)",
+  ),
+  first,
+  yes(
+    "ventaAnterior",
+    "Transmisión de la anterior vivienda habitual en el plazo legal",
+    "Previous main home transferred within the statutory period",
+  ),
+  yes(
+    "ampliacionContigua",
+    "Agrupación con vivienda contigua",
+    "Merger with adjoining home",
+  ),
+);
+for (const [from, to, override] of [
+  [COVERAGE_FROM, "2026-12-31", undefined],
+  ["2027-01-01", undefined, aragonSource2027],
+] as const) {
+  const y2027 = from !== COVERAGE_FROM;
+  const suffix = y2027 ? "-2027" : "";
+  const familyReqs = y2027
+    ? [replacement2027, familyAdjusted(55000, 6000)]
+    : [replacementLarger, familyAdjusted(35000, 6000)];
+  const quotaBase = (tax: Tax) =>
+    tax === "ITP"
+      ? general.aragon.itp
+      : y2027
+        ? aragonAJD2027
+        : general.aragon.ajd;
+  for (const tax of ["ITP", "AJD"] as const) {
+    add(
+      "aragon",
+      tax,
+      `numerosa${suffix}`,
+      "Familia numerosa: bonificación de cuota",
+      "Large family: tax-bill relief",
+      quota(quotaBase(tax), tax === "ITP" ? 50 : y2027 ? 70 : 60),
+      [...resident, family("numerosa"), ...familyReqs, deed],
+      20,
+      y2027
+        ? "arts. 121-5 / 122-3; Ley 1/2026, art. 67"
+        : "arts. 121-5 / 122-3",
+      from,
+      to,
+      override,
+    );
+    add(
+      "aragon",
+      tax,
+      `numerosa-rural${suffix}`,
+      "Familia numerosa: bonificación rural acreditada",
+      "Large family: evidenced rural tax-bill relief",
+      quota(quotaBase(tax), tax === "ITP" ? 60 : 70),
+      [
+        ...resident,
+        family("numerosa"),
+        ...familyReqs,
+        deed,
+        rural,
+        yes(
+          "residenciaRuralPlazos",
+          "Asentamiento de rangos VIII–X con ISDT <100; residencia año del devengo y cuatro siguientes, o traslado y permanencia cuatro años (art. 160-1)",
+          "Settlement in ranges VIII–X with ISDT <100; residence during purchase year plus four years, or relocation and four-year retention (art. 160-1)",
+        ),
+      ],
+      30,
+      "arts. 160-1 y 160-3",
+      from,
+      to,
+      override,
+    );
+  }
+}
 
 // Castilla y León: adjusted IRPF includes the statutory personal/family-minimum deduction.
 const cylIncome = requirement(
@@ -1598,6 +2118,8 @@ for (const tax of ["ITP", "AJD"] as const) {
     [...reqs, first, group("joven-protegida-cyl", age(36), protectedHome)],
     20,
     "arts. 25–28",
+    COVERAGE_FROM,
+    "2026-12-31",
   );
   add(
     "castilla-y-leon",
@@ -1635,6 +2157,8 @@ for (const tax of ["ITP", "AJD"] as const) {
     ],
     20,
     "arts. 25–28",
+    COVERAGE_FROM,
+    "2026-12-31",
   );
   add(
     "castilla-y-leon",
@@ -1657,6 +2181,111 @@ for (const tax of ["ITP", "AJD"] as const) {
     ],
     30,
     "arts. 25.3, 26 y 7.1.c",
+    COVERAGE_FROM,
+    "2026-12-31",
+  );
+}
+
+// Ley 1/2026 de Medidas Tributarias (BOCYL 29/12/2026): 3,75 % ITP, victims of violence
+// against women, first home for every group and a rural 0,01 % without age limit.
+const cylSource2027 = "https://www.boe.es/ccaa/bocl/2026/249/h00006-00103.pdf";
+const cylFamily65 = all(
+  "familia65-cyl",
+  text(
+    "Discapacidad ≥65 % de miembro familiar computable",
+    "Qualifying family-member disability ≥65%",
+  ),
+  numberTest(
+    "gradoDiscapacidadFamiliar",
+    "Discapacidad familiar ≥65 %",
+    "Family-member disability ≥65%",
+    (n) => n >= 65,
+  ),
+  yes(
+    "nucleoFamiliarAcreditado",
+    "Núcleo familiar legal acreditado",
+    "Statutory family unit evidenced",
+  ),
+);
+const cylFirstOrReplace = any(
+  "primera-o-sustitucion-cyl",
+  text(
+    "Primera vivienda; o venta de la anterior vivienda habitual en un año y ninguna otra vivienda en ≥50 %",
+    "First home; or previous main home sold within a year and no other home held at ≥50%",
+  ),
+  first,
+  all(
+    "sustitucion-cyl",
+    text(
+      "Venta de la anterior vivienda habitual en un año y ninguna otra en ≥50 %",
+      "Previous main home sold within a year and no other home held at ≥50%",
+    ),
+    yes(
+      "ventaAnterior",
+      "Venta de la anterior vivienda habitual en el plazo de un año",
+      "Previous main home sold within one year",
+    ),
+    numberTest(
+      "otraViviendaPorcentaje",
+      "Aparte de la vivienda habitual anterior, ninguna otra vivienda en pleno dominio ≥50 %",
+      "Apart from the previous main home, no other home held in full ownership at ≥50%",
+      (n) => n < 50,
+    ),
+  ),
+);
+for (const tax of ["ITP", "AJD"] as const) {
+  const reqs = [...resident, cylIncome, deed];
+  add(
+    "castilla-y-leon",
+    tax,
+    "joven-protegida-2027",
+    "Primera vivienda: todos los adquirentes menores de 36 o vivienda protegida",
+    "First home: all buyers under 36, or protected housing",
+    flat(tax === "ITP" ? 3.75 : 0.5),
+    [...reqs, first, group("joven-protegida-cyl", age(36), protectedHome)],
+    20,
+    tax === "ITP" ? "arts. 25.3 y 28" : "arts. 26.2 y 28",
+    "2027-01-01",
+    undefined,
+    cylSource2027,
+  );
+  add(
+    "castilla-y-leon",
+    tax,
+    "familia-discapacidad-victimas-2027",
+    "Familia numerosa, discapacidad ≥65 % o víctima de violencia contra la mujer",
+    "Large family, disability ≥65% or victim of violence against women",
+    flat(tax === "ITP" ? 3.75 : 0.5),
+    [
+      ...reqs,
+      cylFirstOrReplace,
+      group(
+        "familia-discapacidad-victimas-cyl",
+        family("numerosa"),
+        degree(65),
+        cylFamily65,
+        violence,
+      ),
+    ],
+    20,
+    tax === "ITP" ? "arts. 25.3 y 28" : "arts. 26.2 y 28",
+    "2027-01-01",
+    undefined,
+    cylSource2027,
+  );
+  add(
+    "castilla-y-leon",
+    tax,
+    "rural-2027",
+    "Primera vivienda en municipio rural elegible (sin límite de edad)",
+    "First home in an eligible rural municipality (no age limit)",
+    flat(0.01),
+    [...reqs, first, rural, cap(200000)],
+    30,
+    tax === "ITP" ? "arts. 25.4, 7.2.c y 28" : "arts. 26.3, 7.2.c y 28",
+    "2027-01-01",
+    undefined,
+    cylSource2027,
   );
 }
 
@@ -1920,10 +2549,27 @@ add(
   [
     group(
       "agravado-cat",
-      yes(
-        "granTenedor",
-        "Gran tenedor según art. 641-1.5",
-        "Large holder as defined in art. 641-1.5",
+      all(
+        "gran-tenedor-cat",
+        text(
+          "Gran tenedor que no destina la vivienda a su residencia habitual",
+          "Large holder not using the home as their main residence",
+        ),
+        yes(
+          "granTenedor",
+          "Gran tenedor según art. 641-1.5: más de 10 inmuebles urbanos residenciales o más de 1.500 m² residenciales en Cataluña, o 5 o más en municipios de mercado tensionado",
+          "Large holder under art. 641-1.5: more than 10 urban residential properties or over 1,500 m² of residential floor area in Catalonia, or 5 or more in stressed-market municipalities",
+        ),
+        requirement(
+          "no-habitual-cat",
+          text(
+            "El adquirente no destina la vivienda a residencia habitual (Resolución DGTJ 3/2025, modificada por la 2/2026)",
+            "The buyer does not use the home as their main residence (DGTJ Resolution 3/2025, as amended by 2/2026)",
+          ),
+          ["habitual"],
+          (c) =>
+            c.input.habitual === undefined ? "unknown" : !c.input.habitual,
+        ),
       ),
       yes(
         "edificioEntero",
@@ -1945,7 +2591,7 @@ add(
     ),
   ],
   900,
-  "art. 641-1.5–6; Decreto-ley 5/2025",
+  "art. 641-1.5–6; Decreto-ley 5/2025; Ley 11/2026, art. 37",
 );
 
 // Murcia and La Rioja: current ages and strict/inclusive income boundaries differ.
@@ -2130,6 +2776,8 @@ add(
   [...resident, rural, navFullTitle, deed],
   20,
   "art. 8.1.b.2; Ley Foral 22/2023",
+  COVERAGE_FROM,
+  "2026-12-31",
 );
 add(
   "navarra",
@@ -2157,26 +2805,114 @@ add(
   ],
   10,
   "art. 8.1.b.1",
+  COVERAGE_FROM,
+  "2026-12-31",
 );
+// Ley Foral 22/2026 (modificación de diversos impuestos para 2027): 3 % main home and
+// 2 % in depopulation-risk municipalities from 01/01/2027; the 5 % family slice disappears.
+const navSource2027 = "https://bon.navarra.es/es/boletin/-/sumario/2026/263";
+const navCap2027 = requirement(
+  "valor-navarra-2027",
+  text(
+    "Valor ≤250.000 €, o ≤350.000 € en municipio declarado zona de mercado residencial tensionado",
+    "Value ≤€250,000, or ≤€350,000 in a municipality declared a stressed residential market",
+  ),
+  ["zonaTensionada"],
+  (c) => {
+    if (cents(c.valor) <= cents(250000)) return true;
+    if (cents(c.valor) > cents(350000)) return false;
+    return c.input.zonaTensionada === undefined
+      ? "unknown"
+      : c.input.zonaTensionada;
+  },
+);
+const navOwnership2027 = numberTest(
+  "otraViviendaPorcentaje",
+  "No ser titular del pleno dominio de más del 35 % de otra vivienda",
+  "Not holding full title to more than 35% of another home",
+  (n) => n <= 35,
+);
+for (const [id, title, en, rate, extra, priority] of [
+  [
+    "habitual-2027",
+    "Vivienda habitual en pleno dominio dentro del límite de valor",
+    "Main home acquired in full title within the value cap",
+    3,
+    [],
+    20,
+  ],
+  [
+    "rural-2027",
+    "Vivienda habitual en municipio oficialmente en riesgo de despoblación",
+    "Main home in an officially designated depopulation-risk municipality",
+    2,
+    [rural],
+    30,
+  ],
+] as const)
+  add(
+    "navarra",
+    "ITP",
+    id,
+    title,
+    en,
+    flat(rate),
+    [...resident, navFullTitle, navCap2027, navOwnership2027, ...extra, deed],
+    priority,
+    "art. 8.1.b; Ley Foral 22/2026",
+    "2027-01-01",
+    undefined,
+    navSource2027,
+  );
+
 
 // Foral housing tariffs: current rules no longer impose the old one-use restriction in Bizkaia/Gipuzkoa.
-for (const [territory, url, article] of [
+// The 2027 foral tax-measure norms replace the 6 % multi-owner rate with a scale on homes held
+// after the purchase and add 1,75 % for under-36s in the 2,5 % cases.
+for (const [territory, url, article, from2027, url2027, article2027, scale] of [
   [
     "alava",
     "https://web.araba.eus/documents/d/araba/indice_norma-foral-itp-ajd-cas-2-pdf",
     "NF 11/2003, art. 43",
+    "2026-12-23",
+    "https://www.araba.eus/botha/Boletines/2026/148/2026_148_03706_C.pdf",
+    "NF 11/2003, art. 43; NF 28/2026, art. 8",
+    [
+      [3, 5, 5],
+      [5, 10, 7],
+      [10, null, 10],
+    ],
   ],
   [
     "bizkaia",
     "https://www.bizkaia.eus/documents/880307/15187815/ca_1_2011.pdf",
     "NF 1/2011, art. 13",
+    "2027-01-01",
+    "https://www.bizkaia.eus/documents/880307/15187815/ca_1_2011.pdf",
+    "NF 1/2011, art. 13; Norma Foral de medidas tributarias para 2027",
+    [
+      [3, 5, 5],
+      [5, 10, 6],
+      [10, null, 7],
+    ],
   ],
   [
     "gipuzkoa",
     "https://www.gipuzkoa.eus/es/web/ogasuna/impuestos/modelo/60t/tipos-impositivos",
     "NF 18/1987, art. 11; NF 1/2025",
+    "2026-12-29",
+    "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/12/28/c2608499.htm",
+    "NF 18/1987, art. 11; NF 7/2026, art. 6",
+    [
+      [3, 5, 5],
+      [5, 10, 7],
+      [10, null, 10],
+    ],
   ],
 ] as const) {
+  const before = new Date(Date.parse(from2027) - 86400000)
+    .toISOString()
+    .slice(0, 10);
   const territoryReq = requirement(
     `territorio-${territory}`,
     text(
@@ -2195,22 +2931,19 @@ for (const [territory, url, article] of [
     "No >25% ownership of another home in the same municipality",
     (n) => n <= 25,
   );
-  const ownershipReq =
-    territory === "alava"
-      ? ownership
-      : any(
-          "titularidad-o-venta-foral",
-          text(
-            "Titularidad en el municipio ≤25 %, o venta de la vivienda anterior en dos años",
-            "Local ownership ≤25%, or sale of the previous home within two years",
-          ),
-          ownership,
-          yes(
-            "ventaAnterior",
-            "Venta en los dos años siguientes a la adquisición",
-            "Sale within two years after purchase",
-          ),
-        );
+  const ownershipOrSale = any(
+    "titularidad-o-venta-foral",
+    text(
+      "Titularidad en el municipio ≤25 %, o venta de la vivienda anterior en dos años",
+      "Local ownership ≤25%, or sale of the previous home within two years",
+    ),
+    ownership,
+    yes(
+      "ventaAnterior",
+      "Venta en los dos años siguientes a la adquisición",
+      "Sale within two years after purchase",
+    ),
+  );
   const surface = requirement(
     `superficie-${territory}`,
     text(
@@ -2264,44 +2997,108 @@ for (const [territory, url, article] of [
     5,
     article,
     COVERAGE_FROM,
-    undefined,
+    before,
     url,
   );
+  for (const [min, max, rate] of scale)
+    add(
+      "pais-vasco",
+      "ITP",
+      `${territory}-escala-${min}`,
+      max === null
+        ? `Escala foral: ${min} o más viviendas tras la compra`
+        : `Escala foral: de ${min} a menos de ${max} viviendas tras la compra`,
+      max === null
+        ? `Foral scale: ${min} or more homes after the purchase`
+        : `Foral scale: from ${min} to under ${max} homes after the purchase`,
+      flat(rate),
+      [
+        territoryReq,
+        numberTest(
+          "viviendasTrasCompra",
+          max === null
+            ? `Suma de titularidad tras la compra ≥${min} viviendas`
+            : `Suma de titularidad tras la compra ≥${min} y <${max} viviendas`,
+          max === null
+            ? `Ownership after the purchase totals ≥${min} homes`
+            : `Ownership after the purchase totals ≥${min} and <${max} homes`,
+          (n) => n >= min && (max === null || n < max),
+        ),
+      ],
+      5,
+      article2027,
+      from2027,
+      undefined,
+      url2027,
+    );
+  // Álava only admits the two-year sale alternative from NF 28/2026.
+  const versions =
+    territory === "alava"
+      ? ([
+          [COVERAGE_FROM, before, ownership, "", url, article],
+          [from2027, undefined, ownershipOrSale, "-2027", url2027, article2027],
+        ] as const)
+      : ([[COVERAGE_FROM, undefined, ownershipOrSale, "", url, article]] as const);
+  for (const [from, to, ownershipReq, suffix, source, cite] of versions) {
+    add(
+      "pais-vasco",
+      "ITP",
+      `${territory}-habitual25${suffix}`,
+      "Vivienda habitual: superficie/familia y titularidad acreditadas",
+      "Main residence: qualifying area/family and ownership",
+      flat(2.5),
+      [
+        territoryReq,
+        ...resident,
+        deed,
+        ownershipReq,
+        group("superficie-o-familia-foral", surface, family("numerosa")),
+      ],
+      20,
+      cite,
+      from,
+      to,
+      source,
+    );
+    if (territory === "alava")
+      add(
+        "pais-vasco",
+        "ITP",
+        `alava-rural15${suffix}`,
+        "Vivienda habitual en núcleo alavés en riesgo de despoblación",
+        "Main home in an eligible depopulating Álava locality",
+        flat(1.5),
+        [territoryReq, ...resident, deed, ownershipReq, rural],
+        30,
+        suffix
+          ? "NF 11/2003 art. 43.c.3; DA 34 NF 33/2013; NF 28/2026"
+          : "NF 11/2003 art. 43.c.3; DA 34 NF 33/2013",
+        from,
+        to,
+        source,
+      );
+  }
   add(
     "pais-vasco",
     "ITP",
-    `${territory}-habitual25`,
-    "Vivienda habitual: superficie/familia y titularidad acreditadas",
-    "Main residence: qualifying area/family and ownership",
-    flat(2.5),
+    `${territory}-joven175`,
+    "Menor de 36 años en los supuestos del 2,5 %",
+    "Under 36 in the 2.5% cases",
+    flat(1.75),
     [
       territoryReq,
       ...resident,
       deed,
-      ownershipReq,
+      ownershipOrSale,
       group("superficie-o-familia-foral", surface, family("numerosa")),
+      age(36),
     ],
-    20,
-    article,
-    COVERAGE_FROM,
+    25,
+    article2027,
+    from2027,
     undefined,
-    url,
+    url2027,
   );
-  if (territory === "alava")
-    add(
-      "pais-vasco",
-      "ITP",
-      "alava-rural15",
-      "Vivienda habitual en núcleo alavés en riesgo de despoblación",
-      "Main home in an eligible depopulating Álava locality",
-      flat(1.5),
-      [territoryReq, ...resident, deed, ownershipReq, rural],
-      30,
-      "NF 11/2003 art. 43.c.3; DA 34 NF 33/2013",
-      COVERAGE_FROM,
-      undefined,
-      url,
-    );
 }
 
 const storms = requirement(
@@ -2593,6 +3390,34 @@ add(
   COVERAGE_FROM,
   undefined,
   "BOE-A-1992-28740",
+);
+// RDL 29/2026, art. 7: since 01/12/2026 the 4 % rate also covers protected homes with
+// permanent or indefinite classification supplied by their developer.
+add(
+  "estatal",
+  "IVA",
+  "protegida-permanente",
+  "Vivienda protegida con calificación permanente o indefinida entregada por el promotor",
+  "Protected home with permanent or indefinite classification supplied by the developer",
+  flat(4),
+  [
+    protectedHome,
+    yes(
+      "calificacionPermanente",
+      "Calificación de vivienda protegida permanente o indefinida",
+      "Permanent or indefinite protected-housing classification",
+    ),
+    yes(
+      "entregaPromotor",
+      "Entrega realizada por el promotor",
+      "Supplied by its developer",
+    ),
+  ],
+  20,
+  "art. 91.Dos.1.6; RDL 29/2026, art. 7",
+  "2026-12-01",
+  undefined,
+  "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20823",
 );
 add(
   "canarias",

@@ -40,20 +40,20 @@ function taxable(extra: Partial<PlusvaliaInput> = {}) {
 }
 test('plusvalia preserves whole-year, real-method and long-ownership results', () => {
   const standard = taxable()
-  assert.equal(standard.cuotaObjetiva, 1080)
+  assert.equal(standard.cuotaObjetiva, 1980)
   assert.equal(standard.cuotaReal, 5625)
   assert.equal(standard.mejor, 'objetivo')
   const lowGain = taxable({ precioCompra: '200000', precioVenta: '206000', anos: '7', vcSuelo: '40000', vcTotal: '100000' })
   assert.equal(lowGain.cuotaReal, 720)
   assert.equal(lowGain.mejor, 'real')
-  assert.equal(taxable({ anos: '35' }).cuotaObjetiva, 3600)
+  assert.equal(taxable({ anos: '35' }).cuotaObjetiva, 2700)
 })
 test('plusvalia counts completed months below one year and switches at one year', () => {
   assert.equal(taxable({ anos: '0', meses: '0' }).cuotaObjetiva, 0)
-  assert.equal(taxable({ anos: '0', meses: '1' }).cuotaObjetiva, 112.5)
-  assert.equal(taxable({ anos: '0', meses: '6' }).cuotaObjetiva, 675)
-  assert.equal(taxable({ anos: '0', meses: '11' }).cuotaObjetiva, 1237.5)
-  assert.equal(taxable({ anos: '1', meses: '11' }).cuotaObjetiva, 1350)
+  assert.equal(taxable({ anos: '0', meses: '1' }).cuotaObjetiva, 127.5)
+  assert.equal(taxable({ anos: '0', meses: '6' }).cuotaObjetiva, 765)
+  assert.equal(taxable({ anos: '0', meses: '11' }).cuotaObjetiva, 1402.5)
+  assert.equal(taxable({ anos: '1', meses: '11' }).cuotaObjetiva, 1440)
 })
 test('plusvalia rejects missing or inconsistent inputs instead of recommending zero', () => {
   for (const extra of [

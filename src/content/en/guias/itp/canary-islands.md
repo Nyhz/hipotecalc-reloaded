@@ -1,19 +1,19 @@
 ---
-title: "ITP in the Canary Islands 2026: rates, reductions and rebates"
-description: "How much ITP you pay when buying a resale home in the Canary Islands in 2026: 6.5% general rate, 5% and 1% rates and a 20% rebate for young buyers."
+title: "ITP in the Canary Islands 2027: rates, reductions and rebates"
+description: "How much ITP you pay when buying a resale home in the Canary Islands in 2027: 6.5% general rate, 5% and 1% rates and a 20% rebate for young buyers."
 comunidad: "Canarias"
 tipoGeneral: "6.5%"
 resumen: "5% main residence ≤€200,000; 1% large family, single-parent family or disability; 20% rebate ≤40s; 0% protected housing"
-updatedDate: 2026-08-23
+updatedDate: 2027-01-01
 ---
 
 When buying a resale (second-hand) home in the Canary Islands, the buyer pays the Impuesto sobre Transmisiones Patrimoniales Onerosas (ITP-TPO, the Spanish property transfer tax), administered by the Agencia Tributaria Canaria (the Canary Islands tax agency). The general rate is **6.5%**, one of the lowest in mainland-regime Spain, and it drops to **5%** for a main residence with a taxable base of up to €200,000 — a threshold raised by Ley 9/2025, de 23 de diciembre (with effect from 1-1-2025), which also updated to €46,455 the income limits for the 1% rates for large families, people with disabilities and single-parent families.
 
-In addition, the Canary Islands are one of the few regions with a **rebate on the tax due** for young buyers: an extra 20% discount on the tax resulting from the 5% rate on a first main residence (an effective rate of 4%). For 2026 the region has not approved any new measures, according to Chapter II of the Ministry of Finance's handbook «Tributación Autonómica. Medidas 2026» (as of 29-4-2026). All figures have been checked against the consolidated text of Decreto Legislativo 1/2009 in the BOE (updated to 29-12-2025, which already incorporates Ley 9/2025) and against the online office of the Gobierno de Canarias (the Canary Islands regional government).
+In addition, the Canary Islands are one of the few regions with a **rebate on the tax due** for young buyers: an extra 20% discount on the tax resulting from the 5% rate on a first main residence (an effective rate of 4%). Ley 11/2026, the Canary Islands' 2027 budget law (BOC no. 262 of 30-12-2026), does not change the ITP and AJD rates on housing or the IGIC on new homes. All figures have been checked against the consolidated text of Decreto Legislativo 1/2009 in the BOE (which incorporates Ley 9/2025) and against the online office of the Gobierno de Canarias (the Canary Islands regional government).
 
 ## The essentials at a glance
 
-| Item | 2026 figure | Rule |
+| Item | 2027 figure | Rule |
 |---|---|---|
 | General rate (real estate) | 6.5% | Art. 31.1.a) TR (D.Leg. 1/2009) |
 | Main residence with a taxable base ≤ €200,000 | 5% | Art. 31.1.a) TR |
@@ -38,7 +38,7 @@ The taxable base is the Catastro **reference value** (valor de referencia) at th
 
 Transfers of real estate and the creation and assignment of rights in rem over it (other than security rights) are taxed at 6.5% (art. 31.1.a TR approved by D.Leg. 1/2009, as worded by DF undécima de la Ley 9/2025). For transfers through judicial, administrative or notarial auction the general rate is 7% (art. 31.1.f TR).
 
-## Reduced rates in force in 2026
+## Reduced rates in force in 2027
 
 Common rules (art. 38 TR): anyone applying for a reduced rate or rebate must provide certification proving the requirements; the income limits refer to IRPF taxable bases (general part) for the **calendar year before** accrual; and the main residence is as defined in art. 41 bis of the IRPF Regulations.
 
@@ -67,7 +67,7 @@ Requirements (art. 33-bis TR): single-parent family status as defined in art. 11
 ### Protected housing: 0%
 The transfer of a protected home (publicly or privately developed) that will be the buyer's **first** main residence is taxed at 0% (art. 34 TR).
 
-Rates of 0% linked to the La Palma volcanic eruption remain in force: transfers meeting the requirements of Decreto ley 12/2021, with accrual before 31-12-2026, and purchases of plots in La Palma to rebuild the main residence (art. 2 Decreto ley 2/2022). The Canary Islands have **no** special rate for purchases of homes by real estate businesses for resale.
+Rates of 0% linked to the La Palma volcanic eruption remain in force: transfers meeting the requirements of Decreto ley 12/2021 with accrual up to 31-12-2027 (deadline extended by Decreto ley 13/2026, de 22 de diciembre, BOC no. 260 of 29-12-2026), and purchases of plots in La Palma to rebuild the main residence (art. 2 Decreto ley 2/2022). The Canary Islands have **no** special rate for purchases of homes by real estate businesses for resale.
 
 ## Rebates and deductions on the tax due
 
@@ -83,4 +83,4 @@ The self-assessment is filed with **modelo 600** (form 600) of the Agencia Tribu
 - Decreto Legislativo 1/2009, consolidated text of devolved taxes of the Canary Islands: https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008
 - Texto Refundido de la Ley del ITPAJD (RDLeg. 1/1993): https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
 - Filing of modelo 600, Gobierno de Canarias online office (Agencia Tributaria Canaria): https://sede.gobiernodecanarias.org/sede/tramites/4026
-- Chapter IV of «Tributación Autonómica. Medidas 2026» (Ministry of Finance): https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf
+- Decreto ley 13/2026, de 22 de diciembre (extension of the tax measures for the recovery of La Palma), BOC no. 260: https://www.gobiernodecanarias.org/boc/2026/260/4601.html

@@ -40,6 +40,8 @@ export function mapCase(
     otraViviendaMunicipioPorcentaje: 0,
     otraViviendaNavarraPorcentaje: 0,
     numeroViviendas: 0,
+    viviendasTrasCompra: 1,
+    zonaTensionada: false,
     hijos: 0,
     granTenedor: false,
     edificioEntero: false,

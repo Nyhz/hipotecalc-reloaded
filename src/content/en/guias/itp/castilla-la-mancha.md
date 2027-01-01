@@ -1,21 +1,21 @@
 ---
-title: "ITP in Castilla-La Mancha 2026: rates, reductions and rebates"
-description: "How much ITP you pay when buying a resale home in Castilla-La Mancha in 2026: the general 9% rate and the new 6%, 5% and 3% rates from March."
+title: "ITP in Castilla-La Mancha 2027: rates, reductions and rebates"
+description: "How much ITP you pay when buying a resale home in Castilla-La Mancha in 2027: the general 9% rate and reduced 6%, 5% and 3% rates for a first primary residence."
 comunidad: "Castilla-La Mancha"
 tipoGeneral: "9 %"
-resumen: "From March 2026: 6% first home ≤€240,000; 3% under-36s; 5% large families, single-parent families and disability; 5/4/3% in depopulated areas"
-updatedDate: 2026-09-06
+resumen: "6% first home ≤€240,000; 3% under-36s; 5% large families, single-parent families and disability; 5/4/3% in depopulated areas"
+updatedDate: 2027-01-01
 ---
 
-Anyone buying a second-hand home in Castilla-La Mancha pays, as the buyer, the ITP-TPO (Impuesto sobre Transmisiones Patrimoniales Onerosas, the property transfer tax). The general rate is 9%, one of the highest in Spain, but 2026 brought a major reduction for first primary residences: Ley 1/2026, de 26 de marzo, de Medidas Administrativas y Tributarias (DOCM núm. 61, de 30 de marzo de 2026), in force for tax events accruing from **31 March 2026**, raised the property value cap from €180,000 to €240,000, simplified the requirements and created a 3% rate for buyers under 36.
+Anyone buying a second-hand home in Castilla-La Mancha pays, as the buyer, the ITP-TPO (Impuesto sobre Transmisiones Patrimoniales Onerosas, the property transfer tax). The general rate is 9%, one of the highest in Spain, but first primary residences get much lower rates: Ley 1/2026, de 26 de marzo, de Medidas Administrativas y Tributarias (DOCM núm. 61, de 30 de marzo de 2026), raised the property value cap from €180,000 to €240,000, simplified the requirements and created a 3% rate for buyers under 36. Ley 10/2026, de 3 de diciembre, de Medidas Tributarias, Administrativas y de Simplificación (DOCM núm. 236 of 10-12-2026) made these measures **retroactive**: they apply to every purchase accruing from **1 January 2026** (sole additional provision).
 
 The regional rules are set out in Ley 8/2013, de 21 de noviembre, de Medidas Tributarias de Castilla-La Mancha (arts. 19 a 27). Watch out for a peculiarity of this region: almost all the reduced housing rates require that more than 50% of the purchase be financed with a mortgage on the property itself.
 
-Important for transactions signed between 1 January and 30 March 2026: the previous limits apply to them (€180,000 and a 5% rate for young buyers), because the reform only governs tax events accruing from 31 March 2026.
+If you bought between 1 January and 30 March 2026 and self-assessed under the old rules (€180,000 cap or 5% for young buyers), you can ask for your return to be rectified and the overpaid tax refunded by the Delegación Provincial de Hacienda of the province where the home is located (Ley 10/2026, sole additional provision, section 2).
 
 ## The essentials at a glance
 
-| Item | 2026 figure (accruals from 31-3-2026) | Rule |
+| Item | 2027 figure | Rule |
 |---|---|---|
 | General rate (resale home) | 9% | Art. 19.1 Ley 8/2013 |
 | First primary residence (value ≤ €240,000) | 6% | Art. 19.2 Ley 8/2013 (as amended by Ley 1/2026) |
@@ -40,9 +40,9 @@ Under artículo 10 of the state consolidated text of the tax (RDLeg 1/1993, as a
 
 Transfers of real estate and the creation and assignment of rights in rem over them (except security rights) are taxed as a general rule at **9%** (art. 19.1 Ley 8/2013, as amended by Ley 3/2016, in force since 1 June 2016). Example: a taxable base of €150,000 → €13,500 of tax.
 
-## Reduced rates in force in 2026
+## Reduced rates in force in 2027
 
-Requirements common to the following three rates (arts. 19.2, 19.6 y 19.9, as amended by Ley 1/2026):
+Requirements common to the following three rates (arts. 19.2, 19.6 y 19.9, as amended by Ley 1/2026, applicable from 1-1-2026):
 
 - It must be the taxpayer's **first** primary residence (the IRPF concept of primary residence, art. 22 Ley 8/2013).
 - The value of the home must not exceed **€240,000**.
@@ -60,7 +60,7 @@ If the home is in a municipality within the zones defined in arts. 12 y 13 de la
 
 ### Buyers under 36: 3%
 
-New for 2026: a **3%** rate for the first primary residence when the taxpayer is under 36, subject to the common requirements (art. 19.9 Ley 8/2013, added by Ley 1/2026, in force since 31-3-2026; previously these buyers paid 5%). Example: a €150,000 home → €4,500 instead of €13,500.
+A **3%** rate for the first primary residence when the taxpayer is under 36, subject to the common requirements (art. 19.9 Ley 8/2013, added by Ley 1/2026 and applicable to accruals from 1-1-2026 under Ley 10/2026; previously these buyers paid 5%). If the home is in an area of intense depopulation, this 3% beats the rural 4%. Example: a €150,000 home → €4,500 instead of €13,500.
 
 ### Disability ≥ 65%, large family or single-parent family: 5%
 
@@ -69,7 +69,7 @@ A **5%** rate for the first primary residence when the taxpayer has an officiall
 ### Other reduced rates (of less interest to private buyers)
 
 - **5%** for real estate companies (under the sector's adapted PGC accounting rules) that buy homes to resell them within 3 years in a transaction subject to TPO; judicial auctions are excluded (art. 19.7).
-- **6%** for purchase promises and options in protected-housing rental agreements held by people under 36 (art. 19.3).
+- **6%** for purchase promises and options in protected-housing rental agreements held by people under 36 (art. 19.3; since 11-12-2026 the contract no longer has to state the buyer's date of birth, Ley 10/2026).
 
 ## Rebates and deductions on the tax due
 
@@ -77,7 +77,7 @@ For the private homebuyer there is **no** general rebate on the tax due in Casti
 
 ## Dates, valuation and purchase-deed AJD
 
-The calculator distinguishes purchases before and from 31 March 2026. Previously, the main first-home ceiling was €180,000, the young-buyer ITP rate was 5%, the mortgage could not exceed the declared value and the property value had to cover the appraisal. Since the reform, the ceiling is €240,000 and the under-36 ITP rate is 3%. Mortgage funding must be strictly above 50%; exactly 50% does not qualify.
+From 1 January 2026 (through the retroactive effect of Ley 10/2026) the ceiling is €240,000, the under-36 ITP rate is 3% and the valuation test is simpler: the declared value must be at least the reference value or, where there is none, the appraisal. The earlier requirements that the mortgage could not exceed the declared value and that the property value had to cover the appraisal no longer apply. Mortgage funding must be strictly above 50%; exactly 50% does not qualify.
 
 For a qualifying first new main home, acquisition AJD is 0.75%; 0.50% for qualifying disability/large or single-parent family; 0.25% for under-36s; and 0.50% / 0.25% / 0.15% in officially designated risk/intense/extreme depopulation zones. All remaining funding, valuation and first-home conditions still apply (arts. 21–22, amended by [Ley 1/2026](https://www.boe.es/ccaa/docm/2026/061/q10660-10683.pdf)). The ordinary purchase AJD remains 1.50%; a separately established VPO exemption takes precedence.
 
@@ -87,9 +87,10 @@ Self-assessment using **modelo 600** within **one month from the accrual date** 
 
 ## Applicable legislation (official links)
 
-- Ley 8/2013, de Medidas Tributarias de Castilla-La Mancha, consolidated at the BOE: https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368 (as of this article, the BOE consolidation does not yet incorporate the Ley 1/2026 changes to arts. 19 y 21)
+- Ley 8/2013, de Medidas Tributarias de Castilla-La Mancha, consolidated at the BOE: https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368
 - Ley 1/2026, de 26 de marzo (DOCM núm. 61, de 30-3-2026, BOE edition): https://www.boe.es/ccaa/docm/2026/061/q10660-10683.pdf
+- Ley 10/2026, de 3 de diciembre, de Medidas Tributarias, Administrativas y de Simplificación (DOCM núm. 236, of 10-12-2026): https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/10/pdf/2026_8805.pdf&tipo=rutaDocm
+- Portal Tributario: ITPAJD tax benefits and their retroactive application: https://portaltributario.jccm.es/informacion-tributaria/beneficios-fiscales-en-el-impuesto-sobre-transmisiones-patrimoniales-y-actos
 - Official entry-into-force notice (Portal Tributario): https://portaltributario.jccm.es/avisos/entrada-en-vigor-de-la-ley-12026-de-26-de-marzo-de-medidas-administrativas-y-tributarias-de
 - TRLITPAJD (state), consolidated: https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
 - TPO page of the Portal Tributario de CLM (deadline, modelo 600, filing): https://portaltributario.jccm.es/informacion-tributaria/transmisiones-patrimoniales-onerosas-0
-- Capítulo IV, "Tributación Autonómica. Medidas 2026" (Ministerio de Hacienda): https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf

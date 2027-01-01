@@ -69,7 +69,7 @@ test("Tariff arithmetic distinguishes marginal and whole-value scales", () => {
 
 test("19 regions: ordinary resale rates, no phantom relief", () => {
   const expected: Record<string, number> = {
-    andalucia: 14000,
+    andalucia: 13500,
     aragon: 16000,
     asturias: 16000,
     baleares: 16000,
@@ -182,9 +182,21 @@ test("CLM mortgage >50%, never >=50%; valuation proof mandatory", () => {
     6000,
   );
 });
-test("CLM date switch; cap and age; rural categories; acquisition AJD", () => {
-  assert.equal(amount({ ...clm, fecha: "2026-03-30" }), 18000);
+test("CLM Ley 10/2026: one regime since 01/01/2026; cap and age; rural categories; acquisition AJD", () => {
+  assert.equal(amount({ ...clm, fecha: "2026-01-01" }), 6000);
+  assert.equal(amount({ ...clm, fecha: "2026-02-15" }), 6000);
   assert.equal(amount({ ...clm, fecha: "2026-03-31" }), 6000);
+  assert.equal(amount({ ...clm, fecha: "2027-01-01" }), 6000);
+  assert.equal(amount(home("castilla-la-mancha", 240000, { ...clm, precio: 240000, valorMercado: 240000, valorDeclarado: 240000, tasacion: 240000, hipoteca: 200000, fecha: "2026-02-15" })), 7200);
+  // Under-36 3 % is better than the intense-depopulation 4 %.
+  const youngRural = {
+    ...clm,
+    zona: "intensa" as const,
+    municipio: "Municipio clasificado oficialmente",
+    zonaOficialConfirmada: true,
+  };
+  assert.equal(amount(youngRural), 6000);
+  assert.equal(amount({ ...youngRural, zona: "extrema" as const, tipoVivienda: "Obra nueva" }, "AJD"), 300);
   for (const [zona, rate, ajd] of [
     ["riesgo", 5, 0.5],
     ["intensa", 4, 0.25],
@@ -343,6 +355,24 @@ test("IVA 4% is NOT generic VPO; developer and exact regime mandatory", () => {
       20000,
     );
   }
+  // RDL 29/2026: permanent/indefinite protected homes at 4 % from 01/12/2026.
+  const permanent = {
+    ...p,
+    proteccion: "general" as const,
+    calificacionVigente: true,
+    calificacionPermanente: true,
+    entregaPromotor: true,
+  };
+  assert.equal(amount({ ...permanent, fecha: "2026-11-30" }, "IVA"), 20000);
+  assert.equal(amount({ ...permanent, fecha: "2026-12-01" }, "IVA"), 8000);
+  assert.equal(
+    amount({ ...permanent, fecha: "2026-12-01", calificacionPermanente: false }, "IVA"),
+    20000,
+  );
+  assert.equal(
+    amount({ ...permanent, fecha: "2026-12-01", proteccion: "libre" }, "IVA"),
+    20000,
+  );
 });
 const bal = home("baleares", 300000, {
   isla: "eivissa",
@@ -437,7 +467,8 @@ test("Extremadura individual/joint cent boundaries and no blank-income benefit",
     ["conjunta", 55000],
   ] as const) {
     const p = home("extremadura", 200000, { edad: 35, irpfModo, renta: limit });
-    assert.equal(amount(p), 8000);
+    assert.equal(amount(p), 7000);
+    assert.equal(amount({ ...p, fecha: "2026-12-31" }), 8000);
     assert.equal(amount({ ...p, renta: limit + 0.01 }), 16000);
     assert.equal(amount({ ...p, renta: undefined }), 16000);
     assert.equal(amount({ ...p, edad: 45 }), 14000);
@@ -471,7 +502,14 @@ test("Extremadura rural reform date and prior aggregate-income requirement", () 
   assert.equal(amount({ ...p, fecha: "2026-08-04" }), 14000);
   assert.equal(amount({ ...p, fecha: "2026-08-05" }), 8000);
   assert.equal(amount({ ...p, gradoDiscapacidad: 33, zona: "normal" }), 14000);
-  assert.equal(amount({ ...p, gradoDiscapacidad: 65, zona: "normal" }), 8000);
+  assert.equal(amount({ ...p, gradoDiscapacidad: 65, zona: "normal" }), 7000);
+  assert.equal(
+    amount({ ...p, gradoDiscapacidad: 65, zona: "normal", fecha: "2026-12-31" }),
+    8000,
+  );
+  // 2027: rural stays 4 %, the personal 3,5 % outranks it.
+  assert.equal(amount(p), 8000);
+  assert.equal(amount({ ...p, edad: 35 }), 7000);
 });
 test("Galicia family-size formula, patrimony, independent buyers and rural deduction", () => {
   const p = home("galicia", 300000, {
@@ -527,10 +565,21 @@ test("Andalucía family disability is not a generic boolean", () => {
     nucleoFamiliarAcreditado: true,
   });
   assert.equal(amount(p), 7000);
-  assert.equal(amount({ ...p, nucleoFamiliarAcreditado: undefined }), 14000);
-  assert.equal(amount({ ...p, gradoDiscapacidadFamiliar: 32 }), 14000);
-  assert.equal(amount(home("andalucia", 150000)), 9000);
-  assert.equal(amount(home("andalucia", 150000.01)), 10500);
+  // Without the family relief, the 2027 main-home 6 % applies up to €200,000.
+  assert.equal(amount({ ...p, nucleoFamiliarAcreditado: undefined }), 12000);
+  assert.equal(amount({ ...p, gradoDiscapacidadFamiliar: 32 }), 12000);
+  const y2026 = { fecha: "2026-09-06" };
+  assert.equal(amount({ ...p, ...y2026, nucleoFamiliarAcreditado: undefined }), 14000);
+  assert.equal(amount(home("andalucia", 150000, y2026)), 9000);
+  assert.equal(amount(home("andalucia", 150000.01, y2026)), 10500);
+  // Ley 5/2026: 6,75 % general; main home ≤€200,000; families/disability ≤€300,000.
+  assert.equal(amount(home("andalucia", 200000)), 12000);
+  assert.equal(amount(home("andalucia", 200000.01)), 13500);
+  assert.equal(amount(home("andalucia", 200000, { habitual: false })), 13500);
+  assert.equal(amount(home("andalucia", 180000, { edad: 34 })), 6300);
+  assert.equal(amount({ ...p, precio: 300000, valorMercado: 300000 }), 10500);
+  assert.equal(amount({ ...p, precio: 300000.01, valorMercado: 300000.01 }), 20250);
+  assert.equal(amount({ ...home("andalucia", 200000), tipoVivienda: "Obra nueva" }, "AJD"), 2000);
 });
 test("Asturias whole-value tariff and official rural confirmation", () => {
   assert.equal(amount(home("asturias", 400000, { habitual: false })), 36000);
@@ -544,9 +593,82 @@ test("Asturias whole-value tariff and official rural confirmation", () => {
   assert.equal(amount(p), 6000);
   assert.equal(amount({ ...p, zonaOficialConfirmada: undefined }), 12000);
   assert.equal(
-    amount({ ...p, granTenedor: true, exclusionGranTenedor: false }),
+    amount({
+      ...p,
+      granTenedor: true,
+      edificioTuristico: false,
+      exclusionGranTenedor: false,
+      viviendasTrasCompra: 12,
+    }),
     30000,
   );
+});
+test("Asturias 2027: 0 % on the first €150,000 of a first home, surcharges and tourist buildings", () => {
+  const first = home("asturias", 200000, { primera: true, porcentaje: 100, viviendasTrasCompra: 1 });
+  assert.equal(amount(first), 4000);
+  assert.equal(amount({ ...first, edad: 35 }), 3000);
+  assert.equal(amount({ ...first, fecha: "2026-09-06" }), 16000);
+  assert.equal(amount(home("asturias", 300000, { primera: true, porcentaje: 100 })), 12000);
+  // Above €300,000 the relief is lost; the smoothed general scale applies.
+  assert.equal(amount(home("asturias", 300000.01, { primera: true, porcentaje: 100, viviendasTrasCompra: 1 })), 24000.01);
+  // A 49 % share does not qualify: the general 8 % applies to that share.
+  assert.equal(amount({ ...first, porcentaje: 49 }), 7840);
+  assert.equal(amount({ ...first, tipoVivienda: "Obra nueva" }, "AJD"), 600);
+  const investor = home("asturias", 200000, { habitual: false, viviendasTrasCompra: 2 });
+  assert.equal(amount(investor), 20000);
+  assert.equal(amount({ ...investor, viviendasTrasCompra: 3 }), 24000);
+  assert.equal(amount({ ...investor, viviendasTrasCompra: 4 }), 28000);
+  assert.equal(amount({ ...investor, tipoVivienda: "Obra nueva" }, "AJD"), 3000);
+  // Threshold smoothing from 2027: €300,000.01 pays €24,000.01, not €27,000.
+  assert.equal(amount(home("asturias", 300000.01, { habitual: false, viviendasTrasCompra: 1 })), 24000.01);
+  const tourist = { ...investor, viviendasTrasCompra: 12, edificioTuristico: true, exclusionGranTenedor: false };
+  assert.equal(amount({ ...tourist, zonaTensionada: false }), 50000);
+  assert.equal(amount({ ...tourist, zonaTensionada: true }), 60000);
+});
+test("Madrid 2027: under-40 4 % / 0,4 %, art. 37 smoothing and Sierra Oeste relief", () => {
+  const young = home("madrid", 300000, { edad: 39, ventaAnterior: true });
+  assert.equal(amount(young), 12000);
+  assert.equal(amount({ ...young, edad: 40 }), 18000);
+  assert.equal(amount({ ...young, fecha: "2026-09-06" }), 18000);
+  assert.equal(amount(home("madrid", 450000, { edad: 30, otraViviendaPorcentaje: 0 })), 18000);
+  assert.equal(amount(home("madrid", 450000.01, { edad: 30, otraViviendaPorcentaje: 0 })), 27000);
+  assert.equal(amount({ ...young, tipoVivienda: "Obra nueva" }, "AJD"), 1200);
+  assert.equal(amount({ ...home("madrid", 100000, { edad: 30, otraViviendaPorcentaje: 0 }), tipoVivienda: "Obra nueva" }, "AJD"), 360);
+  // Art. 37: at €120,100 the AJD is capped at €480 + €100.
+  assert.equal(amount({ ...home("madrid", 120100, { habitual: false }), tipoVivienda: "Obra nueva" }, "AJD"), 580);
+  const fire = home("madrid", 250000, {
+    habitual: false,
+    emergencia: "sierra-oeste-2026",
+    emergenciaAcreditada: true,
+    viviendaSustituida: true,
+  });
+  assert.equal(amount(fire), 0);
+  assert.equal(amount({ ...fire, fecha: "2026-07-22" }), 15000);
+  assert.equal(amount({ ...fire, precio: 300000.01, valorMercado: 300000.01 }), 18000);
+});
+test("Castilla y León 2027: 3,75 %, victims, rural 0,01 % without age limit", () => {
+  const base = home("castilla-y-leon", 200000, {
+    primera: true,
+    edad: 45,
+    rentaFamiliar: 31500,
+    familia: "ninguna",
+  });
+  assert.equal(amount(base), 16000);
+  assert.equal(amount({ ...base, edad: 35 }), 7500);
+  assert.equal(amount({ ...base, edad: 35, fecha: "2026-09-06" }), 8000);
+  assert.equal(amount({ ...base, primera: false, violenciaAcreditada: true, ventaAnterior: true, otraViviendaPorcentaje: 0 }), 7500);
+  const rural = { ...base, zona: "rural" as const, municipio: "Municipio ≤20.000", zonaOficialConfirmada: true };
+  assert.equal(amount(rural), 20);
+  assert.equal(amount({ ...rural, precio: 200000.01, valorMercado: 200000.01 }), 16000);
+  assert.equal(amount({ ...rural, fecha: "2026-09-06" }), 16000);
+});
+test("Galicia 2027 AJD: 1,2 % unless price >€350,000 or another home", () => {
+  const p = home("galicia", 300000, { habitual: false, tipoVivienda: "Obra nueva", otraViviendaPorcentaje: 0 });
+  assert.equal(amount(p, "AJD"), 3600);
+  assert.equal(amount({ ...p, fecha: "2026-09-06" }, "AJD"), 4500);
+  assert.equal(amount({ ...p, otraViviendaPorcentaje: 100 }, "AJD"), 4500);
+  assert.equal(amount({ ...p, otraViviendaPorcentaje: 100, ventaAnterior: true }, "AJD"), 3600);
+  assert.equal(amount({ ...p, precio: 350000.01, valorMercado: 350000.01 }, "AJD"), 5250);
 });
 test("Canarias uses IGIC, not IVA, and purchase AJD is 1% ordinarily", () => {
   const p = home("canarias", 250000, {

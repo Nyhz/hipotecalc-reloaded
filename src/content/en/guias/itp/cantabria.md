@@ -1,21 +1,21 @@
 ---
-title: "ITP in Cantabria 2026: rates, reductions and rebates"
-description: "How much ITP you pay when buying a resale home in Cantabria in 2026: 9% general rate, the new 7% main-residence rate and 4% and 3% rates."
+title: "ITP in Cantabria 2027: rates, reductions and rebates"
+description: "How much ITP you pay when buying a resale home in Cantabria in 2027: 9% general rate, the new 7% main-residence rate and 4% and 3% rates."
 comunidad: "Cantabria"
 tipoGeneral: "9%"
 resumen: "7% main residence up to €300,000 (May 2026 reform); 4% <40s, large and single-parent families, disability, VPO and depopulation; 3% disability ≥65%"
-updatedDate: 2026-08-23
+updatedDate: 2027-01-01
 ---
 
 Anyone buying a resale (second-hand) home in Cantabria pays the Impuesto sobre Transmisiones Patrimoniales Onerosas (ITP, in its TPO form — the Spanish property transfer tax). It is paid by the buyer and calculated on the value of the home. The general rate is 9%, but hardly any main-residence buyer pays it in full: there is a 7% rate for a main residence and 4% and 3% rates for specific groups.
 
-Very important: Cantabria has just reformed the tax. Ley de Cantabria 5/2026, de 28 de abril, on Tax and Administrative Measures for 2026 (in force since 1 May 2026), introduced two improvements for main-residence buyers: the 7% now applies to the first €300,000 of value (previously it only applied if the home was worth less than €200,000, and exceeding that meant paying 9% on the whole amount — the so-called "cliff-edge" effect), and the 4% rate for young buyers raises the age limit from under 36 to **under 40**.
+The latest reform of the tax in Cantabria is Ley de Cantabria 5/2026, de 28 de abril, on Tax and Administrative Measures for 2026 (in force since 1 May 2026), which introduced two improvements for main-residence buyers: the 7% now applies to the first €300,000 of value (previously it only applied if the home was worth less than €200,000, and exceeding that meant paying 9% on the whole amount — the so-called "cliff-edge" effect), and the 4% rate for young buyers raises the age limit from under 36 to **under 40**.
 
-Guides published before May 2026 will be out of date on those two points. This article sets out the regime in force today, checked against the consolidated text of Decreto Legislativo 62/2008 in the BOE.
+The Parliament of Cantabria rejected the 2027 budget and tax-measures law in December 2026, so the same regime stays in force in 2027. This article sets it out, checked against the consolidated text of Decreto Legislativo 62/2008 in the BOE.
 
 ## The essentials at a glance
 
-| Item | Rule in force in 2026 (since 1-5-2026) |
+| Item | Rule in force in 2027 |
 |---|---|
 | General rate (real estate) | 9% (art. 9.1 TR, D. Leg. 62/2008) |
 | Main residence | 7% up to €300,000 of value; 9% on the excess (art. 9.2, as worded by Ley 5/2026) |
@@ -38,7 +38,7 @@ Since 2022 the taxable base has been the Catastro **reference value** (valor de 
 
 The general rate for transfers of real estate is **9%** (art. 9.1 of the consolidated text approved by D. Leg. 62/2008, as worded by Ley 3/2023, in force since 2024). It applies to second homes, stand-alone garages and, in general, any purchase that does not fit a reduced rate.
 
-## Reduced rates in force in 2026
+## Reduced rates in force in 2027
 
 Common rules (arts. 9.7, 9.9 and 14 TR): the reduced rates — except that of art. 9.5 — **apply only to the first €300,000 of the property's value**; the excess is taxed at 9%. They must be **expressly claimed** in the deed (or in a correction within 3 months of the end of the self-assessment period), with certification proving the circumstances. If the requirements are later breached, the tax must be regularised within one month with late-payment interest. Registered unmarried couples are treated as spouses (disposición adicional segunda TR).
 
@@ -92,4 +92,3 @@ In Cantabria the ITPAJD is self-assessed using **modelo 601** (form 601 — not 
 - Consolidated text of the Law on Tax Measures concerning devolved taxes of Cantabria (D. Leg. 62/2008), consolidated: https://www.boe.es/buscar/act.php?id=BOCT-c-2008-90028 (arts. 9 and 14; amended by Ley de Cantabria 5/2026, de 28 de abril, BOE-A-2026-10431)
 - State TRLITPAJD (taxable base and general rules): https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
 - ACAT — Property transfers (modelo 601, deadline, documentation): https://www.agenciacantabratributaria.es/tributos/transmisiones-patrimoniales-y-actos-juridicos-documentados/transmisiones-patrimoniales
-- Ministry of Finance, «Tributación Autonómica. Medidas 2026», Chapter IV: https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf

@@ -1,19 +1,19 @@
 ---
-title: "ITP en la Región de Murcia 2026: tipos, reducciones y bonificaciones"
-description: "Cuánto ITP se paga al comprar vivienda usada en la Región de Murcia en 2026: tipo general del 7,75 % y tipo reducido del 3 % para jóvenes y colectivos."
+title: "ITP en la Región de Murcia 2027: tipos, reducciones y bonificaciones"
+description: "Cuánto ITP se paga al comprar vivienda usada en la Región de Murcia en 2027: tipo general del 7,75 % y tipo reducido del 3 % para jóvenes y colectivos."
 comunidad: "Murcia"
 tipoGeneral: "7,75 %"
 resumen: "3 % jóvenes ≤40 años, familia numerosa y discapacidad ≥65 %; 4 % VPO de régimen especial"
-updatedDate: 2026-08-23
+updatedDate: 2027-01-01
 ---
 
 Quien compra una vivienda usada en la Región de Murcia paga el Impuesto sobre Transmisiones Patrimoniales Onerosas (ITP-TPO). Es un tributo que asume el comprador y que se autoliquida con el modelo 600 ante la Agencia Tributaria de la Región de Murcia (ATRM).
 
-La novedad más reciente es la rebaja del tipo general: desde el 25 de julio de 2025 es del **7,75 %** (antes, 8 %), fijado por la Ley 3/2025, de 23 de julio, de Presupuestos para 2025. Para 2026 la Región de Murcia no ha aprobado ninguna medida nueva en tributos cedidos, según el Capítulo II del libro «Tributación Autonómica. Medidas 2026» del Ministerio de Hacienda (a 29-4-2026), así que ese 7,75 % y los tipos reducidos del 3 % y 4 % siguen vigentes hoy. Todas las cifras están contrastadas con el texto consolidado del Decreto Legislativo 1/2010 en el BOE (actualizado a 24-7-2025, que ya incorpora la Ley 3/2025) y con la sede electrónica de la CARM.
+La novedad más reciente es la rebaja del tipo general: desde el 25 de julio de 2025 es del **7,75 %** (antes, 8 %), fijado por la Ley 3/2025, de 23 de julio, de Presupuestos para 2025. La Región de Murcia no ha aprobado presupuestos ni nuevas medidas en tributos cedidos para 2027 (se prorrogan los de 2025), así que ese 7,75 % y los tipos reducidos del 3 % y 4 % siguen vigentes. Todas las cifras están contrastadas con el texto consolidado del Decreto Legislativo 1/2010 en el BOE (actualizado a 24-7-2025, que ya incorpora la Ley 3/2025) y con la sede electrónica de la CARM.
 
 ## Lo esencial en un vistazo
 
-| Concepto | Dato 2026 | Norma |
+| Concepto | Dato 2027 | Norma |
 |---|---|---|
 | Tipo general | 7,75 % | Art. 6.1 TR (D.Leg. 1/2010) |
 | VPO de régimen especial | 4 % | Art. 6.2 TR |
@@ -37,7 +37,7 @@ Desde 2022 la base imponible de los inmuebles es el **valor de referencia** de C
 
 La transmisión de inmuebles situados en la Región de Murcia, así como la constitución y cesión de derechos reales sobre ellos (salvo los de garantía), tributa al 7,75 % (art. 6.1 TR aprobado por D.Leg. 1/2010, redacción del art. 55.Catorce de la Ley 3/2025, en vigor desde el 25-7-2025). Ejemplo: una vivienda con base imponible de 150.000 € paga 11.625 €.
 
-## Tipos reducidos vigentes en 2026
+## Tipos reducidos vigentes en 2027
 
 Reglas comunes a todos los tipos reducidos (art. 9 TR): los límites de renta se refieren al **último período del IRPF cuyo plazo de declaración ya hubiera vencido** al comprar; si compran varias personas, el tipo reducido solo se aplica a la parte de quien cumple los requisitos, aunque en compras para la sociedad de gananciales se aplica al 50 % de la base cuando solo un cónyuge los cumple; y si después se incumple algún requisito (por ejemplo, no llegar a residir en la vivienda el tiempo exigido por la normativa del IRPF), hay que devolver el beneficio con intereses de demora.
 
@@ -74,4 +74,3 @@ Se presenta el **modelo 600**, telemáticamente (procedimiento 2183 de la sede e
 - Texto Refundido de la Ley del ITPAJD (RDLeg. 1/1993): https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
 - Ficha del modelo 600 en la sede electrónica de la CARM (plazo y presentación): https://sede.carm.es/web/pagina?IDCONTENIDO=2183&IDTIPO=240
 - Agencia Tributaria de la Región de Murcia: https://agenciatributaria.carm.es
-- Capítulo IV de «Tributación Autonómica. Medidas 2026» (Ministerio de Hacienda): https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf

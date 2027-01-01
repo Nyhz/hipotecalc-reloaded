@@ -166,7 +166,7 @@
         "reducedRateQuestion": "Apply the reduced 2.5% rate (Basque Country)",
         "reducedRateInfo": "For a primary residence with a built area of 120 m² or less, per the requirements of Álava, Bizkaia and Gipuzkoa.",
         "vpoQuestion": "Is it social housing (VPO)?",
-        "vpoInfo": "4% IVA requires special-regime/public-promotion VPO supplied by the developer; unclassified VPO does not establish eligibility.",
+        "vpoInfo": "4% IVA requires special-regime/public-promotion VPO, or protected housing with permanent or indefinite classification, supplied by the developer; unclassified VPO does not establish eligibility.",
         "financialInformation": "Financial Information",
         "income": "Annual income (€)",
         "incomeLabel": "IRPF taxable base (€)",
@@ -183,7 +183,7 @@
         "errorInvalidPrice": "Enter a valid price.",
         "errorNoCommunity": "Select an autonomous community.",
         "vat10Description": "VAT 10% (new construction)",
-        "vat4Description": "IVA 4%: special/public-promotion VPO supplied by developer",
+        "vat4Description": "IVA 4%: special/public-promotion VPO or permanently classified protected housing, supplied by developer",
         "examplePrice": "e.g. 250000",
         "exampleAge": "e.g. 35",
         "exampleIncome": "e.g. 32000",
@@ -307,12 +307,12 @@
   },
   "seo": {
     "home": {
-      "title": "Free Mortgage Calculator Spain | Simulate Your Mortgage 2026",
+      "title": "Free Mortgage Calculator Spain | Simulate Your Mortgage 2027",
       "description": "Free professional mortgage calculator for Spain. Simulate your monthly payment, calculate ITP by region, track Euribor rates, and compare fixed vs variable mortgages.",
       "keywords": "mortgage calculator spain, spanish mortgage calculator, calculate mortgage payment, ITP calculator, euribor, fixed mortgage, variable mortgage, buy house spain"
     },
     "mortgage": {
-      "title": "Advanced Mortgage Calculator Spain | Payment, ITP & Taxes 2026",
+      "title": "Advanced Mortgage Calculator Spain | Payment, ITP & Taxes 2027",
       "description": "Calculate your monthly mortgage payment, ITP by autonomous community, property purchase taxes, financing percentage, and total mortgage cost in Spain.",
       "keywords": "advanced mortgage calculator spain, calculate mortgage payment, ITP calculator, property transfer tax spain, mortgage simulator, fixed variable mortgage, property buying costs spain"
     },

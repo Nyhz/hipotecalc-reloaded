@@ -1,7 +1,8 @@
-// Article 107.4 TRLRHL: state maximum coefficients; under one year is prorated
-// by completed months. Municipalities may approve lower coefficients.
-const COEFFICIENTS = [0.15, 0.15, 0.14, 0.14, 0.16, 0.18, 0.19, 0.2, 0.19, 0.15, 0.12,
-  0.1, 0.09, 0.09, 0.09, 0.09, 0.1, 0.13, 0.17, 0.23, 0.4]
+// Article 107.4 TRLRHL: state maximum coefficients set by RDL 29/2026, art. 10,
+// in force since 1 December 2026; under one year is prorated by completed months.
+// Municipalities may approve lower coefficients.
+const COEFFICIENTS = [0.17, 0.16, 0.16, 0.17, 0.17, 0.19, 0.21, 0.23, 0.24, 0.25, 0.22,
+  0.18, 0.14, 0.12, 0.11, 0.11, 0.11, 0.11, 0.13, 0.2, 0.3]
 
 export interface PlusvaliaInput {
   precioCompra: string

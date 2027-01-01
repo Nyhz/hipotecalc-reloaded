@@ -10,25 +10,26 @@ const guias = (await getCollection('itpEn')).sort((a, b) =>
   a.data.comunidad.localeCompare(b.data.comunidad, 'es')
 );
 
-const title = 'ITP property transfer tax by Spanish region 2026: full guide | Hipotecalc';
+const title = 'ITP property transfer tax by Spanish region 2027: full guide | Hipotecalc';
 const description =
-  'How much ITP transfer tax you pay when buying a resale home in each Spanish region in 2026: general rates, reductions and reliefs, verified against official sources.';
+  'How much ITP transfer tax you pay when buying a resale home in each Spanish region in 2027: general rates, reductions and reliefs, verified against official sources.';
 
 const nombre = (guia: (typeof guias)[number]) =>
   guia.id === 'ceuta-melilla' ? 'Ceuta and Melilla' : regionNameEn(guia.data.comunidad);
 
 // The rate cell comes from frontmatter (tipoGeneral), which the regional
 // pages also use; these nuances apply only to the comparison table: the 2.5%
-// primary-residence and 6% >5-homes rates in the Basque Country, and
+// / 1.75% primary-residence rates and the scale by number of homes in the
+// Basque Country (foral norms of December 2026), and
 // Catalonia's 20% for large holders (Decreto ley 5/2025, since 27-6-2025).
 const TIPO_TABLA: Record<string, string> = {
-  'basque-country': '4% homes; 2.5% primary residence; 6% if >5 homes (7% general)',
+  'basque-country': '4% homes; 2.5% primary residence (1.75% under 36); 5–10% with 3 or more homes (7% general)',
   'catalonia': '10–13% scale (20% large holders)',
 };
 ---
 <Layout title={title} description={description} pageType="legal"
-  ogImage="https://www.hipotecalc.com/img/itp-map-spain-by-region-2026.png"
-  ogImageAlt="Map of Spain with the effective ITP transfer tax by region in 2026 on a €200,000 resale home: from 3% in Ceuta and Melilla to 10% in Catalonia">
+  ogImage="https://www.hipotecalc.com/img/itp-map-spain-by-region-2027.png"
+  ogImageAlt="Map of Spain with the effective ITP transfer tax by region in 2027 on a €200,000 resale home: from 2% in Asturias (first home) to 10% in Catalonia">
   <PageTracking client:load pagePath="/en/itp" pageTitle={title} />
 
   <Breadcrumbs items={[
@@ -39,14 +40,15 @@ const TIPO_TABLA: Record<string, string> = {
 
   <div class="w-full max-w-5xl mx-auto py-10">
     <header class="text-center mb-10">
-      <span class="eyebrow">ITP guide · Spain 2026</span>
+      <span class="eyebrow">ITP guide · Spain 2027</span>
       <h1 class="font-heading text-3xl md:text-4xl lg:text-[44px] font-semibold tracking-[-1px] text-ink mt-4 mb-4">
         The ITP transfer tax in every Spanish region
       </h1>
       <p class="text-ink-soft max-w-3xl mx-auto text-base md:text-lg">
         The ITP (Impuesto de Transmisiones Patrimoniales) is the biggest cost when
         buying a resale home in Spain, and every region sets its own rates and
-        reliefs: from an effective 3% in Ceuta and Melilla to 13% in the top
+        reliefs: from 0% on the first €150,000 of a first home in Asturias or 3% in
+        Navarre, Ceuta and Melilla to 13% in the top
         brackets of Catalonia or the Balearic Islands, with a 20% maximum that
         Catalonia has applied to large holders of housing since June 2025. Pick
         your region for the current rates, verified against official sources.
@@ -57,10 +59,10 @@ const TIPO_TABLA: Record<string, string> = {
       <picture>
         <source
           type="image/webp"
-          srcset="/img/itp-map-spain-by-region-2026-800.webp 800w, /img/itp-map-spain-by-region-2026-1200.webp 1200w, /img/itp-map-spain-by-region-2026-1800.webp 1800w"
+          srcset="/img/itp-map-spain-by-region-2027-800.webp 800w, /img/itp-map-spain-by-region-2027-1200.webp 1200w, /img/itp-map-spain-by-region-2027-1800.webp 1800w"
           sizes="(min-width: 896px) 864px, 100vw"
         />
-        <img src="/img/itp-map-spain-by-region-2026.png" alt="Map of Spain with the effective ITP transfer tax by region in 2026 on a €200,000 resale home: from 3% in Ceuta and Melilla to 10% in Catalonia" width="1800" height="1238" loading="eager" fetchpriority="high" decoding="async" class="w-full h-auto rounded-lg" />
+        <img src="/img/itp-map-spain-by-region-2027.png" alt="Map of Spain with the effective ITP transfer tax by region in 2027 on a €200,000 resale home: from 2% in Asturias (first home) to 10% in Catalonia" width="1800" height="1238" loading="eager" fetchpriority="high" decoding="async" class="w-full h-auto rounded-lg" />
       </picture>
     </figure>
 
@@ -85,7 +87,7 @@ const TIPO_TABLA: Record<string, string> = {
         <thead>
           <tr class="border-b border-line font-data text-[11px] uppercase tracking-wide text-ink-soft">
             <th class="text-left py-3 px-3">Territory</th>
-            <th class="text-left py-3 px-3">General rate 2026</th>
+            <th class="text-left py-3 px-3">General rate 2027</th>
             <th class="text-left py-3 px-3 hidden md:table-cell">Main reductions and reliefs</th>
             <th class="text-right py-3 px-3">Guide</th>
           </tr>
@@ -109,8 +111,8 @@ const TIPO_TABLA: Record<string, string> = {
 
     <p class="text-xs text-ink-soft mb-12 max-w-3xl">
       Indicative table compiled from the consolidated texts in the BOE, regional
-      gazettes and the Spanish Ministry of Finance's "Tributación Autonómica.
-      Medidas 2026". Every relief has detailed requirements (income limits, wealth,
+      and foral gazettes (including the 2027 budget and tax-measure laws) and the
+      Spanish Ministry of Finance's "Tributación Autonómica". Every relief has detailed requirements (income limits, wealth,
       surface area, occupancy periods…) explained in each region's guide with its
       legal citation.
     </p>
@@ -128,12 +130,12 @@ const TIPO_TABLA: Record<string, string> = {
         answer: "Since 2022, on the cadastral reference value or the purchase price if higher. Paying a price below the reference value does not reduce the tax. Navarre and the Basque Country apply their own foral valuation rules."
       },
       {
-        question: "Which region has the lowest ITP in 2026?",
-        answer: "Among common-regime regions, Madrid applies the lowest general rate (6%), followed by the Canary Islands (6.5%). In Ceuta and Melilla the effective rate is 3% thanks to the 50% state relief, and in the Basque Country homes are taxed at 4% — with 2.5% for a qualifying primary residence (up to 120 m² built, among other requirements) and 6% for buyers who already own more than five homes."
+        question: "Which region has the lowest ITP in 2027?",
+        answer: "Among common-regime regions, Madrid applies the lowest general rate (6%), followed by the Canary Islands (6.5%) and Andalusia (6.75%). For a main home, from 2027 Asturias charges no ITP on the first €150,000 of a first home (worth up to €300,000), Madrid applies 4% to under-40s and Navarre 3% (2% in municipalities at risk of depopulation) up to €250,000, or €350,000 in stressed zones; in Ceuta and Melilla the effective rate is 3% thanks to the 50% state relief, and in the Basque Country homes are taxed at 4%, with 2.5% for a qualifying primary residence (up to 120 m² built, among other requirements), 1.75% if the buyer is also under 36 and a scale of up to 10% for buyers who end up owning three or more homes."
       },
       {
         question: "Do new-build homes pay ITP?",
-        answer: "No. On the mainland and in the Balearics, the first sale of a new home is subject to 10% VAT (4% for special-regime subsidised housing) plus stamp duty (AJD). In the Canary Islands and in Ceuta and Melilla VAT does not apply: new homes pay the IGIC and the IPSI, respectively. The ITP only applies to resale homes."
+        answer: "No. On the mainland and in the Balearics, the first sale of a new home is subject to 10% VAT (4% for special-regime or public-promotion subsidised housing, or protected housing with permanent classification) plus stamp duty (AJD). In the Canary Islands and in Ceuta and Melilla VAT does not apply: new homes pay the IGIC and the IPSI, respectively. The ITP only applies to resale homes."
       }
     ]}
   />

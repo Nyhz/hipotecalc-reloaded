@@ -1,19 +1,19 @@
 ---
-title: "ITP in Catalonia 2026: rate scale, reductions and rebates"
-description: "How much ITP you pay when buying a resale home in Catalonia in 2026: a 10% to 13% scale, a 5% rate for young buyers and other groups, and 20% for large holders."
+title: "ITP in Catalonia 2027: rate scale, reductions and rebates"
+description: "How much ITP you pay when buying a resale home in Catalonia in 2027: a 10% to 13% scale, a 5% rate for young buyers and other groups, and 20% for large holders."
 comunidad: "Cataluña"
 tipoGeneral: "10–13% scale"
 resumen: "Bracketed scale from 10% to 13% (20% large holders); 5% young buyers ≤35, large and single-parent families, disability and victims; 7% VPO; 4/3% rural"
-updatedDate: 2026-09-06
+updatedDate: 2027-01-01
 ---
 
 If you buy a second-hand home in Catalonia, the tax you will pay is not IVA but the Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados in its Transmisiones Patrimoniales Onerosas modality (ITP-TPO, the property transfer tax). It is always paid by the buyer and administered by the Agència Tributària de Catalunya (ATC, the Catalan tax agency).
 
-Catalonia overhauled this tax in 2025. Decreto ley 5/2025, de 25 de marzo (DOGC núm. 9379, de 26-3-2025), ratified by Resolución 201/XV del Parlamento de Cataluña, de 7 de mayo de 2025, replaced the old 10%-11% rate with a bracketed scale from 10% to 13%, created an increased 20% rate for large holders and purchases of entire buildings, expanded the reduced rates and abolished the 70% rebate for real estate companies (abolition in force since 27 March 2025). The remaining measures have been in force since 27 June 2025 and are incorporated into libro sexto of the Código tributario de Cataluña (Decreto legislativo 1/2024). On top of that, since August 2025 there has been a special regime for rural municipalities (Ley 8/2025). Everything that follows is the regime in force 6 September 2026.
+Catalonia overhauled this tax in 2025. Decreto ley 5/2025, de 25 de marzo (DOGC núm. 9379, de 26-3-2025), ratified by Resolución 201/XV del Parlamento de Cataluña, de 7 de mayo de 2025, replaced the old 10%-11% rate with a bracketed scale from 10% to 13%, created an increased 20% rate for large holders and purchases of entire buildings, expanded the reduced rates and abolished the 70% rebate for real estate companies (abolition in force since 27 March 2025). The remaining measures have been in force since 27 June 2025 and are incorporated into libro sexto of the Código tributario de Cataluña (Decreto legislativo 1/2024). On top of that, since August 2025 there has been a special regime for rural municipalities (Ley 8/2025), and Ley 11/2026, de 9 de julio, on tax measures (in force since 14-7-2026), refined the definition of a large holder. With no 2027 budget (the 2026 one is extended with no tax measures), everything that follows is the regime in force on 1 January 2027.
 
 ## The essentials at a glance
 
-| Item | Regime in force in 2026 |
+| Item | Regime in force in 2027 |
 |---|---|
 | General rate | Bracketed scale: 10% - 11% - 12% - 13% depending on the property value (art. 641-1.1 libro sexto) |
 | Protected housing (VPO) | 7% (art. 641-1.2) |
@@ -45,10 +45,10 @@ Examples: on a €250,000 home you pay €25,000 (10%); on a €700,000 home, �
 
 ## Increased rates: 20% for large holders and entire buildings
 
-- **Large holder: 20%** on transfers of homes (including a storage room and up to two parking spaces acquired together) when the buyer, whether an individual or a company, is a large holder: owner of more than 10 residential properties — or more than 1,500 m² of built residential floor space — in Catalonia, or holder of 5 or more urban residential properties in a stressed residential market area (garages and storage rooms do not count). Social housing developers, non-profit entities providing housing to vulnerable people, and purchases of a registered office or workplace are excluded (art. 641-1.5, introduced by Decreto ley 5/2025).
-- **Entire residential building: 20%** for any buyer, with one exception designed for families: it does not apply if the acquirer is an individual, the building has a maximum of 4 homes and all of them will be the primary residence of the buyer and of relatives up to the second degree (art. 641-1.6).
+- **Large holder: 20%** on transfers of homes (including a storage room and up to two parking spaces acquired together) when the buyer, whether an individual or a company, is a large holder: owner of more than 10 **urban** residential properties — or more than 1,500 m² of built residential floor space — in Catalonia, or holder of 5 or more urban residential properties in municipalities declared stressed residential markets, even if they belong to different stressed zones (garages and storage rooms do not count). Since 14-7-2026 (Ley 11/2026) only urban properties count — not farmhouses on rural land — and homes in the two stressed zones are added together. The buyer's own main residence is not counted. Excluded are social housing developers, non-profit entities providing housing to vulnerable people, purchases of a registered office or workplace (art. 641-1.5) and, under the ATC's criterion (DGTJ Resolution 3/2025, as amended by 2/2026), the purchase of a home the large holder will use as their main residence for at least three years.
+- **Entire residential building: 20%** for any buyer, with one exception designed for families: it does not apply if the acquirer is an individual, the building has a maximum of 4 homes and all of them will be the primary residence of the buyer and of relatives up to the second degree (art. 641-1.6). If the building is bought in stages, each partial return at the general scale is provisional and, within a month of the last purchase, complementary returns at 20% must be filed.
 
-## Reduced rates in force in 2026
+## Reduced rates in force in 2027
 
 In all the following cases, the income cap is measured the same way: the **sum of the general and savings taxable bases minus the personal and family allowance** on the last IRPF return cannot exceed €36,000.
 
@@ -78,7 +78,7 @@ In all the following cases, the income cap is measured the same way: the **sum o
 ### Primary residence in a rural municipality: 4% (3% in special-attention municipalities)
 - A temporary measure under Ley 8/2025, de 30 de julio, del Estatuto de los municipios rurales (in force since 20-8-2025, until 16 July 2029 according to the ATC). It requires being a member of a family unit with children up to 16 years old schooled in the rural municipality (or an affiliated school; not required for children up to 3) and income not exceeding €36,000 (art. 62). There is a variant for buying and **renovating** homes built before 1-1-1970, also at 4%/3%, with the same income cap for the taxpayer (art. 63). These are provisional rates conditional on meeting the requirements.
 
-The [ATC rate guidance](https://atc.gencat.cat/ca/tributs/itpajd/tpo/tarifes-tipus/) specifies the end date; it is not four years from the date the law was published. The current municipality list is Resolution PRE/415/2026. In Artesa de Segre and Tremp, check the listed locality: the designation does not automatically cover the entire municipality. Rehabilitation requires qualifying structural works costing more than 25% of the relevant value excluding land, completion within two years and the subsequent statutory occupation/residence periods.
+The [ATC rate guidance](https://atc.gencat.cat/ca/tributs/itpajd/tpo/tarifes-tipus/) specifies the end date; it is not four years from the date the law was published. The list of rural municipalities is in Resolution PRE/415/2026 and, since 29-9-2026, it is extended with the municipalities of the special rural-municipality regime listed in Resolution PRE/3375/2026. In Artesa de Segre and Tremp, check the listed locality: the designation does not automatically cover the entire municipality. Rehabilitation requires qualifying structural works costing more than 25% of the relevant value excluding land, completion within two years and the subsequent statutory occupation/residence periods.
 
 ## Rebates and deductions on the tax due
 
@@ -98,4 +98,4 @@ Self-assessed using the ATC's **modelo 600**, online or in person by appointment
 - Ley 8/2025, de 30 de julio, del Estatuto de los municipios rurales (consolidated): https://www.boe.es/buscar/act.php?id=BOE-A-2025-16833
 - TRLITPAJD (state, consolidated): https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
 - ITPAJD at the Agència Tributària de Catalunya: https://atc.gencat.cat/ca/tributs/itpajd/ and the modelo 600 procedure: https://atc.gencat.cat/ca/tributs/itpajd/tpo/tramit-tpo/
-- Capítulo IV "Tributación Autonómica. Medidas 2026" (Ministerio de Hacienda): https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf
+- Ley 11/2026, de 9 de julio, on tax, financial, administrative and public-sector measures (art. 37, large holders): https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24007

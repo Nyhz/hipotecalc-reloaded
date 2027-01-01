@@ -1,10 +1,10 @@
 ---
-title: "ITP in Navarre 2026: regional (foral) rates, reductions and exemptions"
-description: "How much ITP you pay when buying a resale home in Navarre in 2026: foral regime with a 6% rate, 5% reduced rate for families and a VPO exemption."
+title: "ITP in Navarre 2027: regional (foral) rates, reductions and exemptions"
+description: "How much ITP you pay when buying a resale home in Navarre in 2027: 6% general rate, new 3% rate for a main residence (2% in municipalities at risk of depopulation) and a VPO exemption."
 comunidad: "Navarra"
 tipoGeneral: "6%"
-resumen: "5% for family units with 2+ children (first €180,304); 4% in municipalities at risk of depopulation; VPO exemption"
-updatedDate: 2026-08-23
+resumen: "3% main residence ≤€250,000 (≤€350,000 in stressed zones); 2% in municipalities at risk of depopulation; VPO exemption"
+updatedDate: 2027-01-01
 ---
 
 If you are going to buy a **resale** home in Navarre, the tax you will pay is not IVA (Spanish VAT) but the **ITP (Impuesto sobre Transmisiones Patrimoniales Onerosas, the property transfer tax; ITP-TPO)**. And in Navarre this tax has an important peculiarity: the Comunidad Foral (the chartered community of Navarre) does not apply the state rules or those of the "common regime" regions, but its **own foral (regional charter) regime**, based on the Convenio Económico between the State and Navarre (Ley 28/1990). When the property is located in Navarre, the right to levy the tax belongs to the Comunidad Foral (art. 38 of the Convenio Económico), and it is paid to the **Hacienda Foral de Navarra** (Navarre's regional tax authority).
@@ -13,13 +13,16 @@ The tax is governed by the **Texto Refundido del Impuesto sobre Transmisiones Pa
 
 The tax is always paid by the **buyer**, and it accrues on the day the act or contract takes place (art. 37 of the Texto Refundido), i.e. as a general rule, the day of the deed.
 
+From **1 January 2027**, **Ley Foral 22/2026, de 23 de diciembre**, amending various taxes and other tax measures (BON no. 263 of 31-12-2026), halves the tax on a main residence: **3%** in general and **2%** in municipalities at risk of depopulation, and raises the rate for buyers who already own several homes.
+
 ## The essentials at a glance
 
-| Item | Rule in Navarre (2026) |
+| Item | Rule in Navarre (2027) |
 |---|---|
 | General rate for real estate (including housing with no special requirements) | **6%** (art. 8.1.a TR) |
-| Housing: family unit with two or more children | **5%** on the first €180,304 of the base; the excess at 6% (art. 8.1.b.1º TR) |
-| Main residence in a municipality at risk of depopulation | **4%** (art. 8.1.b.2º TR) |
+| Main residence acquired in full ownership (≤€250,000; ≤€350,000 in a stressed zone) | **3%** (art. 8.1.b TR, as worded by Ley Foral 22/2026) |
+| Main residence in a municipality at risk of depopulation | **2%** (art. 8.1.b TR) |
+| Buyers who already own 3 homes / 4 to 8 / 9 or more | **8% / 10% / 15%** |
 | Taxable base | **Real value** of the asset (art. 7.1 TR); the state cadastral reference value does not apply |
 | Who pays | The buyer |
 | Form | **600** (self-assessment; form 605 is for AJD) |
@@ -37,29 +40,33 @@ In Navarre the taxable base is, as a general rule, **the real value of the asset
 
 In other words: the starting point is the declared value (normally the price), but the Hacienda Foral **may review the value** and issue an assessment if it estimates a higher one. Unlike in the common territory, in Navarre **the state Cadastre reference value rule** introduced by Ley 11/2021 for the rest of Spain **does not apply**: the foral Texto Refundido keeps the concept of real value subject to administrative review.
 
-## Tax rates in force in 2026
+## Tax rates in force in 2027
 
 The rates applicable to the purchase of a resale home are in **art. 8.1 of the Texto Refundido** (DFL 129/1999):
 
-**General rate: 6%.** It applies to transfers of real estate and, therefore, to home purchases that do not meet the requirements of the reduced rates.
+**General rate: 6%.** It applies to transfers of real estate and, therefore, to home purchases that do not meet the requirements of the reduced rates (for example, a second home or a main residence above the value cap).
 
-**5% rate (housing, families with two or more children).** Transfers of homes, including their inseparable ancillary elements, are taxed at 5% if **all** of these conditions are met (art. 8.1.b.1º TR):
+**3% rate (main residence).** From 1-1-2027, buying your main residence is taxed at 3% if **all** of these conditions are met (art. 8.1.b TR, as worded by Ley Foral 22/2026):
 
-- The acquirer is part of a **family unit that includes two or more children** (as defined for family units in Navarre's IRPF (personal income tax)).
-- **Full ownership** of the home is acquired (the consolidation of ownership previously split into usufruct and bare ownership does not qualify).
-- The home is to be used as the **family unit's habitual residence**.
-- **No member** of the family unit owns, at the time of purchase, another home in Navarre in a share exceeding 25%.
+- The home is to be the buyer's **main residence**.
+- **Full ownership** of the home is acquired (consolidating ownership previously split into usufruct and bare ownership does not count).
+- The buyer does **not hold full ownership of more than 35% of another home**.
+- The home's value does not exceed **€250,000**, or **€350,000** in a municipality declared a stressed residential market.
 
-The 5% applies to a **maximum taxable base of €180,304**, once per family unit and per home; the excess is taxed at the general 6% rate. Example: a €200,000 home that meets the requirements: €180,304 at 5% (€9,015.20) + €19,696 at 6% (€1,181.76) = **€10,196.96**, compared with €12,000 at the general rate.
+Example: a €200,000 main residence that meets the requirements: 200,000 × 3% = **€6,000**, compared with €12,000 at the general rate.
 
-**4% rate (municipalities at risk of depopulation).** It applies when the home is to be the buyer's **main residence** and is located in a municipality declared **at risk of depopulation** by foral order of the department responsible for Local Administration, with full ownership being acquired (art. 8.1.b.2º TR).
+**2% rate (municipalities at risk of depopulation).** On the same conditions, the rate is 2% when the home is in a municipality declared **at risk of depopulation** by foral order of the department responsible for local government.
+
+**Owners of several homes.** Buyers who already own several homes pay more than the general rate: **8%** if they already own three, **10%** from four to eight and **15%** from nine; the law also grades the rate by accumulated residential floor area.
+
+Until 31-12-2026 there was no 3% rate: family units with two or more children paid 5% on the first €180,304 (the excess at 6%) and a main residence in a municipality at risk of depopulation paid 4%. The 5% family rate disappears in 2027, as those families now benefit from the 3% or 2% rates.
 
 ## Rebates, deductions and exemptions
 
 In Navarre **there is no general rebate on the tax due** for buying a used main residence: the benefit is delivered through the reduced rates above. It is worth knowing, however:
 
 - **VPO (vivienda de protección oficial, subsidised housing):** the **first inter vivos transfer** of ownership of a VPO is exempt, provided it takes place **within six years** of its definitive classification (art. 35.I.B TR). Older VPO are governed by disposición transitoria segunda of the TR.
-- **New for 2026:** Ley Foral 17/2025, de 22 de diciembre, has introduced an **exemption for certain taxable events related to collaborative housing arrangements for the elderly** covered by Decreto Foral 92/2020.
+- Since 2026, Ley Foral 17/2025, de 22 de diciembre, exempts **certain taxable events related to collaborative housing arrangements for the elderly** covered by Decreto Foral 92/2020.
 - If you apply a tax benefit and later **breach its requirements**, you must regularise by self-assessment **within two months** of the breach, with late-payment interest (art. 44 bis TR, introduced with effect from 2025).
 
 ## How to pay: form and deadline
@@ -69,6 +76,7 @@ The tax is self-assessed with the **Hacienda Foral de Navarra** (arts. 42 y 43 T
 ## Applicable legislation (official links)
 
 - Texto Refundido of Navarre's ITPyAJD, approved by **Decreto Foral Legislativo 129/1999, de 26 de abril** (Lexnavarra, consolidated text): http://www.lexnavarra.navarra.es/detalle.asp?r=28044
+- **Ley Foral 22/2026, de 23 de diciembre**, amending various taxes and other tax measures for 2027 (BON no. 263 of 31-12-2026): https://bon.navarra.es/es/boletin/-/sumario/2026/263
 - **Ley Foral 17/2025, de 22 de diciembre**, amending various taxes (measures for 2026): http://www.lexnavarra.navarra.es/detalle.asp?r=58373
 - **Convenio Económico between the State and Navarre** (Ley 28/1990, de 26 de diciembre; art. 38): https://www.boe.es/buscar/act.php?id=BOE-A-1990-31117
 - Procedure sheet (forms 600 and 605) of the **Hacienda Foral de Navarra**: https://www.navarra.es/es/tramites/on/-/line/impuesto-sobre-transmisiones-patrimoniales-y-actos-juridicos-documentados-modelo-600-y-605

@@ -1,7 +1,7 @@
 ---
 title: "Buying property in Spain: every tax you'll pay, explained"
 description: "The taxes when buying property in Spain: ITP by region on resale homes, 10% VAT plus AJD on new builds, who pays the plusvalía, and what it all adds up to."
-updatedDate: 2026-09-06
+updatedDate: 2027-01-01
 calculadora: itp
 faq:
   - question: "What taxes do you pay when buying a property in Spain?"
@@ -27,14 +27,15 @@ a transfer tax whose rate each of Spain's 17 autonomous communities sets (in
 Ceuta and Melilla the state rules apply, with a 50% relief). The spread is
 enormous:
 
-| Region (examples) | General rate 2026 |
+| Region (examples) | General rate 2027 |
 |---|---|
 | Ceuta and Melilla | 6% with a 50% relief → **3% effective** |
 | Basque Country | **4%** (homes) |
+| Navarre | **6%** (3% on a qualifying main home from 2027) |
 | Madrid | **6%** |
 | Canary Islands | **6.5%** |
-| Andalusia | **7%** |
-| Valencian Community | **9%** (11% above €1M; 10% before 1-6-2026) |
+| Andalusia | **6.75%** (7% until 31-12-2026) |
+| Valencian Community | **9%** (11% above €1M) |
 | Catalonia | **10-13%** (progressive brackets) |
 | Balearics | **8-13%** (progressive brackets) |
 
@@ -53,7 +54,7 @@ Country apply their own foral valuation rules.
 
 Buying from a developer, you don't pay ITP. Instead:
 
-- **VAT (IVA) at 10%** of the price (4% for qualifying special-regime/public-promotion VPO supplied by its developer;
+- **VAT (IVA) at 10%** of the price (4% for qualifying special-regime/public-promotion VPO, or protected housing with permanent classification, supplied by its developer;
   in the Canary Islands the local IGIC applies instead, and in Ceuta and
   Melilla the IPSI).
 - **AJD stamp duty** on the purchase deed, with rates, reliefs and exemptions set by the applicable law. It is not always within 0.5–1.5% and is separate from the lender’s mortgage-loan AJD.

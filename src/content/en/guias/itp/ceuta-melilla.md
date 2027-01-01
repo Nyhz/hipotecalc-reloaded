@@ -1,10 +1,10 @@
 ---
-title: "ITP in Ceuta and Melilla 2026: 50% rebate and a 3% effective rate"
-description: "How much ITP you pay when buying a resale home in Ceuta and Melilla in 2026: 6% state rate with a 50% rebate, an effective 3%."
+title: "ITP in Ceuta and Melilla 2027: 50% rebate and a 3% effective rate"
+description: "How much ITP you pay when buying a resale home in Ceuta and Melilla in 2027: 6% state rate with a 50% rebate, an effective 3%."
 comunidad: "Ceuta"
 tipoGeneral: "6% with a 50% rebate → 3% effective"
 resumen: "50% rebate on the tax due (art. 57 bis TRLITPAJD); 6% state rate, filed with the AEAT"
-updatedDate: 2026-09-06
+updatedDate: 2027-01-01
 ---
 
 Ceuta and Melilla are not autonomous communities but **cities with a Statute of Autonomy**, and that difference has a direct tax consequence: **they have no power to approve their own rates** for the ITP (Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, the property transfer tax; ITPyAJD). When buying a **resale home** in either city, the **state rules** apply in full: the Texto Refundido approved by Real Decreto Legislativo 1/1993, de 24 de septiembre (TRLITPAJD).
@@ -15,7 +15,7 @@ As in the rest of the country, ITP-TPO is paid by the **buyer**, and it applies 
 
 ## The essentials at a glance
 
-| Item | Rule in Ceuta and Melilla (2026) |
+| Item | Rule in Ceuta and Melilla (2027) |
 |---|---|
 | Legislation | State: RDLeg 1/1993 (TRLITPAJD) and its implementing regulation (RD 828/1995) |
 | Tax rate on real estate | **6%** (art. 11.1.a TRLITPAJD, the default state rate) |
@@ -39,7 +39,7 @@ Since the state rules apply, the **reference value** rule applies too (art. 10 T
 
 The reference value can only be challenged by appealing the assessment or by requesting a correction of the self-assessment; in that procedure, the Cadastre issues a mandatory and binding report (art. 10, apartados 3 y 4, TRLITPAJD).
 
-## Tax rates in force in 2026
+## Tax rates in force in 2027
 
 Art. 11.1.a) of the TRLITPAJD provides that transfers of real estate are taxed at the rate approved by the autonomous community and, **failing that, at 6%**. Ceuta and Melilla are not autonomous communities and no regional rate exists, so the purchase of a resale home is taxed at **6%** on the taxable base.
 

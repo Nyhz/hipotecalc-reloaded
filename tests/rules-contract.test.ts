@@ -40,6 +40,7 @@ function fixture(id: string, region: string, date: string): Purchase {
     ventaAnterior: true,
     proteccion: "general",
     calificacionVigente: true,
+    calificacionPermanente: true,
     entregaPromotor: true,
     financiacionPublica: true,
     ayudaPublicaAdquisicion: true,
@@ -83,7 +84,14 @@ function fixture(id: string, region: string, date: string): Purchase {
     if (id.includes("rural-" + zone)) input.zona = zone;
   if (id.includes("gran-tenedor") || id.endsWith("agravado"))
     input.granTenedor = true;
+  // Catalonia: the ATC excludes a large holder buying their own main residence.
+  if (id === "cataluna-itp-agravado") input.habitual = false;
   if (id.includes("titular6")) input.numeroViviendas = 6;
+  const scale = /-escala-(\d+)$/.exec(id) ?? /-varias-viviendas-(\d+)-/.exec(id);
+  if (scale) input.viviendasTrasCompra = Number(scale[1]);
+  if (id.includes("edificio-turistico")) input.edificioTuristico = true;
+  if (id.includes("tensionada")) input.zonaTensionada = true;
+  if (id.includes("sierra-oeste")) input.emergencia = "sierra-oeste-2026";
   for (const territory of ["alava", "bizkaia", "gipuzkoa"] as const)
     if (id.includes(territory)) input.territorioForal = territory;
   if (id.includes("borrascas")) input.emergencia = "borrascas-2026";
@@ -117,7 +125,9 @@ for (const rule of RULES)
       const wiped: Context = {
         ...c,
         input: missing,
-        valor: req.id === "tope-canario" ? 300000 : c.valor,
+        valor: ["tope-canario", "valor-navarra-2027"].includes(req.id)
+          ? 300000
+          : c.valor,
         share: req.fields.includes("porcentaje") ? 0 : c.share,
       };
       assert.notEqual(
@@ -170,4 +180,7 @@ test("Maps consume the same motor, including each foral territory", () => {
   assert.equal(data.rows["castilla-la-mancha"].amount, 12000);
   assert.equal(data.rows.baleares.amount, 8000);
   assert.equal(data.rows.galicia.amount, 14000);
+  assert.equal(data.rows.andalucia.amount, 12000);
+  assert.equal(data.rows.navarra.amount, 6000);
+  assert.equal(data.rows.extremadura.amount, 14000);
 });

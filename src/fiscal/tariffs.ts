@@ -6,6 +6,12 @@ export const bands = (
   kind: "progressive" | "whole-value",
   rows: [number | null, number][],
 ): Tariff => ({ kind, bands: rows.map(([upTo, rate]) => ({ upTo, rate })) });
+/** Whole-value scale whose threshold jumps are capped (“error de salto”). */
+export const smoothBands = (rows: [number | null, number][]): Tariff => ({
+  kind: "whole-value",
+  bands: rows.map(([upTo, rate]) => ({ upTo, rate })),
+  smooth: true,
+});
 export const partial = (
   limit: number,
   rate: number,
@@ -46,6 +52,24 @@ export function assess(
         "Tipo sobre toda la base",
         "Rate on the entire base",
       );
+    const index = tariff.bands.indexOf(band);
+    const previous = tariff.bands[index - 1];
+    if (tariff.smooth && previous?.upTo != null && steps[0]) {
+      // The bill just above a threshold may not exceed the bill at the threshold
+      // plus the amount by which the base exceeds it.
+      const capped =
+        (previous.upTo * previous.rate) / 100 + (base - previous.upTo);
+      const excess = money(((base * band.rate) / 100 - capped) * share);
+      if (excess > 0)
+        steps.push({
+          label: text(
+            "Reducción por salto de tramo",
+            "Threshold-jump reduction",
+          ),
+          base: money(base * share),
+          amount: -excess,
+        });
+    }
   } else if (tariff.kind === "partial") {
     add(Math.min(base, tariff.limit), tariff.rate);
     add(Math.max(0, money(base - tariff.limit)), tariff.excessRate, 2);

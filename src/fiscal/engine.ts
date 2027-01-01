@@ -61,11 +61,27 @@ export function calculatePurchaseTaxes(raw: Purchase): TaxResult {
       "El motor cubre devengos desde el 01/01/2026. Consulta la normativa histórica para fechas anteriores.",
       "This engine covers purchases from 1 January 2026. Earlier dates require historical legislation.",
     );
-  if (input.fecha > REVIEWED)
+  if (input.fecha > REVIEWED) {
+    const [y, m, d] = REVIEWED.split("-");
+    const months = [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December",
+    ];
     note(
-      "Fecha posterior a la revisión normativa: simulación con las normas verificadas a 06/09/2026, sujeta a cambios.",
-      "Date after the legal review: simulation using rules verified on 6 September 2026, subject to change.",
+      `Fecha posterior a la revisión normativa: simulación con las normas verificadas a ${d}/${m}/${y}, sujeta a cambios.`,
+      `Date after the legal review: simulation using rules verified on ${Number(d)} ${months[Number(m) - 1]} ${y}, subject to change.`,
     );
+  }
   if (!["Segunda mano", "Obra nueva"].includes(input.tipoVivienda))
     return invalid(
       "Selecciona vivienda usada o primera entrega de obra nueva.",
@@ -360,11 +376,24 @@ export function calculatePurchaseTaxes(raw: Purchase): TaxResult {
       "No se ha podido acreditar la exención VPO del art. 45.I.B.12: revisa la calificación definitiva y, en su caso, su equivalencia con los parámetros estatales.",
       "The art. 45.I.B.12 VPO exemption could not be established: check definitive classification and, where relevant, equivalence to national parameters.",
     );
-  if (input.comunidad === "pais-vasco" && input.numeroViviendas === undefined)
-    note(
-      "Sin número de viviendas previas: el 4 % es provisional. Si ya eres titular de más de cinco viviendas en más del 50 %, puede proceder el 6 %, salvo beneficio aplicable.",
-      "Previous home count is missing: 4% is provisional. Owning more than five homes at over 50% may trigger 6%, unless a qualifying relief applies.",
+  if (input.comunidad === "pais-vasco") {
+    const scale = applicableRules("pais-vasco", "ITP", input.fecha).some(
+      (r) =>
+        r.id.includes("-escala-") &&
+        (!input.territorioForal ||
+          r.id.includes(`-${input.territorioForal}-escala-`)),
     );
+    if (scale && input.viviendasTrasCompra === undefined)
+      note(
+        "Sin número de viviendas tras la compra: el 4 % es provisional. Si con esta compra pasas a ser titular de tres o más viviendas (sumando tus porcentajes), se aplica la escala foral (hasta el 10 % en Álava y Gipuzkoa y el 7 % en Bizkaia), salvo tipo reducido aplicable.",
+        "Home count after the purchase is missing: 4% is provisional. If this purchase takes you to three or more homes (adding your ownership shares), the foral scale applies (up to 10% in Álava and Gipuzkoa and 7% in Bizkaia), unless a reduced rate applies.",
+      );
+    else if (!scale && input.numeroViviendas === undefined)
+      note(
+        "Sin número de viviendas previas: el 4 % es provisional. Si ya eres titular de más de cinco viviendas en más del 50 %, puede proceder el 6 %, salvo beneficio aplicable.",
+        "Previous home count is missing: 4% is provisional. Owning more than five homes at over 50% may trigger 6%, unless a qualifying relief applies.",
+      );
+  }
   if (
     input.comunidad === "baleares" &&
     ["vpl", "precio-tasado-balear"].includes(input.proteccion ?? "") &&

@@ -1,21 +1,21 @@
 ---
-title: "ITP en Castilla-La Mancha 2026: tipos, reducciones y bonificaciones"
-description: "Cuánto ITP se paga al comprar vivienda usada en Castilla-La Mancha en 2026: tipo general del 9 % y los nuevos tipos del 6 %, 5 % y 3 % desde marzo."
+title: "ITP en Castilla-La Mancha 2027: tipos, reducciones y bonificaciones"
+description: "Cuánto ITP se paga al comprar vivienda usada en Castilla-La Mancha en 2027: tipo general del 9 % y tipos reducidos del 6 %, 5 % y 3 % para la primera vivienda habitual."
 comunidad: "Castilla-La Mancha"
 tipoGeneral: "9 %"
-resumen: "Desde marzo de 2026: 6 % primera vivienda ≤240.000 €; 3 % menores de 36; 5 % familias numerosas, monoparentales y discapacidad; 5/4/3 % en zonas despobladas"
-updatedDate: 2026-09-06
+resumen: "6 % primera vivienda ≤240.000 €; 3 % menores de 36; 5 % familias numerosas, monoparentales y discapacidad; 5/4/3 % en zonas despobladas"
+updatedDate: 2027-01-01
 ---
 
-Quien compra una vivienda de segunda mano en Castilla-La Mancha paga, como comprador, el Impuesto sobre Transmisiones Patrimoniales Onerosas (ITP-TPO). El tipo general es del 9 %, uno de los más altos de España, pero 2026 ha traído una rebaja importante para la primera vivienda habitual: la Ley 1/2026, de 26 de marzo, de Medidas Administrativas y Tributarias (DOCM núm. 61, de 30 de marzo de 2026), en vigor para devengos desde el **31 de marzo de 2026**, elevó el límite de valor de la vivienda de 180.000 a 240.000 euros, simplificó los requisitos y creó un tipo del 3 % para menores de 36 años.
+Quien compra una vivienda de segunda mano en Castilla-La Mancha paga, como comprador, el Impuesto sobre Transmisiones Patrimoniales Onerosas (ITP-TPO). El tipo general es del 9 %, uno de los más altos de España, pero la primera vivienda habitual tiene tipos muy reducidos: la Ley 1/2026, de 26 de marzo, de Medidas Administrativas y Tributarias (DOCM núm. 61, de 30 de marzo de 2026) elevó el límite de valor de la vivienda de 180.000 a 240.000 euros, simplificó los requisitos y creó un tipo del 3 % para menores de 36 años. La Ley 10/2026, de 3 de diciembre, de Medidas Tributarias, Administrativas y de Simplificación (DOCM núm. 236, de 10-12-2026) hizo estas medidas **retroactivas**: se aplican a todas las compras devengadas desde el **1 de enero de 2026** (disposición adicional única).
 
 La regulación autonómica está en la Ley 8/2013, de 21 de noviembre, de Medidas Tributarias de Castilla-La Mancha (arts. 19 a 27). Ojo con una particularidad de esta comunidad: casi todos los tipos reducidos de vivienda exigen que la compra se financie en más de un 50 % con hipoteca sobre el propio inmueble.
 
-Importante para operaciones firmadas entre el 1 de enero y el 30 de marzo de 2026: se les aplican los límites anteriores (180.000 € y tipo del 5 % para jóvenes), porque la reforma solo rige para devengos desde el 31 de marzo de 2026.
+Si compraste entre el 1 de enero y el 30 de marzo de 2026 y autoliquidaste con las reglas antiguas (límite de 180.000 € o 5 % para jóvenes), puedes pedir la rectificación de tu autoliquidación y la devolución de lo pagado de más ante la Delegación Provincial de Hacienda de la provincia donde está la vivienda (Ley 10/2026, disposición adicional única, apartado 2).
 
 ## Lo esencial en un vistazo
 
-| Concepto | Dato 2026 (devengos desde 31-3-2026) | Norma |
+| Concepto | Dato 2027 | Norma |
 |---|---|---|
 | Tipo general (vivienda usada) | 9 % | Art. 19.1 Ley 8/2013 |
 | Primera vivienda habitual (valor ≤ 240.000 €) | 6 % | Art. 19.2 Ley 8/2013 (redacción Ley 1/2026) |
@@ -40,9 +40,9 @@ La base imponible es, conforme al artículo 10 del Texto Refundido estatal del i
 
 A las transmisiones de inmuebles y a la constitución y cesión de derechos reales sobre ellos (salvo garantía) se aplica con carácter general el **9 %** (art. 19.1 Ley 8/2013, redacción de la Ley 3/2016, en vigor desde el 1 de junio de 2016). Ejemplo: base imponible de 150.000 € → cuota de 13.500 €.
 
-## Tipos reducidos vigentes en 2026
+## Tipos reducidos vigentes en 2027
 
-Requisitos comunes a los tres tipos siguientes (arts. 19.2, 19.6 y 19.9, redacción Ley 1/2026):
+Requisitos comunes a los tres tipos siguientes (arts. 19.2, 19.6 y 19.9, redacción Ley 1/2026, aplicables desde el 1-1-2026):
 
 - Debe ser la **primera** vivienda habitual del sujeto pasivo (concepto de vivienda habitual del IRPF, art. 22 Ley 8/2013).
 - Valor de la vivienda no superior a **240.000 €**.
@@ -60,7 +60,7 @@ Si la vivienda está en un municipio de las zonas definidas en los arts. 12 y 13
 
 ### Menores de 36 años: 3 %
 
-Novedad de 2026: tipo del **3 %** para la primera vivienda habitual cuando el sujeto pasivo sea menor de 36 años, con los requisitos comunes (art. 19.9 Ley 8/2013, añadido por la Ley 1/2026, en vigor desde el 31-3-2026; antes estos compradores tributaban al 5 %). Ejemplo: vivienda de 150.000 € → 4.500 € en lugar de 13.500 €.
+Tipo del **3 %** para la primera vivienda habitual cuando el sujeto pasivo sea menor de 36 años, con los requisitos comunes (art. 19.9 Ley 8/2013, añadido por la Ley 1/2026 y aplicable a devengos desde el 1-1-2026 por la Ley 10/2026; antes estos compradores tributaban al 5 %). Si la vivienda está en una zona de intensa despoblación, este 3 % es mejor que el 4 % rural. Ejemplo: vivienda de 150.000 € → 4.500 € en lugar de 13.500 €.
 
 ### Discapacidad ≥ 65 %, familia numerosa o familia monoparental: 5 %
 
@@ -69,7 +69,7 @@ Tipo del **5 %** para la primera vivienda habitual cuando el sujeto pasivo tenga
 ### Otros tipos reducidos (interés menor para el particular)
 
 - **5 %** para empresas inmobiliarias (adaptación del PGC del sector) que compren viviendas para revenderlas en 3 años en operación sujeta a TPO; excluidas las subastas judiciales (art. 19.7).
-- **6 %** para promesas y opciones de compra en arrendamientos de vivienda protegida por menores de 36 años (art. 19.3).
+- **6 %** para promesas y opciones de compra en arrendamientos de vivienda protegida por menores de 36 años (art. 19.3; desde el 11-12-2026 el contrato ya no tiene que consignar la fecha de nacimiento del adquirente, Ley 10/2026).
 
 ## Bonificaciones y deducciones de la cuota
 
@@ -77,7 +77,7 @@ Para el comprador particular de vivienda **no existe** en Castilla-La Mancha una
 
 ## Fechas, valoración y AJD de la compraventa
 
-La calculadora distingue los devengos anteriores y posteriores al 31 de marzo de 2026. Antes, el límite de primera vivienda era 180.000 €, el ITP para jóvenes era del 5 %, la hipoteca no podía superar el valor declarado y el valor de la vivienda debía cubrir la tasación. Desde la reforma, el límite es 240.000 € y el ITP para menores de 36 es del 3 %. La financiación debe superar estrictamente el 50 %: exactamente el 50 % no cumple.
+Desde el 1 de enero de 2026 (por la retroactividad de la Ley 10/2026) el límite es 240.000 €, el ITP para menores de 36 es del 3 % y el requisito de valoración es más sencillo: el valor declarado debe ser igual o superior al valor de referencia o, si no lo hay, a la tasación. Desaparecen las exigencias anteriores de que la hipoteca no superase el valor declarado y de que el valor cubriese la tasación. La financiación debe superar estrictamente el 50 %: exactamente el 50 % no cumple.
 
 En primera vivienda habitual nueva elegible, el AJD de adquisición es del 0,75 %; 0,50 % para discapacidad/familia numerosa o monoparental; 0,25 % para menores de 36; y 0,50 % / 0,25 % / 0,15 % en zonas oficiales de riesgo/intensa/extrema despoblación. Se mantienen los demás requisitos de financiación, valoración y primera vivienda (arts. 21–22, reformados por la [Ley 1/2026](https://www.boe.es/ccaa/docm/2026/061/q10660-10683.pdf)). El AJD general de compra sigue en el 1,50 %; una exención de VPO acreditada se trata por separado y tiene prioridad.
 
@@ -87,9 +87,10 @@ Autoliquidación con el **modelo 600** y plazo de **un mes contado desde la fech
 
 ## Normativa aplicable (enlaces oficiales)
 
-- Ley 8/2013, de Medidas Tributarias de Castilla-La Mancha, consolidada en BOE: https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368 (a fecha de este artículo, la consolidación del BOE aún no incorpora los cambios de la Ley 1/2026 en los arts. 19 y 21)
+- Ley 8/2013, de Medidas Tributarias de Castilla-La Mancha, consolidada en BOE: https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368
 - Ley 1/2026, de 26 de marzo (DOCM núm. 61, de 30-3-2026, edición en BOE): https://www.boe.es/ccaa/docm/2026/061/q10660-10683.pdf
+- Ley 10/2026, de 3 de diciembre, de Medidas Tributarias, Administrativas y de Simplificación (DOCM núm. 236, de 10-12-2026): https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/10/pdf/2026_8805.pdf&tipo=rutaDocm
+- Portal Tributario: beneficios fiscales en el ITPAJD y su aplicación retroactiva: https://portaltributario.jccm.es/informacion-tributaria/beneficios-fiscales-en-el-impuesto-sobre-transmisiones-patrimoniales-y-actos
 - Aviso oficial de entrada en vigor (Portal Tributario): https://portaltributario.jccm.es/avisos/entrada-en-vigor-de-la-ley-12026-de-26-de-marzo-de-medidas-administrativas-y-tributarias-de
 - TRLITPAJD (estatal), consolidado: https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
 - Página de TPO del Portal Tributario de CLM (plazo, modelo 600, presentación): https://portaltributario.jccm.es/informacion-tributaria/transmisiones-patrimoniales-onerosas-0
-- Capítulo IV, "Tributación Autonómica. Medidas 2026" (Ministerio de Hacienda): https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf

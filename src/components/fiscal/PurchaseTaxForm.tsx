@@ -39,6 +39,7 @@ const NUMBER_FIELDS = new Set<Field>([
   "superficieAnterior",
   "parcela",
   "numeroViviendas",
+  "viviendasTrasCompra",
   "porcentaje",
   "costeRehabilitacion",
   "valorSinSuelo",
@@ -95,6 +96,11 @@ const CHOICES: Partial<Record<Field, [string, string, string][]>> = {
     ["dana", "DANA 2024", "DANA 2024"],
     ["campanar", "Incendio de Campanar", "Campanar fire"],
     ["borrascas-2026", "Borrascas de Andalucía 2026", "Andalusia storms 2026"],
+    [
+      "sierra-oeste-2026",
+      "Incendios de la Sierra Oeste de Madrid 2026",
+      "Sierra Oeste (Madrid) fires 2026",
+    ],
   ],
 };
 const LABELS: Partial<Record<Field, [string, string]>> = {
@@ -200,6 +206,14 @@ const LABELS: Partial<Record<Field, [string, string]>> = {
     "Viviendas en las que ya posees más del 50 %",
     "Homes in which you already own more than 50%",
   ],
+  viviendasTrasCompra: [
+    "Viviendas de las que serás titular tras esta compra, incluida esta",
+    "Homes you will own after this purchase, including this one",
+  ],
+  zonaTensionada: [
+    "¿Municipio declarado zona de mercado residencial tensionado?",
+    "Municipality declared a stressed residential market?",
+  ],
   emergencia: [
     "Supuesto extraordinario (solo si te afecta)",
     "Extraordinary event (only if it affects you)",
@@ -235,6 +249,7 @@ const PROPERTY = new Set<Field>([
   "isla",
   "proteccion",
   "calificacionVigente",
+  "calificacionPermanente",
   "entregaPromotor",
   "granTenedor",
   "edificioEntero",
@@ -601,6 +616,18 @@ export default function PurchaseTaxForm({
                 : "¿Dispones de la calificación oficial vigente?",
             )}
           {value.tipoVivienda === "Obra nueva" &&
+            indirect === "IVA" &&
+            value.proteccion &&
+            !["libre", "vpl", "precio-tasado-balear"].includes(
+              value.proteccion,
+            ) &&
+            control(
+              "calificacionPermanente",
+              en
+                ? "Permanent or indefinite protected-housing classification?"
+                : "¿Calificación de protección permanente o indefinida?",
+            )}
+          {value.tipoVivienda === "Obra nueva" &&
             control(
               "entregaPromotor",
               en
@@ -608,7 +635,15 @@ export default function PurchaseTaxForm({
                 : "¿Entrega realizada por el promotor?",
             )}
           {fields
-            .filter((f) => !(region === "pais-vasco" && f === "numeroViviendas"))
+            .filter(
+              (f) =>
+                !(
+                  (region === "pais-vasco" &&
+                    ["numeroViviendas", "viviendasTrasCompra"].includes(f)) ||
+                  (region === "asturias" &&
+                    ["viviendasTrasCompra", "zonaTensionada"].includes(f))
+                ),
+            )
             .filter((f) => !PRIMARY.includes(f))
             .filter((f) => {
               const protectedField = [
@@ -702,7 +737,7 @@ export default function PurchaseTaxForm({
           </p>
         )}
       </details>
-      {["andalucia", "comunidad-valenciana"].includes(region) && (
+      {["andalucia", "comunidad-valenciana", "madrid"].includes(region) && (
         <details className="border-t border-line pt-4">
           <summary className="cursor-pointer">
             {en
@@ -723,7 +758,17 @@ export default function PurchaseTaxForm({
                         : "Borrascas de Andalucía 2026",
                     ],
                   ]
-                : [
+                : region === "madrid"
+                  ? [
+                      ["ninguna", en ? "None" : "Ninguno"],
+                      [
+                        "sierra-oeste-2026",
+                        en
+                          ? "Sierra Oeste fires 2026"
+                          : "Incendios de la Sierra Oeste 2026",
+                      ],
+                    ]
+                  : [
                     ["ninguna", en ? "None" : "Ninguno"],
                     ["dana", "DANA 2024"],
                     ["campanar", "Campanar"],
@@ -845,7 +890,11 @@ export default function PurchaseTaxForm({
           </summary>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-3">
             {region === "pais-vasco"
-              ? control("numeroViviendas")
+              ? control(
+                  reqs.some((r) => r.fields.includes("viviendasTrasCompra"))
+                    ? "viviendasTrasCompra"
+                    : "numeroViviendas",
+                )
               : control(
                   "granTenedor",
                   en
@@ -860,12 +909,19 @@ export default function PurchaseTaxForm({
                   : "¿Adquieres un edificio entero de viviendas?",
               )}
             {region === "asturias" &&
+              reqs.some((r) => r.fields.includes("viviendasTrasCompra")) &&
+              control("viviendasTrasCompra")}
+            {region === "asturias" &&
               control(
                 "edificioTuristico",
                 en
                   ? "Residential building for tourist use under art. 31 bis?"
                   : "¿Edificio con destino turístico en el supuesto del art. 31 bis?",
               )}
+            {region === "asturias" &&
+              value.edificioTuristico === true &&
+              reqs.some((r) => r.fields.includes("zonaTensionada")) &&
+              control("zonaTensionada")}
             {control(
               "exclusionGranTenedor",
               en

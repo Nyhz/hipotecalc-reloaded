@@ -1,19 +1,19 @@
 ---
-title: "ITP en Galicia 2026: tipos, reducciones y bonificaciones"
-description: "Cuánto ITP se paga al comprar vivienda usada en Galicia en 2026: 8 % general, 7 % vivienda habitual, 3 % reducido y deducción total en el rural."
+title: "ITP en Galicia 2027: tipos, reducciones y bonificaciones"
+description: "Cuánto ITP se paga al comprar vivienda usada en Galicia en 2027: 8 % general, 7 % vivienda habitual, 3 % reducido y deducción total en el rural."
 comunidad: "Galicia"
 tipoGeneral: "8 %"
 resumen: "7 % vivienda habitual; 3 % menores de 36, familias numerosas y monoparentales, discapacidad ≥65 % y víctimas; deducción 100 % en parroquias poco pobladas"
-updatedDate: 2026-09-06
+updatedDate: 2027-01-01
 ---
 
 Si vas a comprar una vivienda de segunda mano en Galicia, el impuesto que marcará tu presupuesto es el Impuesto sobre Transmisiones Patrimoniales Onerosas (ITP, modalidad TPO). Lo paga siempre el comprador y se calcula sobre el valor de la vivienda, no sobre lo que cueste la hipoteca.
 
-Galicia aplica desde 2024 un tipo general del 8 % (antes, el 10 %), con tipos reducidos del 7 % para la vivienda habitual y del 3 % para menores de 36 años, familias numerosas, familias monoparentales, personas con discapacidad y víctimas de violencia de género. La Ley 5/2025, de 23 de diciembre, de medidas fiscales y administrativas, en vigor desde el 1 de enero de 2026, elevó los límites de patrimonio de 200.000 a 240.000 euros, añadió límites de precio y creó nuevos supuestos. Y hay un extra poco habitual: si perteneces a uno de esos colectivos y compras en una parroquia calificada como zona poco poblada, una deducción del 100 % de la cuota puede dejar tu ITP en cero.
+Galicia aplica desde 2024 un tipo general del 8 % (antes, el 10 %), con tipos reducidos del 7 % para la vivienda habitual y del 3 % para menores de 36 años, familias numerosas, familias monoparentales, personas con discapacidad y víctimas de violencia de género. La Ley 5/2025, de 23 de diciembre, de medidas fiscales y administrativas, en vigor desde el 1 de enero de 2026, elevó los límites de patrimonio de 200.000 a 240.000 euros, añadió límites de precio y creó nuevos supuestos. Y hay un extra poco habitual: si perteneces a uno de esos colectivos y compras en una parroquia calificada como zona poco poblada, una deducción del 100 % de la cuota puede dejar tu ITP en cero. Para 2027, la Lei 8/2026, de 28 de decembro, de medidas fiscais e administrativas (DOG núm. 250, de 31-12-2026) mantiene los tipos del ITP, baja el AJD general de la vivienda nueva del 1,5 % al 1,2 % y deja de exigir la inscripción en el registro a las familias monoparentales.
 
 ## Lo esencial en un vistazo
 
-| Concepto | Regla vigente en 2026 |
+| Concepto | Regla vigente en 2027 |
 |---|---|
 | Tipo general (inmuebles) | 8 % (art. 14.Uno TR, D. Leg. 1/2011) |
 | Vivienda habitual | 7 %, con límites de precio y patrimonio de 240.000 € (art. 14.Dos) |
@@ -35,7 +35,7 @@ Desde 2022 la base imponible es el **valor de referencia** de Catastro en la fec
 
 El tipo general para la transmisión de inmuebles en Galicia es del **8 %** (art. 14.Uno del Texto Refundido aprobado por Decreto Legislativo 1/2011, redacción de la Ley 10/2023, en vigor desde 2024). Es el tipo que se aplica, por ejemplo, a segundas residencias, plazas de garaje sueltas o compras que no cumplan los requisitos de los tipos reducidos.
 
-## Tipos reducidos vigentes en 2026
+## Tipos reducidos vigentes en 2027
 
 Regla común: si compran varias personas y no todas cumplen los requisitos, el tipo reducido se aplica solo a la parte proporcional de quienes sí los cumplen. El patrimonio se valora según las reglas del Impuesto sobre el Patrimonio a la fecha de compra, incluyendo la vivienda adquirida por su valor de adquisición; si tienes otra vivienda, su valor no computa si la vendes en 2 años y destinas el importe a pagar la nueva (justificante ante la oficina gestora en 1 mes desde la venta).
 
@@ -56,9 +56,9 @@ Regla común: si compran varias personas y no todas cumplen los requisitos, el t
 - Ni el precio ni la suma del patrimonio de todos los miembros de la familia puede superar **400.000 €**, más 50.000 € por cada miembro que exceda del mínimo para ser familia numerosa.
 - Destino de vivienda habitual de la familia, en escritura pública.
 
-### Familias monoparentales: 3 % (nuevo en 2026)
+### Familias monoparentales: 3 % (desde 2026)
 (art. 14.Diez TR, introducido por la Ley 5/2025)
-- Inscripción en el Registro de Familias Monoparentales Gallegas y certificado del órgano competente en materia de familia.
+- Ser familia monoparental conforme al art. 13 de la Ley 3/2011, acreditada con el certificado del órgano competente en materia de familia. Desde el 1-1-2027 ya no se exige la inscripción en el Registro de Familias Monoparentales (Lei 8/2026).
 - Ni precio ni patrimonio de los miembros de la familia por encima de 240.000 € + 30.000 € por miembro adicional.
 - Vivienda habitual de la familia, en escritura pública.
 
@@ -82,7 +82,7 @@ Regla común: si compran varias personas y no todas cumplen los requisitos, el t
 - Obras de rehabilitación según el art. 20.Uno.22.ºB de la Ley del IVA; el inmueble debe quedar con uso de vivienda.
 - La escritura debe indicar la rehabilitación inmediata; las obras deben acabar en menos de 36 meses desde el pago del impuesto, y en los 30 días posteriores al término de ese plazo de 36 meses hay que presentar la licencia de obras, las facturas desglosadas y la justificación del uso de vivienda.
 
-### Contratos de vitalicio: 4 % (nuevo en 2026)
+### Contratos de vitalicio: 4 % (desde 2026)
 (art. 14.Once TR): transmisión de una vivienda a cambio de alimentos (vitalicio del derecho civil gallego), con límite de valor y patrimonio de 240.000 € (más 30.000 € por miembro adicional de la unidad familiar) y requisitos acumulativos sobre la persona alimentista: tener 65 años o más, discapacidad ≥ 33 % y necesitar ayuda de terceras personas, sin ser usuaria de residencia de mayores.
 
 Galicia no tiene un tipo especial para la compra de viviendas por empresas inmobiliarias destinadas a reventa.
@@ -95,7 +95,7 @@ Galicia no tiene un tipo especial para la compra de viviendas por empresas inmob
 
 ## AJD de compra, deducción rural y varios compradores
 
-En obra nueva, la calculadora separa IVA y AJD de adquisición: normalmente 1,50 %, o 1 % para vivienda habitual elegible; 0,50 % para jóvenes, familias numerosas, monoparentales, discapacidad o violencia de género que cumplan su supuesto. Los requisitos son los del art. 15, no una casilla genérica de familia. El art. 17.Ocho extiende la deducción rural del 100 % a adquisiciones elegibles en las parroquias de la lista oficial, incluidas las familias monoparentales en 2026.
+En obra nueva, la calculadora separa IVA y AJD de adquisición. Desde el 1-1-2027 el tipo general del AJD es del **1,2 %**, pero sigue siendo del 1,5 % si el precio supera 350.000 €, si el comprador ya tiene el pleno dominio o un derecho de uso sobre otra vivienda (salvo que esté alquilada, sea una cuota heredada o no esté disponible, o que la venda en los 2 años siguientes destinando el importe a esta compra) o si el promotor no traslada la rebaja al precio (art. 15.Un TR, redacción de la Lei 8/2026). Los tipos reducidos no cambian: 1 % para vivienda habitual elegible y 0,50 % para jóvenes, familias numerosas, monoparentales, discapacidad o violencia de género que cumplan su supuesto. Los requisitos son los del art. 15, no una casilla genérica de familia. El art. 17.Ocho extiende la deducción rural del 100 % a adquisiciones elegibles en las parroquias de la lista oficial, incluidas las familias monoparentales, y desde 2027 la primera transmisión de una vivienda protegida no exenta tiene una deducción del 100 % del AJD (art. 17.Dezaseis).
 
 Si solo un comprador cumple, el beneficio se aplica a su parte cuando la norma lo permite. Por ejemplo, en una vivienda usada de 300.000 €, un comprador monoparental elegible que adquiere el 50 % al 3 % y otro que adquiere el 50 % como segunda residencia al 8 % pagan 4.500 € + 12.000 € = 16.500 €. Cada perfil tiene respuestas separadas sobre familia, patrimonio y acreditación; los datos que faltan de uno no se heredan del otro.
 
@@ -108,4 +108,4 @@ El impuesto se autoliquida con el **modelo 600**, por vía telemática (Oficina 
 - Texto Refundido de tributos cedidos de Galicia (D. Leg. 1/2011), consolidado: https://www.boe.es/buscar/act.php?id=BOE-A-2011-18161 (arts. 14 y 16; última reforma por Ley 5/2025, BOE-A-2026-3385)
 - TRLITPAJD estatal (base imponible y reglas generales): https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
 - ATRIGA — Transmisiones patrimoniales onerosas (modelo 600, plazo, presentación): https://www.atriga.gal/es_ES/transmisiones-patrimoniales-onerosas
-- Ministerio de Hacienda, «Tributación Autonómica. Medidas 2026», Capítulo IV: https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf
+- Lei 8/2026, do 28 de decembro, de medidas fiscais e administrativas (DOG núm. 250, de 31-12-2026): https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioC3B0-231226-0002_gl.pdf

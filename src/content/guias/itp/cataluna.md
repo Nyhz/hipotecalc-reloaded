@@ -1,19 +1,19 @@
 ---
-title: "ITP en Cataluña 2026: tarifa, reducciones y bonificaciones"
+title: "ITP en Cataluña 2027: tarifa, reducciones y bonificaciones"
 description: "Calcula tu ITP exacto en Cataluña: pon el precio y te decimos lo que pagas, con la tarifa del 10 al 13 % y los tipos reducidos para jóvenes y familias ya aplicados."
 comunidad: "Cataluña"
 tipoGeneral: "Tarifa 10–13 %"
 resumen: "Tarifa por tramos del 10 al 13 % (20 % grandes tenedores); 5 % jóvenes ≤35, familias numerosas y monoparentales, discapacidad y víctimas; 7 % VPO; 4/3 % rural"
-updatedDate: 2026-09-06
+updatedDate: 2027-01-01
 ---
 
 Si compras una vivienda de segunda mano en Cataluña, el impuesto que pagarás no es el IVA, sino el Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados en su modalidad de Transmisiones Patrimoniales Onerosas (ITP-TPO). Lo paga siempre el comprador y lo gestiona la Agència Tributària de Catalunya (ATC).
 
-Cataluña reformó a fondo este impuesto en 2025. El Decreto ley 5/2025, de 25 de marzo (DOGC núm. 9379, de 26-3-2025), convalidado por la Resolución 201/XV del Parlamento de Cataluña, de 7 de mayo de 2025, sustituyó el antiguo tipo del 10 %-11 % por una tarifa por tramos del 10 % al 13 %, creó un tipo agravado del 20 % para grandes tenedores y compras de edificios enteros, amplió los tipos reducidos y suprimió la bonificación del 70 % de las empresas inmobiliarias (supresión en vigor desde el 27 de marzo de 2025). El resto de medidas está en vigor desde el 27 de junio de 2025 y se integra en el libro sexto del Código tributario de Cataluña (Decreto legislativo 1/2024). A ello se sumó, desde agosto de 2025, un régimen especial para municipios rurales (Ley 8/2025). Todo lo que sigue es el régimen vigente 6 de septiembre de 2026.
+Cataluña reformó a fondo este impuesto en 2025. El Decreto ley 5/2025, de 25 de marzo (DOGC núm. 9379, de 26-3-2025), convalidado por la Resolución 201/XV del Parlamento de Cataluña, de 7 de mayo de 2025, sustituyó el antiguo tipo del 10 %-11 % por una tarifa por tramos del 10 % al 13 %, creó un tipo agravado del 20 % para grandes tenedores y compras de edificios enteros, amplió los tipos reducidos y suprimió la bonificación del 70 % de las empresas inmobiliarias (supresión en vigor desde el 27 de marzo de 2025). El resto de medidas está en vigor desde el 27 de junio de 2025 y se integra en el libro sexto del Código tributario de Cataluña (Decreto legislativo 1/2024). A ello se sumó, desde agosto de 2025, un régimen especial para municipios rurales (Ley 8/2025), y la Ley 11/2026, de 9 de julio, de medidas fiscales (en vigor desde el 14-7-2026), precisó la definición de gran tenedor. Sin presupuestos para 2027 (se prorrogan los de 2026 sin medidas tributarias), todo lo que sigue es el régimen vigente a 1 de enero de 2027.
 
 ## Lo esencial en un vistazo
 
-| Concepto | Régimen vigente en 2026 |
+| Concepto | Régimen vigente en 2027 |
 |---|---|
 | Tipo general | Tarifa por tramos: 10 % - 11 % - 12 % - 13 % según el valor del inmueble (art. 641-1.1 libro sexto) |
 | Vivienda protegida (VPO) | 7 % (art. 641-1.2) |
@@ -45,10 +45,10 @@ Ejemplos: por una vivienda de 250.000 € se pagan 25.000 € (10 %); por una de
 
 ## Tipos agravados: el 20 % para grandes tenedores y edificios enteros
 
-- **Gran tenedor: 20 %** en la transmisión de viviendas (incluye trastero y hasta dos plazas de aparcamiento adquiridos conjuntamente) cuando el comprador, persona física o jurídica, es gran tenedor: propietario de más de 10 inmuebles de uso residencial —o más de 1.500 m² construidos residenciales— en Cataluña, o titular de 5 o más inmuebles urbanos residenciales en zona de mercado residencial tensionado (garajes y trasteros no computan). Se excluyen los promotores sociales, las entidades sin ánimo de lucro que proveen vivienda a personas vulnerables y la compra de la sede social o centro de trabajo (art. 641-1.5, introducido por el Decreto ley 5/2025).
-- **Edificio entero de viviendas: 20 %** para cualquier comprador, con una excepción pensada para familias: no se aplica si el adquirente es persona física, el edificio tiene un máximo de 4 viviendas y todas ellas van a ser vivienda habitual del comprador y de familiares hasta el segundo grado (art. 641-1.6).
+- **Gran tenedor: 20 %** en la transmisión de viviendas (incluye trastero y hasta dos plazas de aparcamiento adquiridos conjuntamente) cuando el comprador, persona física o jurídica, es gran tenedor: propietario de más de 10 inmuebles **urbanos** de uso residencial —o de más de 1.500 m² construidos residenciales— en Cataluña, o titular de 5 o más inmuebles urbanos residenciales situados en municipios declarados de mercado residencial tensionado, aunque pertenezcan a zonas tensionadas distintas (garajes y trasteros no computan). Desde el 14-7-2026 (Ley 11/2026) solo cuentan los inmuebles urbanos —no las masías en suelo rústico— y se suman los de las dos zonas tensionadas. La vivienda habitual del comprador no computa. Se excluyen los promotores sociales, las entidades sin ánimo de lucro que proveen vivienda a personas vulnerables, la compra de la sede social o centro de trabajo (art. 641-1.5) y, según el criterio de la ATC (Resolución DGTJ 3/2025, modificada por la 2/2026), la compra de la vivienda que el gran tenedor va a destinar a su residencia habitual durante al menos tres años.
+- **Edificio entero de viviendas: 20 %** para cualquier comprador, con una excepción pensada para familias: no se aplica si el adquirente es persona física, el edificio tiene un máximo de 4 viviendas y todas ellas van a ser vivienda habitual del comprador y de familiares hasta el segundo grado (art. 641-1.6). Si el edificio se compra por fases, cada autoliquidación parcial con la tarifa general es provisional y, en el mes siguiente a la última compra, hay que presentar complementarias al 20 %.
 
-## Tipos reducidos vigentes en 2026
+## Tipos reducidos vigentes en 2027
 
 En todos los casos siguientes, el límite de renta se mide igual: la **suma de las bases imponibles general y del ahorro menos el mínimo personal y familiar** de la última declaración de IRPF no puede exceder de 36.000 €.
 
@@ -78,7 +78,7 @@ En todos los casos siguientes, el límite de renta se mide igual: la **suma de l
 ### Vivienda habitual en municipio rural: 4 % (3 % en municipios de atención especial)
 - Medida temporal de la Ley 8/2025, de 30 de julio, del Estatuto de los municipios rurales (en vigor desde el 20-8-2025, hasta el 16-7-2029 según la ATC). Requiere ser miembro de una unidad familiar con hijos de hasta 16 años escolarizados en el municipio rural (o centro adscrito; no se exige para los menores de hasta 3 años) y renta no superior a 36.000 € (art. 62). Existe una variante para comprar y **rehabilitar** vivienda construida antes del 1-1-1970, también al 4 %/3 %, con el mismo límite de renta del contribuyente (art. 63). Son tipos provisionales condicionados al cumplimiento de los requisitos.
 
-La [guía de tarifas de la ATC](https://atc.gencat.cat/ca/tributs/itpajd/tpo/tarifes-tipus/) concreta esa fecha final: no son cuatro años desde la publicación de la ley. La lista municipal vigente es la Resolución PRE/415/2026. En Artesa de Segre y Tremp debe comprobarse el núcleo incluido, sin dar por elegible todo el municipio. La rehabilitación exige obras estructurales cualificadas por más del 25 % del valor correspondiente sin suelo, finalización en dos años y cumplimiento posterior de los plazos de ocupación y residencia.
+La [guía de tarifas de la ATC](https://atc.gencat.cat/ca/tributs/itpajd/tpo/tarifes-tipus/) concreta esa fecha final: no son cuatro años desde la publicación de la ley. La lista de municipios rurales está en la Resolución PRE/415/2026 y, desde el 29-9-2026, se amplía con los municipios del régimen especial de municipios rurales que recoge la Resolución PRE/3375/2026. En Artesa de Segre y Tremp debe comprobarse el núcleo incluido, sin dar por elegible todo el municipio. La rehabilitación exige obras estructurales cualificadas por más del 25 % del valor correspondiente sin suelo, finalización en dos años y cumplimiento posterior de los plazos de ocupación y residencia.
 
 ## Bonificaciones y deducciones de la cuota
 
@@ -98,4 +98,4 @@ Se autoliquida con el **modelo 600** de la ATC, por vía telemática o presencia
 - Ley 8/2025, de 30 de julio, del Estatuto de los municipios rurales (consolidada): https://www.boe.es/buscar/act.php?id=BOE-A-2025-16833
 - TRLITPAJD (estatal, consolidado): https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
 - ITPAJD en la Agència Tributària de Catalunya: https://atc.gencat.cat/ca/tributs/itpajd/ y trámite modelo 600: https://atc.gencat.cat/ca/tributs/itpajd/tpo/tramit-tpo/
-- Capítulo IV "Tributación Autonómica. Medidas 2026" (Ministerio de Hacienda): https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf
+- Ley 11/2026, de 9 de julio, de medidas fiscales, financieras, administrativas y del sector público (art. 37, gran tenedor): https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24007

@@ -114,6 +114,8 @@ export interface Purchase extends Buyer {
   isla?: "mallorca" | "menorca" | "eivissa" | "formentera";
   proteccion?: Protection;
   calificacionVigente?: boolean;
+  /** Protected home subject to permanent or indefinite classification (IVA 4 % since 01/12/2026). */
+  calificacionPermanente?: boolean;
   entregaPromotor?: boolean;
   plenoDominioSinConsolidacion?: boolean;
   financiacionPublica?: boolean;
@@ -153,7 +155,16 @@ export interface Purchase extends Buyer {
   edificioTuristico?: boolean;
   exclusionGranTenedor?: boolean;
   numeroViviendas?: number;
-  emergencia?: "ninguna" | "dana" | "campanar" | "borrascas-2026";
+  /** Basque scale: homes held after this purchase, adding ownership percentages (100 % = 1). */
+  viviendasTrasCompra?: number;
+  /** Navarra: municipality declared a stressed residential market (Ley 12/2023). */
+  zonaTensionada?: boolean;
+  emergencia?:
+    | "ninguna"
+    | "dana"
+    | "campanar"
+    | "borrascas-2026"
+    | "sierra-oeste-2026";
   emergenciaAcreditada?: boolean;
   solicitudRuina?: boolean;
   porcentajeTitularidadSiniestrada?: number;
@@ -190,7 +201,12 @@ export type Tariff =
       bands: { upTo: number | null; rate: number }[];
       meanRounding?: "balear";
     }
-  | { kind: "whole-value"; bands: { upTo: number | null; rate: number }[] }
+  | {
+      kind: "whole-value";
+      bands: { upTo: number | null; rate: number }[];
+      /** Cap the jump at each threshold: the bill may not rise more than the base does. */
+      smooth?: boolean;
+    }
   | { kind: "partial"; limit: number; rate: number; excessRate: number }
   | {
       kind: "quota";

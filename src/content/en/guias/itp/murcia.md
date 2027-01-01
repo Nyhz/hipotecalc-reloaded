@@ -1,19 +1,19 @@
 ---
-title: "ITP in the Region of Murcia 2026: rates, reductions and rebates"
-description: "How much ITP you pay when buying a resale home in the Region of Murcia in 2026: 7.75% general rate and 3% reduced rate for young buyers and other groups."
+title: "ITP in the Region of Murcia 2027: rates, reductions and rebates"
+description: "How much ITP you pay when buying a resale home in the Region of Murcia in 2027: 7.75% general rate and 3% reduced rate for young buyers and other groups."
 comunidad: "Murcia"
 tipoGeneral: "7.75%"
 resumen: "3% for buyers aged 40 or under, large families and disability ≥65%; 4% for special-regime VPO"
-updatedDate: 2026-08-23
+updatedDate: 2027-01-01
 ---
 
 Anyone buying a resale home in the Region of Murcia pays the ITP (Impuesto sobre Transmisiones Patrimoniales Onerosas, the property transfer tax; ITP-TPO). It is a tax borne by the buyer and self-assessed using modelo 600 (tax form 600) with the Agencia Tributaria de la Región de Murcia (ATRM, the regional tax agency).
 
-The most recent development is the cut in the general rate: since 25 July 2025 it is **7.75%** (previously 8%), set by Ley 3/2025, de 23 de julio, the 2025 Budget Act. For 2026 the Region of Murcia has not approved any new measures on devolved taxes, according to Chapter II of the book «Tributación Autonómica. Medidas 2026» of the Ministerio de Hacienda (the Spanish Ministry of Finance) (as at 29-4-2026), so that 7.75% and the reduced rates of 3% and 4% remain in force today. All figures have been checked against the consolidated text of Decreto Legislativo 1/2010 in the BOE (updated to 24-7-2025, which already incorporates Ley 3/2025) and against the electronic office of the CARM (the Region of Murcia's regional government).
+The most recent development is the cut in the general rate: since 25 July 2025 it is **7.75%** (previously 8%), set by Ley 3/2025, de 23 de julio, the 2025 Budget Act. The Region of Murcia has not approved a budget or new measures on devolved taxes for 2027 (the 2025 budget is extended), so that 7.75% and the reduced rates of 3% and 4% remain in force. All figures have been checked against the consolidated text of Decreto Legislativo 1/2010 in the BOE (updated to 24-7-2025, which already incorporates Ley 3/2025) and against the electronic office of the CARM (the Region of Murcia's regional government).
 
 ## The essentials at a glance
 
-| Item | 2026 figure | Rule |
+| Item | 2027 figure | Rule |
 |---|---|---|
 | General rate | 7.75% | Art. 6.1 TR (D.Leg. 1/2010) |
 | Special-regime VPO (vivienda de protección oficial, subsidised housing) | 4% | Art. 6.2 TR |
@@ -37,7 +37,7 @@ Since 2022 the taxable base for real estate is the Cadastre's **reference value*
 
 Transfers of real estate located in the Region of Murcia, as well as the creation and assignment of rights in rem over such property (except security rights), are taxed at 7.75% (art. 6.1 TR approved by D.Leg. 1/2010, as worded by art. 55.Catorce of Ley 3/2025, in force since 25-7-2025). Example: a home with a taxable base of €150,000 pays €11,625.
 
-## Reduced rates in force in 2026
+## Reduced rates in force in 2027
 
 Rules common to all reduced rates (art. 9 TR): the income limits refer to the **most recent IRPF (personal income tax) period whose filing deadline had already passed** at the time of purchase; if several people buy together, the reduced rate applies only to the share of the person who meets the requirements, although in purchases for the marital community property (sociedad de gananciales) it applies to 50% of the base when only one spouse meets them; and if a requirement is later breached (for example, not living in the home for the period required by the IRPF rules), the benefit must be repaid with late-payment interest.
 
@@ -74,4 +74,3 @@ You file **modelo 600**, either online (procedure 2183 of the CARM electronic of
 - Texto Refundido de la Ley del ITPAJD (RDLeg. 1/1993): https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
 - Modelo 600 sheet on the CARM electronic office (deadline and filing): https://sede.carm.es/web/pagina?IDCONTENIDO=2183&IDTIPO=240
 - Agencia Tributaria de la Región de Murcia: https://agenciatributaria.carm.es
-- Chapter IV of «Tributación Autonómica. Medidas 2026» (Ministerio de Hacienda): https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf

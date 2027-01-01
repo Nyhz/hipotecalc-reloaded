@@ -7,9 +7,9 @@ import { calculatePlusvalia } from "../../utils/plusvalia"
 // elegir entre la base objetiva (valor catastral del suelo × coeficiente por
 // años de tenencia) y la real (ganancia × proporción del suelo). Se paga la
 // menor; si hay pérdida, la operación está exenta.
-// Coeficientes: máximos estatales vigentes desde el 1-1-2024 (art. 24 del
-// RDL 8/2023), prorrogados en 2025 y 2026 al no convalidarse los RDL 9/2024
-// y 16/2025 que los sustituían. Los ayuntamientos pueden aplicar otros menores.
+// Coeficientes: máximos estatales vigentes desde el 1-12-2026 (art. 10 del
+// RDL 29/2026, convalidado el 12-11-2026). Los ayuntamientos pueden aplicar
+// otros menores.
 
 const LABELS = {
   es: {
@@ -37,7 +37,7 @@ const LABELS = {
     base: "Base imponible",
     cuota: "Cuota",
     eligeMenor: "Por ley pagas la menor de las dos",
-    nota: "Estimación con los coeficientes máximos estatales vigentes (RDL 8/2023, prorrogados para 2026) y el tipo que indiques (máximo legal: 30 %). Cada ayuntamiento fija sus propios coeficientes (≤ a los estatales), su tipo y posibles bonificaciones: confirma el cálculo en tu sede municipal. El valor catastral (suelo y total) figura en el recibo del IBI.",
+    nota: "Estimación con los coeficientes máximos estatales vigentes (art. 10 del RDL 29/2026, en vigor desde el 1 de diciembre de 2026) y el tipo que indiques (máximo legal: 30 %). Cada ayuntamiento fija sus propios coeficientes (≤ a los estatales), su tipo y posibles bonificaciones: confirma el cálculo en tu sede municipal. El valor catastral (suelo y total) figura en el recibo del IBI.",
   },
   en: {
     precioCompra: "Purchase price (€)",
@@ -64,7 +64,7 @@ const LABELS = {
     base: "Taxable base",
     cuota: "Tax due",
     eligeMenor: "By law you pay the lower of the two",
-    nota: "Estimate using the state maximum coefficients in force (RDL 8/2023, extended into 2026) and the rate you enter (legal maximum: 30%). Each town hall sets its own coefficients (≤ the state ones), its rate and possible reliefs: confirm the figure with your municipality. The cadastral values (land and total) appear on the IBI bill.",
+    nota: "Estimate using the state maximum coefficients in force (art. 10 of RDL 29/2026, in force since 1 December 2026) and the rate you enter (legal maximum: 30%). Each town hall sets its own coefficients (≤ the state ones), its rate and possible reliefs: confirm the figure with your municipality. The cadastral values (land and total) appear on the IBI bill.",
   },
 }
 

@@ -8,7 +8,7 @@ import PageTracking from '../components/PageTracking.tsx';
 import FAQSection from '../components/seo/FAQSection.astro';
 import PlusvaliaCalculator from '../components/plusvalia/PlusvaliaCalculator';
 
-const title = 'Calculadora de plusvalía municipal 2026: cuánto pagarás al vender | Hipotecalc';
+const title = 'Calculadora de plusvalía municipal 2027: cuánto pagarás al vender | Hipotecalc';
 const description =
   'Calcula la plusvalía municipal (IIVTNU) al vender tu vivienda: método objetivo y real tras el RDL 26/2021, exención por pérdidas y la cuota que te corresponde pagar.';
 const autoria = resolverAutoria('calculadora');
@@ -26,7 +26,7 @@ const publicado = fechaPublicacion('src/pages/calculadora-plusvalia.astro');
 
   <div class="w-full max-w-4xl mx-auto py-10">
     <header class="text-center mb-10">
-      <span class="eyebrow">Plusvalía municipal (IIVTNU) · 2026</span>
+      <span class="eyebrow">Plusvalía municipal (IIVTNU) · 2027</span>
       <h1 class="font-heading text-3xl md:text-4xl lg:text-[44px] font-semibold tracking-[-1px] text-ink mt-4 mb-4">
         Calculadora de plusvalía municipal
       </h1>
@@ -84,28 +84,28 @@ const publicado = fechaPublicacion('src/pages/calculadora-plusvalia.astro');
         <div class="pl-card p-5">
           <p class="font-medium text-ink mb-2">Ejemplo 1 — gana el objetivo (mucha ganancia acumulada)</p>
           <p class="text-sm">
-            Piso comprado en 2014 por 180.000&nbsp;€ y vendido en 2026 por 250.000&nbsp;€
+            Piso comprado en 2015 por 180.000&nbsp;€ y vendido en 2027 por 250.000&nbsp;€
             (12 años de tenencia). Valor catastral: 90.000&nbsp;€, de los que 54.000&nbsp;€
             son suelo (el 60&nbsp;%).
           </p>
           <ul class="list-disc pl-6 mt-2 space-y-1 text-sm">
-            <li><strong>Objetivo:</strong> 54.000&nbsp;€ × coeficiente 0,09 (12 años) = base de 4.860&nbsp;€ → cuota de <strong>1.458&nbsp;€</strong>.</li>
+            <li><strong>Objetivo:</strong> 54.000&nbsp;€ × coeficiente 0,14 (12 años) = base de 7.560&nbsp;€ → cuota de <strong>2.268&nbsp;€</strong>.</li>
             <li><strong>Real:</strong> ganancia de 70.000&nbsp;€ × 60&nbsp;% de suelo = base de 42.000&nbsp;€ → cuota de 12.600&nbsp;€.</li>
           </ul>
-          <p class="text-sm mt-2">Pagas la menor: <strong>1.458&nbsp;€</strong>, casi nueve veces menos que por la vía real.</p>
+          <p class="text-sm mt-2">Pagas la menor: <strong>2.268&nbsp;€</strong>, más de cinco veces menos que por la vía real.</p>
         </div>
         <div class="pl-card p-5">
           <p class="font-medium text-ink mb-2">Ejemplo 2 — gana el real (ganancia pequeña)</p>
           <p class="text-sm">
-            Piso comprado en 2019 por 200.000&nbsp;€ y vendido en 2026 por 206.000&nbsp;€
+            Piso comprado en 2020 por 200.000&nbsp;€ y vendido en 2027 por 206.000&nbsp;€
             (7 años). Valor catastral: 100.000&nbsp;€, de los que 40.000&nbsp;€ son suelo
             (el 40&nbsp;%).
           </p>
           <ul class="list-disc pl-6 mt-2 space-y-1 text-sm">
-            <li><strong>Objetivo:</strong> 40.000&nbsp;€ × coeficiente 0,20 (7 años) = base de 8.000&nbsp;€ → cuota de 2.400&nbsp;€.</li>
+            <li><strong>Objetivo:</strong> 40.000&nbsp;€ × coeficiente 0,23 (7 años) = base de 9.200&nbsp;€ → cuota de 2.760&nbsp;€.</li>
             <li><strong>Real:</strong> ganancia de 6.000&nbsp;€ × 40&nbsp;% de suelo = base de 2.400&nbsp;€ → cuota de <strong>720&nbsp;€</strong>.</li>
           </ul>
-          <p class="text-sm mt-2">Aquí conviene declarar por la plusvalía efectiva: <strong>720&nbsp;€</strong>, menos de un tercio.</p>
+          <p class="text-sm mt-2">Aquí conviene declarar por la plusvalía efectiva: <strong>720&nbsp;€</strong>, poco más de una cuarta parte.</p>
         </div>
         <p>
           El ayuntamiento debe aplicar el método real si lo pides y te favorece
@@ -121,10 +121,10 @@ const publicado = fechaPublicacion('src/pages/calculadora-plusvalia.astro');
       <div class="text-ink-soft space-y-4 leading-relaxed">
         <p>
           Estos son los <strong>coeficientes máximos estatales</strong> por años de
-          tenencia vigentes en 2026 (RDL 8/2023, en vigor desde 2024 y prorrogado al
-          no aprobarse los que lo sustituían), los que usa la calculadora. Fíjate en
-          la forma de ola: castigan sobre todo las tenencias de 5 a 8 años y las muy
-          largas, y tocan mínimo entre los 12 y los 15 años.
+          tenencia vigentes desde el 1 de diciembre de 2026 (art. 10 del RDL 29/2026,
+          convalidado por el Congreso el 12 de noviembre de 2026), los que usa la
+          calculadora. Fíjate en la forma de ola: castigan sobre todo las tenencias de
+          7 a 10 años y las muy largas, y tocan mínimo entre los 14 y los 17 años.
         </p>
         <div class="overflow-x-auto">
           <table class="w-full text-sm font-data">
@@ -136,20 +136,21 @@ const publicado = fechaPublicacion('src/pages/calculadora-plusvalia.astro');
               </tr>
             </thead>
             <tbody>
-              <tr class="border-b border-ink/10"><td class="py-1.5 pr-3">&lt; 1</td><td class="pr-6">0,15</td><td class="pr-3">7</td><td class="pr-6">0,20</td><td class="pr-3">14</td><td>0,09</td></tr>
-              <tr class="border-b border-ink/10"><td class="py-1.5 pr-3">1</td><td class="pr-6">0,15</td><td class="pr-3">8</td><td class="pr-6">0,19</td><td class="pr-3">15</td><td>0,09</td></tr>
-              <tr class="border-b border-ink/10"><td class="py-1.5 pr-3">2</td><td class="pr-6">0,14</td><td class="pr-3">9</td><td class="pr-6">0,15</td><td class="pr-3">16</td><td>0,10</td></tr>
-              <tr class="border-b border-ink/10"><td class="py-1.5 pr-3">3</td><td class="pr-6">0,14</td><td class="pr-3">10</td><td class="pr-6">0,12</td><td class="pr-3">17</td><td>0,13</td></tr>
-              <tr class="border-b border-ink/10"><td class="py-1.5 pr-3">4</td><td class="pr-6">0,16</td><td class="pr-3">11</td><td class="pr-6">0,10</td><td class="pr-3">18</td><td>0,17</td></tr>
-              <tr class="border-b border-ink/10"><td class="py-1.5 pr-3">5</td><td class="pr-6">0,18</td><td class="pr-3">12</td><td class="pr-6">0,09</td><td class="pr-3">19</td><td>0,23</td></tr>
-              <tr><td class="py-1.5 pr-3">6</td><td class="pr-6">0,19</td><td class="pr-3">13</td><td class="pr-6">0,09</td><td class="pr-3">≥ 20</td><td>0,40</td></tr>
+              <tr class="border-b border-ink/10"><td class="py-1.5 pr-3">&lt; 1</td><td class="pr-6">0,17</td><td class="pr-3">7</td><td class="pr-6">0,23</td><td class="pr-3">14</td><td>0,11</td></tr>
+              <tr class="border-b border-ink/10"><td class="py-1.5 pr-3">1</td><td class="pr-6">0,16</td><td class="pr-3">8</td><td class="pr-6">0,24</td><td class="pr-3">15</td><td>0,11</td></tr>
+              <tr class="border-b border-ink/10"><td class="py-1.5 pr-3">2</td><td class="pr-6">0,16</td><td class="pr-3">9</td><td class="pr-6">0,25</td><td class="pr-3">16</td><td>0,11</td></tr>
+              <tr class="border-b border-ink/10"><td class="py-1.5 pr-3">3</td><td class="pr-6">0,17</td><td class="pr-3">10</td><td class="pr-6">0,22</td><td class="pr-3">17</td><td>0,11</td></tr>
+              <tr class="border-b border-ink/10"><td class="py-1.5 pr-3">4</td><td class="pr-6">0,17</td><td class="pr-3">11</td><td class="pr-6">0,18</td><td class="pr-3">18</td><td>0,13</td></tr>
+              <tr class="border-b border-ink/10"><td class="py-1.5 pr-3">5</td><td class="pr-6">0,19</td><td class="pr-3">12</td><td class="pr-6">0,14</td><td class="pr-3">19</td><td>0,20</td></tr>
+              <tr><td class="py-1.5 pr-3">6</td><td class="pr-6">0,21</td><td class="pr-3">13</td><td class="pr-6">0,12</td><td class="pr-3">≥ 20</td><td>0,30</td></tr>
             </tbody>
           </table>
         </div>
         <p>
-          Dos matices importantes: el Estado puede actualizar estos máximos cada año
-          (los de 2026 siguen siendo los del RDL 8/2023 porque los decretos que los
-          subían no fueron convalidados), y <strong>cada ayuntamiento aprueba en su
+          Dos matices importantes: el Estado puede actualizar estos máximos (los
+          actuales sustituyeron el 1 de diciembre de 2026 a los del RDL 8/2023, que
+          habían seguido aplicándose porque los decretos que los cambiaban en 2024 y
+          2025 no fueron convalidados), y <strong>cada ayuntamiento aprueba en su
           ordenanza los suyos</strong>, iguales o inferiores a los estatales. Por eso la
           cifra de la calculadora es el techo: tu ayuntamiento nunca puede cobrarte
           más por el método objetivo, pero sí menos.

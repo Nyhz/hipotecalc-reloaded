@@ -1,23 +1,23 @@
 ---
-title: "ITP in Extremadura 2026: rate scale, reductions and rebates"
-description: "How much ITP you pay when buying a resale home in Extremadura in 2026: an 8% to 11% scale, a 7% rate for primary residences and reduced 4% rates."
+title: "ITP in Extremadura 2027: rate scale, reductions and rebates"
+description: "How much ITP you pay when buying a resale home in Extremadura in 2027: an 8% to 11% scale, a 7% rate for primary residences, 3.5% for young buyers, large families and disability and 4% rural and VPO."
 comunidad: "Extremadura"
 tipoGeneral: "8/10/11% scale"
-resumen: "7% primary residence ≤€200,000; 4% under-36s, large family and disability; 4% VPO and rural areas"
-updatedDate: 2026-09-06
+resumen: "7% primary residence ≤€200,000; 3.5% under-36s, large family and disability; 4% VPO and rural areas"
+updatedDate: 2027-01-01
 ---
 
 Buying a second-hand home in Extremadura means paying the ITP-TPO (Impuesto sobre Transmisiones Patrimoniales Onerosas, the property transfer tax), which is always borne by the buyer. Extremadura is one of the few regions with a **bracketed scale**: the general rate starts at 8% and can reach 11% on the part of the value exceeding €600,000.
 
-The good news for most buyers is the reduced 7% rate for primary residences, which Ley 1/2025, de 3 de abril, left configured with a value cap of €200,000 and broader income limits than before. Buyers under 36, large families and people with disabilities can drop to 4%, as can anyone buying their primary residence in a municipality of fewer than 3,000 inhabitants. Mind this summer's change: **Ley 2/2026, de 3 de agosto, Extremadura's 2026 budget law** (DOE of 4-8-2026, in force since 5 August 2026) has unified the value and income limits of all the reduced rates, broadening those of the rural 4% rate and adding limits to the 4% VPO rate, which previously had none. All the figures have been checked against the consolidated text of Decreto Legislativo 1/2018 at the BOE (updated to 4-8-2026, which already incorporates Ley 2/2026).
+The good news for most buyers is the reduced 7% rate for primary residences, which Ley 1/2025, de 3 de abril, left configured with a value cap of €200,000 and broader income limits than before. From **1 January 2027**, buyers under 36, large families and people with disabilities pay **3.5%** (4% until 31-12-2026), under **Ley 3/2026, de 29 de diciembre, Extremadura's 2027 budget law** (DOE no. 250 of 31-12-2026). Anyone buying their primary residence in a municipality of fewer than 3,000 inhabitants, or a VPO with a legal maximum price, still pays 4%. Before that, **Ley 2/2026, de 3 de agosto** (in force since 5 August 2026), had unified the value and income limits of all the reduced rates. All the figures have been checked against the text of Ley 3/2026 published in the DOE and the consolidated text of Decreto Legislativo 1/2018 at the BOE.
 
 ## The essentials at a glance
 
-| Item | 2026 figure | Rule |
+| Item | 2027 figure | Rule |
 |---|---|---|
 | General rate (scale) | 8% up to €360,000; 10% from €360,000.01 to €600,000; 11% on the excess | Art. 36 TR (D.Leg. 1/2018) |
 | Primary residence (≤ €200,000 and income limits) | 7% | Art. 40 TR |
-| Under-36s, large family, disability ≥ 65% (same limits) | 4% | Art. 41 TR |
+| Under-36s, large family, disability ≥ 65% (same limits) | 3.5% | Art. 41 TR (as amended by Ley 3/2026) |
 | Officially protected housing with a legal maximum price (same limits) | 4% | Art. 39 TR |
 | Primary residence in municipalities of fewer than 3,000 inhabitants (same limits) | 4% | Art. 44 bis TR |
 | Purchases by real estate firms for resale | No special rate exists | — |
@@ -45,7 +45,7 @@ In the absence of a reduced rate, the tax is calculated in brackets of the net t
 
 The total tax is the sum of the amounts for each bracket. Example: a €400,000 second home pays €28,800 (8% of 360,000) plus €4,000 (10% of 40,000): €32,800 in total.
 
-## Reduced rates in force in 2026
+## Reduced rates in force in 2027
 
 Common rules (art. 52 TR): the primary residence is defined under the IRPF rules; the income limits refer to the IRPF return for the last period whose filing deadline had passed by the accrual date; unmarried couples registered in the regional registry are treated as spouses; and — very important — applying any regional tax benefit requires that payment be made through banking channels (card, transfer, nominative cheque or deposit into an account), except cash deposits between private parties of up to €3,000 (art. 52.3 TR).
 
@@ -57,13 +57,13 @@ Simultaneous requirements (art. 40 TR, as amended by Ley 1/2025, de 3 de abril):
 - The value of the home must not exceed €200,000.
 - The sum of the **buyer's general and savings IRPF taxable bases** must not exceed €30,000 in individual filing or €55,000 in joint filing. Anyone not required to file meets the requirement if their net income does not exceed those limits.
 
-### Under-36s, large families and people with disabilities: 4%
-The same requirements as the 7% rate apply (value ≤ €200,000 and income ≤ €30,000/€55,000) plus, in addition, one of these circumstances (art. 41 TR, as amended by Ley 1/2025):
+### Under-36s, large families and people with disabilities: 3.5%
+The same requirements as the 7% rate apply (value ≤ €200,000 and income ≤ €30,000/€55,000) plus, in addition, one of these circumstances (art. 41 TR, as amended by Ley 3/2026, which lowers the rate from 4% to 3.5% for accruals from 1-1-2027):
 - Being under 36 on the accrual date.
 - Belonging to a large family, or being a legally or de facto separated parent (or one without a marital bond) with two children with no right to maintenance annuities and for whom the parent is entitled to the full allowance for descendants.
 - Having a recognised disability of 65% or more, or evidence of needing third-party assistance to get around, reduced mobility or representative guardianship (curatela representativa).
 
-If the buyers are spouses or a registered unmarried couple, it is enough for **one** of them to meet the age or disability requirement (art. 41.2 TR).
+If the buyers are spouses or a registered unmarried couple, it is enough for **one** of them to meet the age or disability requirement (art. 41.2 TR). If the home is also in a rural area, this 3.5% applies, which is better than the rural 4%.
 
 ### Officially protected housing: 4%
 For VPO with a legal maximum price that will become the acquirer's primary residence, with the classification evidenced by a certificate from the competent regional body (art. 39 TR, as amended by Ley 2/2026). Since 5 August 2026 the same limits as the other reduced rates also apply: the value of the home must not exceed €200,000 and the buyer's general and savings IRPF taxable bases must not exceed €30,000 (individual) or €55,000 (joint); anyone not required to file meets the requirement if their net income does not exceed those limits.
@@ -79,7 +79,7 @@ Extremadura, unlike other regions, has **no special rate** for the acquisition o
 
 ## Rebates and deductions on the tax due
 
-Under the TPO modality **there is no rebate or deduction on the tax due** in Extremadura (as expressly stated in Capítulo IV of «Tributación Autonómica. Medidas 2026»). All tax savings for buyers are channelled through the reduced rates described.
+Under the TPO modality **there is no rebate or deduction on the tax due** in Extremadura. All tax savings for buyers are channelled through the reduced rates described.
 
 ## Acquisition AJD and the 5 August 2026 change
 
@@ -94,8 +94,8 @@ The self-assessment is filed with **modelo 600**, in person at the managing offi
 ## Applicable legislation (official links)
 
 - Decreto Legislativo 1/2018, consolidated text of Extremadura's devolved taxes: https://www.boe.es/buscar/act.php?id=BOE-A-2018-8159
+- Ley 3/2026, de 29 de diciembre, Extremadura's 2027 budget law (disposición final segunda; DOE núm. 250, of 31-12-2026): https://doe.juntaex.es/pdfs/doe/2026/2500o/26010003.pdf
 - Ley 2/2026, de 3 de agosto, Extremadura's 2026 budget law (disposición final segunda; DOE núm. 149, of 4-8-2026): https://www.boe.es/buscar/doc.php?id=BOE-A-2026-17839
 - Texto Refundido de la Ley del ITPAJD (RDLeg. 1/1993): https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359
 - Official modelo 600 fact sheet (deadline and documentation), Junta de Extremadura: https://www.juntaex.es/w/0610622
 - Portal Tributario de la Junta de Extremadura, modelo 600 filing: https://portaltributario.juntaex.es/PortalTributario/web/guest/ppt600
-- Capítulo IV of «Tributación Autonómica. Medidas 2026» (Ministerio de Hacienda): https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf

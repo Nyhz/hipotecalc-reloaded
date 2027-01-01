@@ -31,6 +31,14 @@ up to 35 or have dependent children: the updated details are in
 and the full mechanics in the
 [ICO guarantee guide](/en/guides/ico-mortgage-guarantee-young-buyers).
 
+Since October 2026 the state route has a second instrument: **TU CASA** (art.
+19 of Real Decreto-ley 29/2026), a State loan channelled through the ICO **at
+0% and with no fees** that sits on top of the mortgage for a first primary
+residence, for the lower of **20% of the home's value or €50,000**. It has no
+age limit, but the home is permanently subject to a maximum resale price (the
+purchase price updated by CPI). Its beneficiaries, limits and the size of the
+line are set by a Council of Ministers agreement.
+
 ## 2. Regional guarantee schemes: the mid-2026 map
 
 Several regions guarantee the stretch between 80% and 100%, always through

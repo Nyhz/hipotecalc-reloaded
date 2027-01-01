@@ -423,18 +423,22 @@ def build(lang, report=False):
         if len(case_lines) <= 2:
             break
         case_fs -= 0.5
-    fn_fs = 8.8
-    fn_lines = []
-    for f in FN:
-        fn_lines += wrap_to_width(fig, f, fn_fs, usable).split("\n")
-
     LH = lambda fs, sp: (fs / 72.0) / 11.0 * sp      # line height in fig units
-    case_lh, fn_lh = LH(case_fs, 1.45), LH(fn_fs, 1.20)
     gap = 0.008
-    content_h = len(case_lines) * case_lh + gap + len(fn_lines) * fn_lh
-    p_h = content_h + PAD_T + PAD_B
     p_top = 0.176
-    p_bot = p_top - p_h
+    # Shrink the footnotes when there are many, so the panel clears the source line.
+    fn_fs = 8.8
+    while True:
+        fn_lines = []
+        for f in FN:
+            fn_lines += wrap_to_width(fig, f, fn_fs, usable).split("\n")
+        case_lh, fn_lh = LH(case_fs, 1.45), LH(fn_fs, 1.20)
+        content_h = len(case_lines) * case_lh + gap + len(fn_lines) * fn_lh
+        p_h = content_h + PAD_T + PAD_B
+        p_bot = p_top - p_h
+        if p_bot >= 0.036 or fn_fs <= 7.6:
+            break
+        fn_fs -= 0.2
 
     fig.patches.append(Rectangle((PX, p_bot), PW, p_h, transform=fig.transFigure,
                                  facecolor=SEA, edgecolor="none", zorder=0))
@@ -464,7 +468,8 @@ if __name__ == "__main__":
     for lang in ("es", "en"):
         print(f"[{lang}]")
         f = build(lang, report=(lang == "es"))
-        filename = "itp-mapa-espana-2026.png" if lang == "es" else "itp-map-spain-by-region-2026.png"
+        from itp_data import YEAR
+        filename = f"itp-mapa-espana-{YEAR}.png" if lang == "es" else f"itp-map-spain-by-region-{YEAR}.png"
         out = str(Path(__file__).resolve().parents[2] / "public" / "img" / filename)
         f.savefig(out, dpi=150, facecolor=SURFACE)
         plt.close(f)

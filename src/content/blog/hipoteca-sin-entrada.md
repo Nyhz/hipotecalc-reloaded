@@ -31,6 +31,15 @@ actualizados están en
 [el estado del aval ICO en 2026](/blog/aval-ico-2026) y el funcionamiento
 completo en la [guía del aval ICO](/guias/avales-ico-hipoteca-joven).
 
+Desde octubre de 2026 la vía estatal tiene un segundo instrumento: **TU CASA**
+(art. 19 del Real Decreto-ley 29/2026), un préstamo del Estado canalizado por
+el ICO **al 0 % y sin comisiones** que se suma a la hipoteca de la primera
+vivienda habitual, por el menor de estos importes: el **20 % del valor de la
+vivienda o 50.000 €**. No tiene límite de edad, pero la vivienda queda sujeta
+para siempre a un precio máximo de reventa (el de compra actualizado con el
+IPC). Sus beneficiarios, límites e importe de la línea los fija un acuerdo del
+Consejo de Ministros.
+
 ## 2. Los avales autonómicos: el mapa de mediados de 2026
 
 Varias comunidades avalan el tramo que va del 80 % al 100 %, siempre a través
